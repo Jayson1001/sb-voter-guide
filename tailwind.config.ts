@@ -10,6 +10,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // vtvoterguide "comic newspaper" palette. Every text/background pair
+        // used passes WCAG AA (ink/paper 15.9, red/paper 5.1, white/red 5.8,
+        // ink/yellow 12.8, white/blue 8.0, muted/paper 8.3).
+        comic: {
+          paper: '#F5EFDF',   // newsprint
+          'paper-dark': '#E9E0C8',
+          ink: '#151515',
+          muted: '#4A4538',
+          red: '#C42318',
+          yellow: '#FFD43B',
+          blue: '#1D4F99',
+        },
         // Warm cream backgrounds
         cream: {
           50: '#FEFDFB',
@@ -60,6 +72,8 @@ const config: Config = {
       fontFamily: {
         display: ['var(--font-display)', 'Quicksand', 'sans-serif'],
         body: ['var(--font-body)', 'Nunito', 'sans-serif'],
+        comic: ['var(--font-comic)', 'Bangers', 'Impact', 'sans-serif'],
+        news: ['var(--font-news)', 'Source Serif 4', 'Georgia', 'serif'],
       },
       borderRadius: {
         'xl': '1rem',
@@ -70,6 +84,9 @@ const config: Config = {
         'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04)',
         'soft-lg': '0 4px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 30px -5px rgba(0, 0, 0, 0.05)',
         'inner-soft': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.03)',
+        // Hard offset "printed panel" shadow
+        'comic': '4px 4px 0 0 #151515',
+        'comic-lg': '7px 7px 0 0 #151515',
       },
     },
   },
