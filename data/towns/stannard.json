@@ -1,0 +1,71 @@
+{
+  "slug": "stannard",
+  "name": "Stannard",
+  "type": "town",
+  "county": "Caledonia",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Connie Withers",
+    "email": "townofstannard@gmail.com",
+    "phone": "(802) 533-2577",
+    "fax": "802-533-2577",
+    "office": {
+      "street": "615 Stannard Mountain Rd",
+      "city": "Stannard",
+      "state": "VT",
+      "zip": "05842"
+    },
+    "mailing": {
+      "street": "PO Box 94",
+      "city": "Greensboro Bend",
+      "state": "VT",
+      "zip": "05842"
+    },
+    "hours": "W 8am - 12pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Caledonia-2",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Caledonia",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Caledonia.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

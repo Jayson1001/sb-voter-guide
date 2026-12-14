@@ -1,0 +1,3262 @@
+[
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-3"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-4"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "alburgh",
+    "name": "Alburgh",
+    "aliases": [],
+    "type": "town",
+    "county": "Grand Isle",
+    "house": [
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "andover",
+    "name": "Andover",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windham-Windsor-Bennington"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-4"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windsor-Windham"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "bakersfield",
+    "name": "Bakersfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-6"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "baltimore",
+    "name": "Baltimore",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "barnard",
+    "name": "Barnard",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-4"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "barnet",
+    "name": "Barnet",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-1"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "barre-city",
+    "name": "Barre City",
+    "aliases": [],
+    "type": "city",
+    "county": "Washington",
+    "house": [
+      "Washington-3"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "barre-town",
+    "name": "Barre Town",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-Orange"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "barton",
+    "name": "Barton",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "belvidere",
+    "name": "Belvidere",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-2"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "bennington",
+    "name": "Bennington",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-2",
+      "Bennington-5"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "benson",
+    "name": "Benson",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-10"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "berkshire",
+    "name": "Berkshire",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-5"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "berlin",
+    "name": "Berlin",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-1"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "bethel",
+    "name": "Bethel",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Addison"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "bloomfield",
+    "name": "Bloomfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "bolton",
+    "name": "Bolton",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Washington-Chittenden"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "bradford",
+    "name": "Bradford",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-2"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "braintree",
+    "name": "Braintree",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-Washington-Addison"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "brandon",
+    "name": "Brandon",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-9"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "brattleboro",
+    "name": "Brattleboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-7",
+      "Windham-8",
+      "Windham-9"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "bridgewater",
+    "name": "Bridgewater",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-4"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "bridport",
+    "name": "Bridport",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-5"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "brighton",
+    "name": "Brighton",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-4"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "brookfield",
+    "name": "Brookfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-Washington-Addison"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "brookline",
+    "name": "Brookline",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-3"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "brownington",
+    "name": "Brownington",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "brunswick",
+    "name": "Brunswick",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "burke",
+    "name": "Burke",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington",
+    "aliases": [],
+    "type": "city",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-13",
+      "Chittenden-14",
+      "Chittenden-15",
+      "Chittenden-16",
+      "Chittenden-17",
+      "Chittenden-18"
+    ],
+    "senate": [
+      "Chittenden-Central",
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "cabot",
+    "name": "Cabot",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Caledonia-Washington"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "calais",
+    "name": "Calais",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-6"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-3"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "canaan",
+    "name": "Canaan",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "castleton",
+    "name": "Castleton",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-3"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "cavendish",
+    "name": "Cavendish",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "charlotte",
+    "name": "Charlotte",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-5"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "chelsea",
+    "name": "Chelsea",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-3"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Windham"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "chittenden",
+    "name": "Chittenden",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-11"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "clarendon",
+    "name": "Clarendon",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-2"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "colchester",
+    "name": "Colchester",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-19",
+      "Chittenden-20"
+    ],
+    "senate": [
+      "Chittenden-Central",
+      "Grand Isle"
+    ]
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Caledonia-Essex"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "corinth",
+    "name": "Corinth",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-1"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "cornwall",
+    "name": "Cornwall",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-2"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "coventry",
+    "name": "Coventry",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "craftsbury",
+    "name": "Craftsbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-4"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "danby",
+    "name": "Danby",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Bennington-Rutland"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-Washington"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "derby",
+    "name": "Derby",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-1"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "dorset",
+    "name": "Dorset",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-Rutland"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-2"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "dummerston",
+    "name": "Dummerston",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-4"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "duxbury",
+    "name": "Duxbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-2"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "east-haven",
+    "name": "East Haven",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "east-montpelier",
+    "name": "East Montpelier",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-5"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "eden",
+    "name": "Eden",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "elmore",
+    "name": "Elmore",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-Washington"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "enosburgh",
+    "name": "Enosburgh",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-7"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "essex-junction-city",
+    "name": "Essex Junction City",
+    "aliases": [],
+    "type": "city",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-22",
+      "Chittenden-23",
+      "Chittenden-24"
+    ],
+    "senate": [
+      "Chittenden-Central",
+      "Chittenden-North"
+    ]
+  },
+  {
+    "slug": "essex-town",
+    "name": "Essex Town",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-22",
+      "Chittenden-23",
+      "Chittenden-24"
+    ],
+    "senate": [
+      "Chittenden-Central",
+      "Chittenden-North"
+    ]
+  },
+  {
+    "slug": "fair-haven",
+    "name": "Fair Haven",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-10"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-1"
+    ],
+    "senate": [
+      "Chittenden-North"
+    ]
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-6"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "fairlee",
+    "name": "Fairlee",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-2"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "fayston",
+    "name": "Fayston",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-2"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "ferrisburgh",
+    "name": "Ferrisburgh",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-3"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "fletcher",
+    "name": "Fletcher",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-6"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-5"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "georgia",
+    "name": "Georgia",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Chittenden-Franklin",
+      "Franklin-1"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "glover",
+    "name": "Glover",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-4"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "goshen",
+    "name": "Goshen",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-2"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "grafton",
+    "name": "Grafton",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windsor-Windham"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "granby",
+    "name": "Granby",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "grand-isle",
+    "name": "Grand Isle",
+    "aliases": [],
+    "type": "town",
+    "county": "Grand Isle",
+    "house": [
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Grand Isle"
+    ]
+  },
+  {
+    "slug": "granville",
+    "name": "Granville",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Orange-Washington-Addison"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "greensboro",
+    "name": "Greensboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-4"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "groton",
+    "name": "Groton",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Orange-Caledonia"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "guildhall",
+    "name": "Guildhall",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "guilford",
+    "name": "Guilford",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-1"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "halifax",
+    "name": "Halifax",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-6"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "hancock",
+    "name": "Hancock",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Windsor-Addison"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "hardwick",
+    "name": "Hardwick",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-2"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "hartford",
+    "name": "Hartford",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-4",
+      "Windsor-6"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "hartland",
+    "name": "Hartland",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-1"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "highgate",
+    "name": "Highgate",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-5"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "hinesburg",
+    "name": "Hinesburg",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-4",
+      "Chittenden-5"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "holland",
+    "name": "Holland",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "hubbardton",
+    "name": "Hubbardton",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Addison-Rutland"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Washington-Chittenden"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "hyde-park",
+    "name": "Hyde Park",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-2"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "ira",
+    "name": "Ira",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-1"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "irasburg",
+    "name": "Irasburg",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "isle-la-motte",
+    "name": "Isle La Motte",
+    "aliases": [],
+    "type": "town",
+    "county": "Grand Isle",
+    "house": [
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Grand Isle"
+    ]
+  },
+  {
+    "slug": "jamaica",
+    "name": "Jamaica",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-2"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "jay",
+    "name": "Jay",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "jericho",
+    "name": "Jericho",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-3"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "johnson",
+    "name": "Johnson",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-2"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "killington",
+    "name": "Killington",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-11"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "kirby",
+    "name": "Kirby",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-Essex"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "landgrove",
+    "name": "Landgrove",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-Rutland"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "leicester",
+    "name": "Leicester",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-2"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "lemington",
+    "name": "Lemington",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-4"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "londonderry",
+    "name": "Londonderry",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-Windsor-Bennington"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "lowell",
+    "name": "Lowell",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "ludlow",
+    "name": "Ludlow",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Rutland-Windsor"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "lunenburg",
+    "name": "Lunenburg",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "lyndon",
+    "name": "Lyndon",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-3"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "maidstone",
+    "name": "Maidstone",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-4"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "marlboro",
+    "name": "Marlboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-5"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "marshfield",
+    "name": "Marshfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-6"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "mendon",
+    "name": "Mendon",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-11"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "middlebury",
+    "name": "Middlebury",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-1",
+      "Addison-5"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "middlesex",
+    "name": "Middlesex",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-5"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "middletown-springs",
+    "name": "Middletown Springs",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-Bennington"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-25",
+      "Chittenden-Franklin",
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Chittenden-North"
+    ]
+  },
+  {
+    "slug": "monkton",
+    "name": "Monkton",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-4"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-7"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "montpelier",
+    "name": "Montpelier",
+    "aliases": [],
+    "type": "city",
+    "county": "Washington",
+    "house": [
+      "Washington-4"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "moretown",
+    "name": "Moretown",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-2"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "morgan",
+    "name": "Morgan",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "morristown",
+    "name": "Morristown",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-Washington"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "mount-holly",
+    "name": "Mount Holly",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-Windsor"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "mount-tabor",
+    "name": "Mount Tabor",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Bennington-Rutland"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "new-haven",
+    "name": "New Haven",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-3",
+      "Addison-5"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "newbury",
+    "name": "Newbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-Caledonia"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "newfane",
+    "name": "Newfane",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-5"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "newport-city",
+    "name": "Newport City",
+    "aliases": [],
+    "type": "city",
+    "county": "Orleans",
+    "house": [
+      "Orleans-2"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "newport-town",
+    "name": "Newport Town",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "north-hero",
+    "name": "North Hero",
+    "aliases": [],
+    "type": "town",
+    "county": "Grand Isle",
+    "house": [
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Grand Isle"
+    ]
+  },
+  {
+    "slug": "northfield",
+    "name": "Northfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-1"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "norton",
+    "name": "Norton",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Orleans"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "norwich",
+    "name": "Norwich",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Orange-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "orange",
+    "name": "Orange",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-1"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "orwell",
+    "name": "Orwell",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-Rutland"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "panton",
+    "name": "Panton",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-3"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "pawlet",
+    "name": "Pawlet",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-Bennington"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "peacham",
+    "name": "Peacham",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-Washington"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "peru",
+    "name": "Peru",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-Rutland"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "pittsfield",
+    "name": "Pittsfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-11"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "pittsford",
+    "name": "Pittsford",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-8"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "plainfield",
+    "name": "Plainfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-6"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-5"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "pomfret",
+    "name": "Pomfret",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-4"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "poultney",
+    "name": "Poultney",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-1"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "pownal",
+    "name": "Pownal",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-1",
+      "Bennington-5"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "proctor",
+    "name": "Proctor",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-8"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "putney",
+    "name": "Putney",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-4"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "randolph",
+    "name": "Randolph",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-Washington-Addison"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "reading",
+    "name": "Reading",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-5"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "readsboro",
+    "name": "Readsboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-1"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "richford",
+    "name": "Richford",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-5"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-1"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "ripton",
+    "name": "Ripton",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-2"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Addison"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "rockingham",
+    "name": "Rockingham",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-3"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "roxbury",
+    "name": "Roxbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Orange-Washington-Addison"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "royalton",
+    "name": "Royalton",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Orange-1"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "rupert",
+    "name": "Rupert",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Rutland-Bennington"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "rutland-city",
+    "name": "Rutland City",
+    "aliases": [],
+    "type": "city",
+    "county": "Rutland",
+    "house": [
+      "Rutland-4",
+      "Rutland-5",
+      "Rutland-6",
+      "Rutland-7"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "rutland-town",
+    "name": "Rutland Town",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-2",
+      "Rutland-4"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "ryegate",
+    "name": "Ryegate",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-1"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "saint-albans-city",
+    "name": "Saint Albans City",
+    "aliases": [
+      "St. Albans City"
+    ],
+    "type": "city",
+    "county": "Franklin",
+    "house": [
+      "Franklin-3",
+      "Franklin-8"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "saint-albans-town",
+    "name": "Saint Albans Town",
+    "aliases": [
+      "St. Albans Town"
+    ],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-2",
+      "Franklin-8"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "saint-george",
+    "name": "Saint George",
+    "aliases": [
+      "St. George"
+    ],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-7"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "saint-johnsbury",
+    "name": "Saint Johnsbury",
+    "aliases": [
+      "St. Johnsbury"
+    ],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-Essex"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "salisbury",
+    "name": "Salisbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-2"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "sandgate",
+    "name": "Sandgate",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-4"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "searsburg",
+    "name": "Searsburg",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-1"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "shaftsbury",
+    "name": "Shaftsbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-3"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "sharon",
+    "name": "Sharon",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Orange-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "sheffield",
+    "name": "Sheffield",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "shelburne",
+    "name": "Shelburne",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-6",
+      "Chittenden-7"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "sheldon",
+    "name": "Sheldon",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-4"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "shoreham",
+    "name": "Shoreham",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-Rutland"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "shrewsbury",
+    "name": "Shrewsbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-Windsor"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "south-burlington",
+    "name": "South Burlington",
+    "aliases": [],
+    "type": "city",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-8",
+      "Chittenden-9",
+      "Chittenden-10",
+      "Chittenden-11",
+      "Chittenden-12"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "south-hero",
+    "name": "South Hero",
+    "aliases": [],
+    "type": "town",
+    "county": "Grand Isle",
+    "house": [
+      "Grand Isle-Chittenden"
+    ],
+    "senate": [
+      "Grand Isle"
+    ]
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-3"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "stamford",
+    "name": "Stamford",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-1"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "stannard",
+    "name": "Stannard",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-2"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "starksboro",
+    "name": "Starksboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-4"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "stockbridge",
+    "name": "Stockbridge",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-Addison"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "stowe",
+    "name": "Stowe",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-1",
+      "Lamoille-Washington"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "strafford",
+    "name": "Strafford",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Windsor-Orange-2"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "stratton",
+    "name": "Stratton",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-2"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "sudbury",
+    "name": "Sudbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Addison-Rutland"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "sunderland",
+    "name": "Sunderland",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-3",
+      "Bennington-4"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "sutton",
+    "name": "Sutton",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "swanton",
+    "name": "Swanton",
+    "aliases": [],
+    "type": "town",
+    "county": "Franklin",
+    "house": [
+      "Franklin-4"
+    ],
+    "senate": [
+      "Franklin"
+    ]
+  },
+  {
+    "slug": "thetford",
+    "name": "Thetford",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Windsor-Orange-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "tinmouth",
+    "name": "Tinmouth",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-Bennington"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "topsham",
+    "name": "Topsham",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-Caledonia"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "townshend",
+    "name": "Townshend",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-5"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "tunbridge",
+    "name": "Tunbridge",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Windsor-Orange-1"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "underhill",
+    "name": "Underhill",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-3"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "vergennes",
+    "name": "Vergennes",
+    "aliases": [],
+    "type": "city",
+    "county": "Addison",
+    "house": [
+      "Addison-3"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "vernon",
+    "name": "Vernon",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-1"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "vershire",
+    "name": "Vershire",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-1"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "victory",
+    "name": "Victory",
+    "aliases": [],
+    "type": "town",
+    "county": "Essex",
+    "house": [
+      "Essex-Caledonia"
+    ],
+    "senate": [
+      "Essex"
+    ]
+  },
+  {
+    "slug": "waitsfield",
+    "name": "Waitsfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-2"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "walden",
+    "name": "Walden",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-2"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "wallingford",
+    "name": "Wallingford",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-2"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "waltham",
+    "name": "Waltham",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-3"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "wardsboro",
+    "name": "Wardsboro",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-2"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-2"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-1"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "waterbury",
+    "name": "Waterbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Washington-Chittenden"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "waterford",
+    "name": "Waterford",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-1"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "waterville",
+    "name": "Waterville",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-3"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "weathersfield",
+    "name": "Weathersfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-2"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "wells",
+    "name": "Wells",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-1",
+      "Rutland-Bennington"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "west-fairlee",
+    "name": "West Fairlee",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-2"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "west-haven",
+    "name": "West Haven",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-10"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "west-rutland",
+    "name": "West Rutland",
+    "aliases": [],
+    "type": "town",
+    "county": "Rutland",
+    "house": [
+      "Rutland-2"
+    ],
+    "senate": [
+      "Rutland"
+    ]
+  },
+  {
+    "slug": "west-windsor",
+    "name": "West Windsor",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-1"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "westfield",
+    "name": "Westfield",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-Lamoille"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "westford",
+    "name": "Westford",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-25"
+    ],
+    "senate": [
+      "Chittenden-North"
+    ]
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-3"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "westmore",
+    "name": "Westmore",
+    "aliases": [],
+    "type": "town",
+    "county": "Orleans",
+    "house": [
+      "Orleans-3"
+    ],
+    "senate": [
+      "Orleans"
+    ]
+  },
+  {
+    "slug": "weston",
+    "name": "Weston",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windham-Windsor-Bennington"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "weybridge",
+    "name": "Weybridge",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-5"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "wheelock",
+    "name": "Wheelock",
+    "aliases": [],
+    "type": "town",
+    "county": "Caledonia",
+    "house": [
+      "Caledonia-3"
+    ],
+    "senate": [
+      "Caledonia"
+    ]
+  },
+  {
+    "slug": "whiting",
+    "name": "Whiting",
+    "aliases": [],
+    "type": "town",
+    "county": "Addison",
+    "house": [
+      "Addison-Rutland"
+    ],
+    "senate": [
+      "Addison"
+    ]
+  },
+  {
+    "slug": "whitingham",
+    "name": "Whitingham",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-6"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "williamstown",
+    "name": "Williamstown",
+    "aliases": [],
+    "type": "town",
+    "county": "Orange",
+    "house": [
+      "Orange-3",
+      "Washington-Orange"
+    ],
+    "senate": [
+      "Orange"
+    ]
+  },
+  {
+    "slug": "williston",
+    "name": "Williston",
+    "aliases": [],
+    "type": "town",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-2",
+      "Chittenden-8"
+    ],
+    "senate": [
+      "Chittenden-Southeast"
+    ]
+  },
+  {
+    "slug": "wilmington",
+    "name": "Wilmington",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windham-6"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "windham",
+    "name": "Windham",
+    "aliases": [],
+    "type": "town",
+    "county": "Windham",
+    "house": [
+      "Windsor-Windham"
+    ],
+    "senate": [
+      "Windham"
+    ]
+  },
+  {
+    "slug": "windsor",
+    "name": "Windsor",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-1"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "winhall",
+    "name": "Winhall",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Windham-Windsor-Bennington"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "winooski",
+    "name": "Winooski",
+    "aliases": [],
+    "type": "city",
+    "county": "Chittenden",
+    "house": [
+      "Chittenden-21"
+    ],
+    "senate": [
+      "Chittenden-Central"
+    ]
+  },
+  {
+    "slug": "wolcott",
+    "name": "Wolcott",
+    "aliases": [],
+    "type": "town",
+    "county": "Lamoille",
+    "house": [
+      "Lamoille-2"
+    ],
+    "senate": [
+      "Lamoille"
+    ]
+  },
+  {
+    "slug": "woodbury",
+    "name": "Woodbury",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Lamoille-Washington"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  },
+  {
+    "slug": "woodford",
+    "name": "Woodford",
+    "aliases": [],
+    "type": "town",
+    "county": "Bennington",
+    "house": [
+      "Bennington-1"
+    ],
+    "senate": [
+      "Bennington"
+    ]
+  },
+  {
+    "slug": "woodstock",
+    "name": "Woodstock",
+    "aliases": [],
+    "type": "town",
+    "county": "Windsor",
+    "house": [
+      "Windsor-5"
+    ],
+    "senate": [
+      "Windsor"
+    ]
+  },
+  {
+    "slug": "worcester",
+    "name": "Worcester",
+    "aliases": [],
+    "type": "town",
+    "county": "Washington",
+    "house": [
+      "Lamoille-Washington"
+    ],
+    "senate": [
+      "Washington"
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "slug": "mendon",
+  "name": "Mendon",
+  "type": "town",
+  "county": "Rutland",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Jesse Bridge",
+    "email": "clerk@mendonvt.gov",
+    "phone": "(802) 775-1662",
+    "fax": "N/A",
+    "office": {
+      "street": "2282 US Route 4",
+      "city": "Mendon",
+      "state": "VT",
+      "zip": "05701"
+    },
+    "mailing": {
+      "street": "2282 US Route 4",
+      "city": "Mendon",
+      "state": "VT",
+      "zip": "05701"
+    },
+    "hours": "M - Th 9am - 4pm. Town Office is open to the public with service through the vestibule window. Access to unauthorized area is only available by appointment.",
+    "closedBeforeElection": "The Town Office will close at 12:00pm the day before any Election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Rutland-11",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-11.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Rutland",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

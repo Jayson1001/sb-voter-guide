@@ -1,0 +1,71 @@
+{
+  "slug": "worcester",
+  "name": "Worcester",
+  "type": "town",
+  "county": "Washington",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Jennifer LeStat",
+    "email": "worcestertownclerk@gmail.com",
+    "phone": "(802) 223-6942",
+    "fax": "802-229-5216",
+    "office": {
+      "street": "20 Worcester Village Rd",
+      "city": "Worcester",
+      "state": "VT",
+      "zip": "05682"
+    },
+    "mailing": {
+      "street": "PO Box 161",
+      "city": "Worcester",
+      "state": "VT",
+      "zip": "05682"
+    },
+    "hours": "M 12pm - 7pm; T, Th 9am - 5pm; W 8am - 4pm. Fridays closed to public. Please make an appointment for records research.",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille-Washington",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-Washington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Washington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

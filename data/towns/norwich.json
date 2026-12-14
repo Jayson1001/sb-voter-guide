@@ -1,0 +1,71 @@
+{
+  "slug": "norwich",
+  "name": "Norwich",
+  "type": "town",
+  "county": "Windsor",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Lily Trajman",
+    "email": "clerk@norwich.vt.us",
+    "phone": "(802) 649-1419",
+    "fax": "N/A",
+    "office": {
+      "street": "300 Main St",
+      "city": "Norwich",
+      "state": "VT",
+      "zip": "05055"
+    },
+    "mailing": {
+      "street": "PO Box 376",
+      "city": "Norwich",
+      "state": "VT",
+      "zip": "05055"
+    },
+    "hours": "M - F 8:30am - 4:30pm",
+    "closedBeforeElection": "Clerk's office closes at 12pm the day before all elections and remains closed the day after an election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor-Orange-2",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windsor.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

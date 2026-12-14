@@ -1,0 +1,71 @@
+{
+  "slug": "shoreham",
+  "name": "Shoreham",
+  "type": "town",
+  "county": "Addison",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Laura Siebecker",
+    "email": "shorehamtown@shorehamvt.us",
+    "phone": "(802) 897-5841",
+    "fax": "802-897-2545",
+    "office": {
+      "street": "297 Main St",
+      "city": "Shoreham",
+      "state": "VT",
+      "zip": "05770"
+    },
+    "mailing": {
+      "street": "297 Main St",
+      "city": "Shoreham",
+      "state": "VT",
+      "zip": "05770"
+    },
+    "hours": "M, T, Th 9am - 4pm; W 9am - 7pm. Closed Fridays. Polls open 7am - 7pm.",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison-Rutland",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

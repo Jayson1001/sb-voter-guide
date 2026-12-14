@@ -1,0 +1,71 @@
+{
+  "slug": "elmore",
+  "name": "Elmore",
+  "type": "town",
+  "county": "Lamoille",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Sandra Lacasse",
+    "email": "slacasse@elmorevt.org",
+    "phone": "(802) 888-2637",
+    "fax": "N/A",
+    "office": {
+      "street": "1175 VT Route 12",
+      "city": "Elmore",
+      "state": "VT",
+      "zip": "05657"
+    },
+    "mailing": {
+      "street": "PO Box 123",
+      "city": "Lake Elmore",
+      "state": "VT",
+      "zip": "05657"
+    },
+    "hours": "T, W, Th 9am - 3pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille-Washington",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-Washington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Lamoille.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

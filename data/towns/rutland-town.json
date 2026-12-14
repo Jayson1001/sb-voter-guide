@@ -1,0 +1,84 @@
+{
+  "slug": "rutland-town",
+  "name": "Rutland Town",
+  "type": "town",
+  "county": "Rutland",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Kari Clark",
+    "email": "kclark@rutlandtown.com",
+    "phone": "(802) 773-2528",
+    "fax": "802-773-7295",
+    "office": {
+      "street": "181 Business Route 4",
+      "city": "Center Rutland",
+      "state": "VT",
+      "zip": "05736"
+    },
+    "mailing": {
+      "street": "181 Business Route 4",
+      "city": "Center Rutland",
+      "state": "VT",
+      "zip": "05736"
+    },
+    "hours": "M - Th 8am - 4:30pm; F 8am - 2pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Rutland-2",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-2.pdf"
+      },
+      {
+        "id": "Rutland-4",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-4.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "title": "17 V.S.A. § 1893b — House of Representatives Districts",
+        "url": "https://legislature.vermont.gov/statutes/section/17/034/01893b"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Rutland",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "title": "2022 Acts and Resolves No. 89 (H.722), as enacted — Senate districts, Sec. 3",
+        "url": "https://legislature.vermont.gov/Documents/2022/Docs/ACTS/ACT089/ACT089%20As%20Enacted.pdf"
+      }
+    ]
+  },
+  "note": null
+}

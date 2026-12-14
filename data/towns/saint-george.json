@@ -1,0 +1,73 @@
+{
+  "slug": "saint-george",
+  "name": "Saint George",
+  "type": "town",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Lisa Laramee",
+    "email": "townclerk@stgeorgevt.com",
+    "phone": "(802) 482-5272",
+    "fax": "N/A",
+    "office": {
+      "street": "21 Barber Rd",
+      "city": "Saint George",
+      "state": "VT",
+      "zip": "05495"
+    },
+    "mailing": {
+      "street": "21 Barber Rd",
+      "city": "Saint George",
+      "state": "VT",
+      "zip": "05495"
+    },
+    "hours": "M 12pm - 4pm, 4pm - 6pm by appt only; T, W 8am - 1pm; Th 12pm - 4pm; Closed Fridays.",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [
+    "St. George"
+  ],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Chittenden-7",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-7.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Chittenden-Southeast",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Southeast.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

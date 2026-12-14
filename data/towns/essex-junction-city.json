@@ -1,0 +1,94 @@
+{
+  "slug": "essex-junction-city",
+  "name": "Essex Junction City",
+  "type": "city",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "City Clerk",
+    "name": "Susan McNamara-Hill",
+    "email": "smcnamarahill@essexjunction.org",
+    "phone": "(802) 878-6944",
+    "fax": "802-878-6946",
+    "office": {
+      "street": "2 Lincoln Street",
+      "city": "Essex Junction City",
+      "state": "VT",
+      "zip": "05452"
+    },
+    "mailing": {
+      "street": "2 Lincoln St",
+      "city": "Essex Junction",
+      "state": "VT",
+      "zip": "05452"
+    },
+    "hours": "M - F 8am - 4:30pm, except federal and state holidays",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-22",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf"
+      },
+      {
+        "id": "Chittenden-23",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-23.pdf"
+      },
+      {
+        "id": "Chittenden-24",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-24.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "title": "17 V.S.A. § 1893b — House of Representatives Districts",
+        "url": "https://legislature.vermont.gov/statutes/section/17/034/01893b"
+      }
+    ]
+  },
+  "senate": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-Central",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Central.pdf"
+      },
+      {
+        "id": "Chittenden-North",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-North.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "title": "2022 Acts and Resolves No. 89 (H.722), as enacted — Senate districts, Sec. 3",
+        "url": "https://legislature.vermont.gov/Documents/2022/Docs/ACTS/ACT089/ACT089%20As%20Enacted.pdf"
+      }
+    ]
+  },
+  "note": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city (July 1, 2022). Check your exact House and Senate districts with the city clerk."
+}

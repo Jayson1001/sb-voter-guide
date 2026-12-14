@@ -1,0 +1,71 @@
+{
+  "slug": "northfield",
+  "name": "Northfield",
+  "type": "town",
+  "county": "Washington",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Kim Pedley",
+    "email": "kpedley@northfield.vt.us",
+    "phone": "(802) 485-5421",
+    "fax": "802-485-8426",
+    "office": {
+      "street": "51 S Main St",
+      "city": "Northfield",
+      "state": "VT",
+      "zip": "05663"
+    },
+    "mailing": {
+      "street": "51 S Main St",
+      "city": "Northfield",
+      "state": "VT",
+      "zip": "05663"
+    },
+    "hours": "M - F 8am - 4:30pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington-1",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-1.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Washington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

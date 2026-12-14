@@ -1,0 +1,81 @@
+{
+  "slug": "brattleboro",
+  "name": "Brattleboro",
+  "type": "town",
+  "county": "Windham",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Hilary Francis",
+    "email": "hfrancis@brattleboro.gov",
+    "phone": "(802) 251-8157",
+    "fax": "N/A",
+    "office": {
+      "street": "230 Main St",
+      "city": "Brattleboro",
+      "state": "VT",
+      "zip": "05301"
+    },
+    "mailing": {
+      "street": "230 Main St",
+      "city": "Brattleboro",
+      "state": "VT",
+      "zip": "05301"
+    },
+    "hours": "M - F 8:30am - 12pm, 1pm - 5pm. Closed the Monday before Town Meeting Day. Closed the day after each regularly scheduled election. Beginning May 13, 2026, the Brattleboro Town Clerk's Office will be closed to the public every Wednesday.",
+    "closedBeforeElection": "Closed the Monday before Town Meeting Day. Closed the day after each regularly scheduled election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Windham-7",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-7.pdf"
+      },
+      {
+        "id": "Windham-8",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-8.pdf"
+      },
+      {
+        "id": "Windham-9",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-9.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windham.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "cambridge",
+  "name": "Cambridge",
+  "type": "town",
+  "county": "Lamoille",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Dana Warren",
+    "email": "dana@cambridgevt.org",
+    "phone": "(802) 644-2251",
+    "fax": "802-644-8348",
+    "office": {
+      "street": "85 Church St",
+      "city": "Jeffersonville",
+      "state": "VT",
+      "zip": "05464"
+    },
+    "mailing": {
+      "street": "PO Box 127",
+      "city": "Jeffersonville",
+      "state": "VT",
+      "zip": "05464"
+    },
+    "hours": "M - Th 8am - 4pm; F 8am - 1pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille-3",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-3.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Lamoille.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

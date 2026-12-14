@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "Addison-1",
+    "slug": "addison-1",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-1.pdf",
+    "towns": [
+      "middlebury"
+    ]
+  },
+  {
+    "id": "Addison-2",
+    "slug": "addison-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-2.pdf",
+    "towns": [
+      "cornwall",
+      "goshen",
+      "leicester",
+      "ripton",
+      "salisbury"
+    ]
+  },
+  {
+    "id": "Addison-3",
+    "slug": "addison-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-3.pdf",
+    "towns": [
+      "addison",
+      "ferrisburgh",
+      "new-haven",
+      "panton",
+      "vergennes",
+      "waltham"
+    ]
+  },
+  {
+    "id": "Addison-4",
+    "slug": "addison-4",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-4.pdf",
+    "towns": [
+      "bristol",
+      "lincoln",
+      "monkton",
+      "starksboro"
+    ]
+  },
+  {
+    "id": "Addison-5",
+    "slug": "addison-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-5.pdf",
+    "towns": [
+      "bridport",
+      "middlebury",
+      "new-haven",
+      "weybridge"
+    ]
+  },
+  {
+    "id": "Addison-Rutland",
+    "slug": "addison-rutland",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-Rutland.pdf",
+    "towns": [
+      "hubbardton",
+      "orwell",
+      "shoreham",
+      "sudbury",
+      "whiting"
+    ]
+  },
+  {
+    "id": "Bennington-1",
+    "slug": "bennington-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-1.pdf",
+    "towns": [
+      "pownal",
+      "readsboro",
+      "searsburg",
+      "stamford",
+      "woodford"
+    ]
+  },
+  {
+    "id": "Bennington-2",
+    "slug": "bennington-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-2.pdf",
+    "towns": [
+      "bennington"
+    ]
+  },
+  {
+    "id": "Bennington-3",
+    "slug": "bennington-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-3.pdf",
+    "towns": [
+      "shaftsbury",
+      "sunderland"
+    ]
+  },
+  {
+    "id": "Bennington-4",
+    "slug": "bennington-4",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-4.pdf",
+    "towns": [
+      "arlington",
+      "manchester",
+      "sandgate",
+      "sunderland"
+    ]
+  },
+  {
+    "id": "Bennington-5",
+    "slug": "bennington-5",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-5.pdf",
+    "towns": [
+      "bennington",
+      "pownal"
+    ]
+  },
+  {
+    "id": "Bennington-Rutland",
+    "slug": "bennington-rutland",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-Rutland.pdf",
+    "towns": [
+      "danby",
+      "dorset",
+      "landgrove",
+      "mount-tabor",
+      "peru"
+    ]
+  },
+  {
+    "id": "Caledonia-1",
+    "slug": "caledonia-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-1.pdf",
+    "towns": [
+      "barnet",
+      "ryegate",
+      "waterford"
+    ]
+  },
+  {
+    "id": "Caledonia-2",
+    "slug": "caledonia-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-2.pdf",
+    "towns": [
+      "hardwick",
+      "stannard",
+      "walden"
+    ]
+  },
+  {
+    "id": "Caledonia-3",
+    "slug": "caledonia-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-3.pdf",
+    "towns": [
+      "lyndon",
+      "newark",
+      "sheffield",
+      "sutton",
+      "wheelock"
+    ]
+  },
+  {
+    "id": "Caledonia-Essex",
+    "slug": "caledonia-essex",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-Essex.pdf",
+    "towns": [
+      "concord",
+      "kirby",
+      "saint-johnsbury"
+    ]
+  },
+  {
+    "id": "Caledonia-Washington",
+    "slug": "caledonia-washington",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-Washington.pdf",
+    "towns": [
+      "cabot",
+      "danville",
+      "peacham"
+    ]
+  },
+  {
+    "id": "Chittenden-1",
+    "slug": "chittenden-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-1.pdf",
+    "towns": [
+      "richmond"
+    ]
+  },
+  {
+    "id": "Chittenden-2",
+    "slug": "chittenden-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-2.pdf",
+    "towns": [
+      "williston"
+    ]
+  },
+  {
+    "id": "Chittenden-3",
+    "slug": "chittenden-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-3.pdf",
+    "towns": [
+      "jericho",
+      "underhill"
+    ]
+  },
+  {
+    "id": "Chittenden-4",
+    "slug": "chittenden-4",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-4.pdf",
+    "towns": [
+      "hinesburg"
+    ]
+  },
+  {
+    "id": "Chittenden-5",
+    "slug": "chittenden-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-5.pdf",
+    "towns": [
+      "charlotte",
+      "hinesburg"
+    ]
+  },
+  {
+    "id": "Chittenden-6",
+    "slug": "chittenden-6",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-6.pdf",
+    "towns": [
+      "shelburne"
+    ]
+  },
+  {
+    "id": "Chittenden-7",
+    "slug": "chittenden-7",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-7.pdf",
+    "towns": [
+      "saint-george",
+      "shelburne"
+    ]
+  },
+  {
+    "id": "Chittenden-8",
+    "slug": "chittenden-8",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-8.pdf",
+    "towns": [
+      "south-burlington",
+      "williston"
+    ]
+  },
+  {
+    "id": "Chittenden-9",
+    "slug": "chittenden-9",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-9.pdf",
+    "towns": [
+      "south-burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-10",
+    "slug": "chittenden-10",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-10.pdf",
+    "towns": [
+      "south-burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-11",
+    "slug": "chittenden-11",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-11.pdf",
+    "towns": [
+      "south-burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-12",
+    "slug": "chittenden-12",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-12.pdf",
+    "towns": [
+      "south-burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-13",
+    "slug": "chittenden-13",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-13.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-14",
+    "slug": "chittenden-14",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-14.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-15",
+    "slug": "chittenden-15",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-15.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-16",
+    "slug": "chittenden-16",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-16.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-17",
+    "slug": "chittenden-17",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-17.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-18",
+    "slug": "chittenden-18",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-18.pdf",
+    "towns": [
+      "burlington"
+    ]
+  },
+  {
+    "id": "Chittenden-19",
+    "slug": "chittenden-19",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-19.pdf",
+    "towns": [
+      "colchester"
+    ]
+  },
+  {
+    "id": "Chittenden-20",
+    "slug": "chittenden-20",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-20.pdf",
+    "towns": [
+      "colchester"
+    ]
+  },
+  {
+    "id": "Chittenden-21",
+    "slug": "chittenden-21",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-21.pdf",
+    "towns": [
+      "winooski"
+    ]
+  },
+  {
+    "id": "Chittenden-22",
+    "slug": "chittenden-22",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf",
+    "towns": [
+      "essex-junction-city",
+      "essex-town"
+    ]
+  },
+  {
+    "id": "Chittenden-23",
+    "slug": "chittenden-23",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-23.pdf",
+    "towns": [
+      "essex-junction-city",
+      "essex-town"
+    ]
+  },
+  {
+    "id": "Chittenden-24",
+    "slug": "chittenden-24",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-24.pdf",
+    "towns": [
+      "essex-junction-city",
+      "essex-town"
+    ]
+  },
+  {
+    "id": "Chittenden-25",
+    "slug": "chittenden-25",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-25.pdf",
+    "towns": [
+      "milton",
+      "westford"
+    ]
+  },
+  {
+    "id": "Chittenden-Franklin",
+    "slug": "chittenden-franklin",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-Franklin.pdf",
+    "towns": [
+      "georgia",
+      "milton"
+    ]
+  },
+  {
+    "id": "Essex-Caledonia",
+    "slug": "essex-caledonia",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Essex-Caledonia.pdf",
+    "towns": [
+      "bloomfield",
+      "brunswick",
+      "burke",
+      "east-haven",
+      "granby",
+      "guildhall",
+      "lunenburg",
+      "maidstone",
+      "victory"
+    ]
+  },
+  {
+    "id": "Essex-Orleans",
+    "slug": "essex-orleans",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Essex-Orleans.pdf",
+    "towns": [
+      "brighton",
+      "canaan",
+      "charleston",
+      "holland",
+      "lemington",
+      "morgan",
+      "norton"
+    ]
+  },
+  {
+    "id": "Franklin-1",
+    "slug": "franklin-1",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-1.pdf",
+    "towns": [
+      "fairfax",
+      "georgia"
+    ]
+  },
+  {
+    "id": "Franklin-2",
+    "slug": "franklin-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-2.pdf",
+    "towns": [
+      "saint-albans-town"
+    ]
+  },
+  {
+    "id": "Franklin-3",
+    "slug": "franklin-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-3.pdf",
+    "towns": [
+      "saint-albans-city"
+    ]
+  },
+  {
+    "id": "Franklin-4",
+    "slug": "franklin-4",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-4.pdf",
+    "towns": [
+      "sheldon",
+      "swanton"
+    ]
+  },
+  {
+    "id": "Franklin-5",
+    "slug": "franklin-5",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-5.pdf",
+    "towns": [
+      "berkshire",
+      "franklin",
+      "highgate",
+      "richford"
+    ]
+  },
+  {
+    "id": "Franklin-6",
+    "slug": "franklin-6",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-6.pdf",
+    "towns": [
+      "bakersfield",
+      "fairfield",
+      "fletcher"
+    ]
+  },
+  {
+    "id": "Franklin-7",
+    "slug": "franklin-7",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-7.pdf",
+    "towns": [
+      "enosburgh",
+      "montgomery"
+    ]
+  },
+  {
+    "id": "Franklin-8",
+    "slug": "franklin-8",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-8.pdf",
+    "towns": [
+      "saint-albans-city",
+      "saint-albans-town"
+    ]
+  },
+  {
+    "id": "Grand Isle-Chittenden",
+    "slug": "grand-isle-chittenden",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Grand%20Isle-Chittenden.pdf",
+    "towns": [
+      "alburgh",
+      "grand-isle",
+      "isle-la-motte",
+      "milton",
+      "north-hero",
+      "south-hero"
+    ]
+  },
+  {
+    "id": "Lamoille-1",
+    "slug": "lamoille-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-1.pdf",
+    "towns": [
+      "stowe"
+    ]
+  },
+  {
+    "id": "Lamoille-2",
+    "slug": "lamoille-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-2.pdf",
+    "towns": [
+      "belvidere",
+      "hyde-park",
+      "johnson",
+      "wolcott"
+    ]
+  },
+  {
+    "id": "Lamoille-3",
+    "slug": "lamoille-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-3.pdf",
+    "towns": [
+      "cambridge",
+      "waterville"
+    ]
+  },
+  {
+    "id": "Lamoille-Washington",
+    "slug": "lamoille-washington",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-Washington.pdf",
+    "towns": [
+      "elmore",
+      "morristown",
+      "stowe",
+      "woodbury",
+      "worcester"
+    ]
+  },
+  {
+    "id": "Orange-1",
+    "slug": "orange-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-1.pdf",
+    "towns": [
+      "corinth",
+      "orange",
+      "vershire",
+      "washington"
+    ]
+  },
+  {
+    "id": "Orange-2",
+    "slug": "orange-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-2.pdf",
+    "towns": [
+      "bradford",
+      "fairlee",
+      "west-fairlee"
+    ]
+  },
+  {
+    "id": "Orange-3",
+    "slug": "orange-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-3.pdf",
+    "towns": [
+      "chelsea",
+      "williamstown"
+    ]
+  },
+  {
+    "id": "Orange-Caledonia",
+    "slug": "orange-caledonia",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Caledonia.pdf",
+    "towns": [
+      "groton",
+      "newbury",
+      "topsham"
+    ]
+  },
+  {
+    "id": "Orange-Washington-Addison",
+    "slug": "orange-washington-addison",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Washington-Addison.pdf",
+    "towns": [
+      "braintree",
+      "brookfield",
+      "granville",
+      "randolph",
+      "roxbury"
+    ]
+  },
+  {
+    "id": "Orleans-1",
+    "slug": "orleans-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-1.pdf",
+    "towns": [
+      "derby"
+    ]
+  },
+  {
+    "id": "Orleans-2",
+    "slug": "orleans-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-2.pdf",
+    "towns": [
+      "newport-city"
+    ]
+  },
+  {
+    "id": "Orleans-3",
+    "slug": "orleans-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-3.pdf",
+    "towns": [
+      "barton",
+      "brownington",
+      "westmore"
+    ]
+  },
+  {
+    "id": "Orleans-4",
+    "slug": "orleans-4",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-4.pdf",
+    "towns": [
+      "albany",
+      "craftsbury",
+      "glover",
+      "greensboro"
+    ]
+  },
+  {
+    "id": "Orleans-Lamoille",
+    "slug": "orleans-lamoille",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-Lamoille.pdf",
+    "towns": [
+      "coventry",
+      "eden",
+      "irasburg",
+      "jay",
+      "lowell",
+      "newport-town",
+      "troy",
+      "westfield"
+    ]
+  },
+  {
+    "id": "Rutland-1",
+    "slug": "rutland-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-1.pdf",
+    "towns": [
+      "ira",
+      "poultney",
+      "wells"
+    ]
+  },
+  {
+    "id": "Rutland-2",
+    "slug": "rutland-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-2.pdf",
+    "towns": [
+      "clarendon",
+      "rutland-town",
+      "wallingford",
+      "west-rutland"
+    ]
+  },
+  {
+    "id": "Rutland-3",
+    "slug": "rutland-3",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-3.pdf",
+    "towns": [
+      "castleton"
+    ]
+  },
+  {
+    "id": "Rutland-4",
+    "slug": "rutland-4",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-4.pdf",
+    "towns": [
+      "rutland-city",
+      "rutland-town"
+    ]
+  },
+  {
+    "id": "Rutland-5",
+    "slug": "rutland-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-5.pdf",
+    "towns": [
+      "rutland-city"
+    ]
+  },
+  {
+    "id": "Rutland-6",
+    "slug": "rutland-6",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-6.pdf",
+    "towns": [
+      "rutland-city"
+    ]
+  },
+  {
+    "id": "Rutland-7",
+    "slug": "rutland-7",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-7.pdf",
+    "towns": [
+      "rutland-city"
+    ]
+  },
+  {
+    "id": "Rutland-8",
+    "slug": "rutland-8",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-8.pdf",
+    "towns": [
+      "pittsford",
+      "proctor"
+    ]
+  },
+  {
+    "id": "Rutland-9",
+    "slug": "rutland-9",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-9.pdf",
+    "towns": [
+      "brandon"
+    ]
+  },
+  {
+    "id": "Rutland-10",
+    "slug": "rutland-10",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-10.pdf",
+    "towns": [
+      "benson",
+      "fair-haven",
+      "west-haven"
+    ]
+  },
+  {
+    "id": "Rutland-11",
+    "slug": "rutland-11",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-11.pdf",
+    "towns": [
+      "chittenden",
+      "killington",
+      "mendon",
+      "pittsfield"
+    ]
+  },
+  {
+    "id": "Rutland-Bennington",
+    "slug": "rutland-bennington",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-Bennington.pdf",
+    "towns": [
+      "middletown-springs",
+      "pawlet",
+      "rupert",
+      "tinmouth",
+      "wells"
+    ]
+  },
+  {
+    "id": "Rutland-Windsor",
+    "slug": "rutland-windsor",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-Windsor.pdf",
+    "towns": [
+      "ludlow",
+      "mount-holly",
+      "shrewsbury"
+    ]
+  },
+  {
+    "id": "Washington-1",
+    "slug": "washington-1",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-1.pdf",
+    "towns": [
+      "berlin",
+      "northfield"
+    ]
+  },
+  {
+    "id": "Washington-2",
+    "slug": "washington-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-2.pdf",
+    "towns": [
+      "duxbury",
+      "fayston",
+      "moretown",
+      "waitsfield",
+      "warren"
+    ]
+  },
+  {
+    "id": "Washington-3",
+    "slug": "washington-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-3.pdf",
+    "towns": [
+      "barre-city"
+    ]
+  },
+  {
+    "id": "Washington-4",
+    "slug": "washington-4",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-4.pdf",
+    "towns": [
+      "montpelier"
+    ]
+  },
+  {
+    "id": "Washington-5",
+    "slug": "washington-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-5.pdf",
+    "towns": [
+      "east-montpelier",
+      "middlesex"
+    ]
+  },
+  {
+    "id": "Washington-6",
+    "slug": "washington-6",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-6.pdf",
+    "towns": [
+      "calais",
+      "marshfield",
+      "plainfield"
+    ]
+  },
+  {
+    "id": "Washington-Chittenden",
+    "slug": "washington-chittenden",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-Chittenden.pdf",
+    "towns": [
+      "bolton",
+      "huntington",
+      "waterbury"
+    ]
+  },
+  {
+    "id": "Washington-Orange",
+    "slug": "washington-orange",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-Orange.pdf",
+    "towns": [
+      "barre-town",
+      "williamstown"
+    ]
+  },
+  {
+    "id": "Windham-1",
+    "slug": "windham-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-1.pdf",
+    "towns": [
+      "guilford",
+      "vernon"
+    ]
+  },
+  {
+    "id": "Windham-2",
+    "slug": "windham-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-2.pdf",
+    "towns": [
+      "dover",
+      "jamaica",
+      "stratton",
+      "wardsboro"
+    ]
+  },
+  {
+    "id": "Windham-3",
+    "slug": "windham-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-3.pdf",
+    "towns": [
+      "brookline",
+      "rockingham",
+      "westminster"
+    ]
+  },
+  {
+    "id": "Windham-4",
+    "slug": "windham-4",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-4.pdf",
+    "towns": [
+      "dummerston",
+      "putney"
+    ]
+  },
+  {
+    "id": "Windham-5",
+    "slug": "windham-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-5.pdf",
+    "towns": [
+      "marlboro",
+      "newfane",
+      "townshend"
+    ]
+  },
+  {
+    "id": "Windham-6",
+    "slug": "windham-6",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-6.pdf",
+    "towns": [
+      "halifax",
+      "whitingham",
+      "wilmington"
+    ]
+  },
+  {
+    "id": "Windham-7",
+    "slug": "windham-7",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-7.pdf",
+    "towns": [
+      "brattleboro"
+    ]
+  },
+  {
+    "id": "Windham-8",
+    "slug": "windham-8",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-8.pdf",
+    "towns": [
+      "brattleboro"
+    ]
+  },
+  {
+    "id": "Windham-9",
+    "slug": "windham-9",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-9.pdf",
+    "towns": [
+      "brattleboro"
+    ]
+  },
+  {
+    "id": "Windham-Windsor-Bennington",
+    "slug": "windham-windsor-bennington",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-Windsor-Bennington.pdf",
+    "towns": [
+      "andover",
+      "londonderry",
+      "weston",
+      "winhall"
+    ]
+  },
+  {
+    "id": "Windsor-1",
+    "slug": "windsor-1",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-1.pdf",
+    "towns": [
+      "hartland",
+      "west-windsor",
+      "windsor"
+    ]
+  },
+  {
+    "id": "Windsor-2",
+    "slug": "windsor-2",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-2.pdf",
+    "towns": [
+      "baltimore",
+      "cavendish",
+      "weathersfield"
+    ]
+  },
+  {
+    "id": "Windsor-3",
+    "slug": "windsor-3",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-3.pdf",
+    "towns": [
+      "springfield"
+    ]
+  },
+  {
+    "id": "Windsor-4",
+    "slug": "windsor-4",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-4.pdf",
+    "towns": [
+      "barnard",
+      "bridgewater",
+      "hartford",
+      "pomfret"
+    ]
+  },
+  {
+    "id": "Windsor-5",
+    "slug": "windsor-5",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-5.pdf",
+    "towns": [
+      "plymouth",
+      "reading",
+      "woodstock"
+    ]
+  },
+  {
+    "id": "Windsor-6",
+    "slug": "windsor-6",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-6.pdf",
+    "towns": [
+      "hartford"
+    ]
+  },
+  {
+    "id": "Windsor-Addison",
+    "slug": "windsor-addison",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Addison.pdf",
+    "towns": [
+      "bethel",
+      "hancock",
+      "rochester",
+      "stockbridge"
+    ]
+  },
+  {
+    "id": "Windsor-Orange-1",
+    "slug": "windsor-orange-1",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-1.pdf",
+    "towns": [
+      "royalton",
+      "tunbridge"
+    ]
+  },
+  {
+    "id": "Windsor-Orange-2",
+    "slug": "windsor-orange-2",
+    "chamber": "house",
+    "members": 2,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-2.pdf",
+    "towns": [
+      "norwich",
+      "sharon",
+      "strafford",
+      "thetford"
+    ]
+  },
+  {
+    "id": "Windsor-Windham",
+    "slug": "windsor-windham",
+    "chamber": "house",
+    "members": 1,
+    "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Windham.pdf",
+    "towns": [
+      "athens",
+      "chester",
+      "grafton",
+      "windham"
+    ]
+  }
+]

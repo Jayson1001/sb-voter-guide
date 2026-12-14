@@ -1,0 +1,71 @@
+{
+  "slug": "rochester",
+  "name": "Rochester",
+  "type": "town",
+  "county": "Windsor",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Julia Smith",
+    "email": "townclerk@rochestervermont.org",
+    "phone": "(802) 767-3631",
+    "fax": "N/A",
+    "office": {
+      "street": "67 School St",
+      "city": "Rochester",
+      "state": "VT",
+      "zip": "05767"
+    },
+    "mailing": {
+      "street": "PO Box 238",
+      "city": "Rochester",
+      "state": "VT",
+      "zip": "05767"
+    },
+    "hours": "M - Th 9am - 5pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor-Addison",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

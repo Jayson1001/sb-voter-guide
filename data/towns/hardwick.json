@@ -1,0 +1,71 @@
+{
+  "slug": "hardwick",
+  "name": "Hardwick",
+  "type": "town",
+  "county": "Caledonia",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Tonia Chase",
+    "email": "tonia.chase@hardwickvt.gov",
+    "phone": "(802) 472-5971",
+    "fax": "N/A",
+    "office": {
+      "street": "20 Church St",
+      "city": "Hardwick",
+      "state": "VT",
+      "zip": "05843"
+    },
+    "mailing": {
+      "street": "PO Box 523",
+      "city": "Hardwick",
+      "state": "VT",
+      "zip": "05843"
+    },
+    "hours": "M - Th 7:30am - 4:30pm; F 7:30am - 11:30am",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Caledonia-2",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Caledonia",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Caledonia.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

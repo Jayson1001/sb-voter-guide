@@ -1,0 +1,71 @@
+{
+  "slug": "rockingham",
+  "name": "Rockingham",
+  "type": "town",
+  "county": "Windham",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Kathleen Kelly",
+    "email": "clerk@rockbf.org",
+    "phone": "(802) 463-4336",
+    "fax": "802-463-1228",
+    "office": {
+      "street": "7 Square",
+      "city": "Bellows Falls",
+      "state": "VT",
+      "zip": "05101"
+    },
+    "mailing": {
+      "street": "PO Box 339",
+      "city": "Bellows Falls",
+      "state": "VT",
+      "zip": "05101"
+    },
+    "hours": "M - Th 7:30am - 4:30pm; F 7:30am - 11:30am",
+    "closedBeforeElection": "We close at 2pm the day before an election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham-3",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-3.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windham.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

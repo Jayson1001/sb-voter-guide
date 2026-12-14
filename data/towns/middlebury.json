@@ -1,0 +1,76 @@
+{
+  "slug": "middlebury",
+  "name": "Middlebury",
+  "type": "town",
+  "county": "Addison",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Karin Mott",
+    "email": "kmott@townofmiddlebury.org",
+    "phone": "(802) 388-8100",
+    "fax": "802-458-8019",
+    "office": {
+      "street": "77 Main St",
+      "city": "Middlebury",
+      "state": "VT",
+      "zip": "05753"
+    },
+    "mailing": {
+      "street": "77 Main St",
+      "city": "Middlebury",
+      "state": "VT",
+      "zip": "05753"
+    },
+    "hours": "M - Th 8am - 5pm",
+    "closedBeforeElection": "Our offices are typically closed the day before an election because we must set up for the election off-site.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Addison-1",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-1.pdf"
+      },
+      {
+        "id": "Addison-5",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-5.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

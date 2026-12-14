@@ -1,0 +1,71 @@
+{
+  "slug": "winhall",
+  "name": "Winhall",
+  "type": "town",
+  "county": "Bennington",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Elizabeth Grant",
+    "email": "winclerk@winhall.org",
+    "phone": "(802) 297-2122",
+    "fax": "N/A",
+    "office": {
+      "street": "115 VT Route 30",
+      "city": "Winhall",
+      "state": "VT",
+      "zip": "05340"
+    },
+    "mailing": {
+      "street": "115 VT Route 30",
+      "city": "Winhall",
+      "state": "VT",
+      "zip": "05340"
+    },
+    "hours": "M - Th 8am - 1pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham-Windsor-Bennington",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-Windsor-Bennington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Bennington",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Bennington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

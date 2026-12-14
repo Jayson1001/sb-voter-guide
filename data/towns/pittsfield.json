@@ -1,0 +1,71 @@
+{
+  "slug": "pittsfield",
+  "name": "Pittsfield",
+  "type": "town",
+  "county": "Rutland",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Tricia Abbondelo",
+    "email": "townclerk@pittsfieldvt.com",
+    "phone": "(802) 746-8170",
+    "fax": "802-746-8170",
+    "office": {
+      "street": "40 Village Grn",
+      "city": "Pittsfield",
+      "state": "VT",
+      "zip": "05762"
+    },
+    "mailing": {
+      "street": "PO Box 556",
+      "city": "Pittsfield",
+      "state": "VT",
+      "zip": "05762"
+    },
+    "hours": "T, Th 8am - 4pm; W 9am - 5pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Rutland-11",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-11.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windsor.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

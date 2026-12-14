@@ -1,0 +1,71 @@
+{
+  "slug": "brookfield",
+  "name": "Brookfield",
+  "type": "town",
+  "county": "Orange",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Carol Monness",
+    "email": "townclerk@brookfieldvt.org",
+    "phone": "(802) 276-3352",
+    "fax": "802-276-3926",
+    "office": {
+      "street": "40 Ralph Rd",
+      "city": "Brookfield",
+      "state": "VT",
+      "zip": "05036"
+    },
+    "mailing": {
+      "street": "PO Box 463",
+      "city": "Brookfield",
+      "state": "VT",
+      "zip": "05036"
+    },
+    "hours": "T - Th 8:30am - 4:30pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orange-Washington-Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Washington-Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orange",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Orange.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

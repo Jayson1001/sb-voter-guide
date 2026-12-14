@@ -1,0 +1,71 @@
+{
+  "slug": "sheldon",
+  "name": "Sheldon",
+  "type": "town",
+  "county": "Franklin",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Jane Lanza",
+    "email": "tc@sheldonvt.com",
+    "phone": "(802) 933-2524",
+    "fax": "N/A",
+    "office": {
+      "street": "1640 Main St",
+      "city": "Sheldon",
+      "state": "VT",
+      "zip": "05483"
+    },
+    "mailing": {
+      "street": "1640 Main St",
+      "city": "Sheldon",
+      "state": "VT",
+      "zip": "05483"
+    },
+    "hours": "M, T, T, F 8am - 4pm; W 8am - 5:30pm. Closed daily 12pm - 1pm.",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Franklin-4",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-4.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Franklin",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Franklin.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}
