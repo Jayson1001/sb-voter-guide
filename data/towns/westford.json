@@ -1,0 +1,71 @@
+{
+  "slug": "westford",
+  "name": "Westford",
+  "type": "town",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Callie Hamdy",
+    "email": "townclerk@westfordvt.us",
+    "phone": "(802) 878-4587",
+    "fax": "802-879-6503",
+    "office": {
+      "street": "1713 VT Route 128",
+      "city": "Westford",
+      "state": "VT",
+      "zip": "05494"
+    },
+    "mailing": {
+      "street": "1713 VT Route 128",
+      "city": "Westford",
+      "state": "VT",
+      "zip": "05494"
+    },
+    "hours": "M - Th 8:30am - 4:30pm; F 8:30am - 1pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Chittenden-25",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-25.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Chittenden-North",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-North.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

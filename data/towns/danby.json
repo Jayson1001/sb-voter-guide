@@ -1,0 +1,71 @@
+{
+  "slug": "danby",
+  "name": "Danby",
+  "type": "town",
+  "county": "Rutland",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Janice Arnold",
+    "email": "danbytownclerk@vermontel.net",
+    "phone": "(802) 293-5136",
+    "fax": "802-293-5311",
+    "office": {
+      "street": "130 Brook Rd",
+      "city": "Danby",
+      "state": "VT",
+      "zip": "05739"
+    },
+    "mailing": {
+      "street": "PO Box 231",
+      "city": "Danby",
+      "state": "VT",
+      "zip": "05739"
+    },
+    "hours": "M - Th 9am - 12pm, 1pm - 3pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Bennington-Rutland",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Rutland",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

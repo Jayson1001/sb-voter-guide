@@ -1,0 +1,71 @@
+{
+  "slug": "wardsboro",
+  "name": "Wardsboro",
+  "type": "town",
+  "county": "Windham",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Michelle Hull",
+    "email": "wardsboro.townoffice@gmail.com",
+    "phone": "(802) 896-6055",
+    "fax": "802-896-1000",
+    "office": {
+      "street": "71 Main St",
+      "city": "Wardsboro",
+      "state": "VT",
+      "zip": "05355"
+    },
+    "mailing": {
+      "street": "PO Box 48",
+      "city": "Wardsboro",
+      "state": "VT",
+      "zip": "05355"
+    },
+    "hours": "M - Th & 1st F/mo 8am - 12pm, 1pm - 5pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham-2",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windham.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

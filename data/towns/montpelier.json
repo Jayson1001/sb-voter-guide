@@ -1,0 +1,71 @@
+{
+  "slug": "montpelier",
+  "name": "Montpelier",
+  "type": "city",
+  "county": "Washington",
+  "clerk": {
+    "title": "City Clerk",
+    "name": "John Odum",
+    "email": "jodum@montpelier-vt.org",
+    "phone": "(802) 262-6263",
+    "fax": "N/A",
+    "office": {
+      "street": "39 Main St",
+      "city": "Montpelier",
+      "state": "VT",
+      "zip": "05602"
+    },
+    "mailing": {
+      "street": "39 Main St",
+      "city": "Montpelier",
+      "state": "VT",
+      "zip": "05602"
+    },
+    "hours": "M - F 8am - 4:30pm",
+    "closedBeforeElection": "No office closures before elections.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington-4",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-4.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Washington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

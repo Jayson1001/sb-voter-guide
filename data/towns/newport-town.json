@@ -1,0 +1,75 @@
+{
+  "slug": "newport-town",
+  "name": "Newport Town",
+  "type": "town",
+  "county": "Orleans",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Hannah Roberts",
+    "email": "nctownclerk@comcast.net",
+    "phone": "(802) 334-6442",
+    "fax": "N/A",
+    "office": {
+      "street": "102 Vance Hill",
+      "city": "Newport Town",
+      "state": "VT",
+      "zip": "05857"
+    },
+    "mailing": {
+      "street": "PO Box 85",
+      "city": "Newport Center",
+      "state": "VT",
+      "zip": "05857"
+    },
+    "hours": "M - W 7am - 3:30pm; Th 7am - 5:30pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orleans-Lamoille",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-Lamoille.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "title": "17 V.S.A. § 1893b — House of Representatives Districts",
+        "url": "https://legislature.vermont.gov/statutes/section/17/034/01893b"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orleans",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Orleans.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

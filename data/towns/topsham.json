@@ -1,0 +1,71 @@
+{
+  "slug": "topsham",
+  "name": "Topsham",
+  "type": "town",
+  "county": "Orange",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Karen Walker",
+    "email": "topshamvt@outlook.com",
+    "phone": "(802) 439-5505",
+    "fax": "N/A",
+    "office": {
+      "street": "6 Harts Rd",
+      "city": "Topsham",
+      "state": "VT",
+      "zip": "05076"
+    },
+    "mailing": {
+      "street": "PO Box 69",
+      "city": "Topsham",
+      "state": "VT",
+      "zip": "05076"
+    },
+    "hours": "M 1pm - 6pm; T, Th, F 9am - 4pm. Closed Wednesday",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orange-Caledonia",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Caledonia.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orange",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Orange.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

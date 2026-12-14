@@ -1,0 +1,81 @@
+{
+  "slug": "milton",
+  "name": "Milton",
+  "type": "town",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Kristin Beers",
+    "email": "kbeers@miltonvt.gov",
+    "phone": "(802) 893-4111",
+    "fax": "N/A",
+    "office": {
+      "street": "43 Bombardier Rd",
+      "city": "Milton",
+      "state": "VT",
+      "zip": "05468"
+    },
+    "mailing": {
+      "street": "PO Box 18",
+      "city": "Milton",
+      "state": "VT",
+      "zip": "05468"
+    },
+    "hours": "M - F 8am - 5pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-25",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-25.pdf"
+      },
+      {
+        "id": "Chittenden-Franklin",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-Franklin.pdf"
+      },
+      {
+        "id": "Grand Isle-Chittenden",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Grand%20Isle-Chittenden.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Chittenden-North",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-North.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

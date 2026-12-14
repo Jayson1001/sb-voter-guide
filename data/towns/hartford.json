@@ -1,0 +1,76 @@
+{
+  "slug": "hartford",
+  "name": "Hartford",
+  "type": "town",
+  "county": "Windsor",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Lisa O'Neil",
+    "email": "loneil@hartford-vt.org",
+    "phone": "(802) 295-2785",
+    "fax": "N/A",
+    "office": {
+      "street": "171 Bridge St",
+      "city": "White River Jct",
+      "state": "VT",
+      "zip": "05001"
+    },
+    "mailing": {
+      "street": "171 Bridge St",
+      "city": "White River Junction",
+      "state": "VT",
+      "zip": "05001"
+    },
+    "hours": "M - F 8am - 5pm, except holidays. Closed at noon on day before any elections.",
+    "closedBeforeElection": "Closed at noon on day before any elections.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Windsor-4",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-4.pdf"
+      },
+      {
+        "id": "Windsor-6",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-6.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windsor.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

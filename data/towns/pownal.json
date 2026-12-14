@@ -1,0 +1,76 @@
+{
+  "slug": "pownal",
+  "name": "Pownal",
+  "type": "town",
+  "county": "Bennington",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Julie Weber",
+    "email": "town.clerk@townofpownal.org",
+    "phone": "(802) 823-0116",
+    "fax": "802-949-7031",
+    "office": {
+      "street": "511 Center St",
+      "city": "Pownal",
+      "state": "VT",
+      "zip": "05261"
+    },
+    "mailing": {
+      "street": "511 Center St",
+      "city": "Pownal",
+      "state": "VT",
+      "zip": "05261"
+    },
+    "hours": "M - F 9:30am - 4:30pm",
+    "closedBeforeElection": "Office closed day after election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Bennington-1",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-1.pdf"
+      },
+      {
+        "id": "Bennington-5",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-5.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Bennington",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Bennington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

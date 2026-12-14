@@ -1,0 +1,101 @@
+{
+  "slug": "burlington",
+  "name": "Burlington",
+  "type": "city",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "City Clerk",
+    "name": "Katherine Schad",
+    "email": "burlingtontownclerk@burlingtonvt.gov",
+    "phone": "(802) 865-7000",
+    "fax": "802-865-7014",
+    "office": {
+      "street": "149 Church St",
+      "city": "Burlington",
+      "state": "VT",
+      "zip": "05401"
+    },
+    "mailing": {
+      "street": "149 Church St",
+      "city": "Burlington",
+      "state": "VT",
+      "zip": "05401"
+    },
+    "hours": "M - F 8am - 4:30pm",
+    "closedBeforeElection": "Office closes at 1pm on the Monday prior to an election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-13",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-13.pdf"
+      },
+      {
+        "id": "Chittenden-14",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-14.pdf"
+      },
+      {
+        "id": "Chittenden-15",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-15.pdf"
+      },
+      {
+        "id": "Chittenden-16",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-16.pdf"
+      },
+      {
+        "id": "Chittenden-17",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-17.pdf"
+      },
+      {
+        "id": "Chittenden-18",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-18.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-Central",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Central.pdf"
+      },
+      {
+        "id": "Chittenden-Southeast",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Southeast.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

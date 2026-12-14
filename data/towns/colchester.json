@@ -1,0 +1,81 @@
+{
+  "slug": "colchester",
+  "name": "Colchester",
+  "type": "town",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Julie Graeter",
+    "email": "jgraeter@colchestervt.gov",
+    "phone": "(802) 264-5521",
+    "fax": "N/A",
+    "office": {
+      "street": "781 Blakely Rd",
+      "city": "Colchester",
+      "state": "VT",
+      "zip": "05446"
+    },
+    "mailing": {
+      "street": "781 Blakely Rd",
+      "city": "Colchester",
+      "state": "VT",
+      "zip": "05446"
+    },
+    "hours": "M - F 8am - 4:30pm",
+    "closedBeforeElection": "Town Clerk Office closes at 12pm the day before every election. The Drop Box remains open until 4:30pm on the day before every election.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-19",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-19.pdf"
+      },
+      {
+        "id": "Chittenden-20",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-20.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": true,
+    "districts": [
+      {
+        "id": "Chittenden-Central",
+        "members": 3,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Central.pdf"
+      },
+      {
+        "id": "Grand Isle",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Grand%20Isle.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

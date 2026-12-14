@@ -1,0 +1,71 @@
+{
+  "slug": "orwell",
+  "name": "Orwell",
+  "type": "town",
+  "county": "Addison",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Anna Golann",
+    "email": "clerk@townoforwellvt.org",
+    "phone": "(802) 948-2032",
+    "fax": "N/A",
+    "office": {
+      "street": "436 Main St",
+      "city": "Orwell",
+      "state": "VT",
+      "zip": "05760"
+    },
+    "mailing": {
+      "street": "PO Box 32",
+      "city": "Orwell",
+      "state": "VT",
+      "zip": "05760"
+    },
+    "hours": "M, T, Th, F 9am – 12pm, 1pm - 3:30pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison-Rutland",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

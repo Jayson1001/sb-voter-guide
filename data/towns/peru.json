@@ -1,0 +1,71 @@
+{
+  "slug": "peru",
+  "name": "Peru",
+  "type": "town",
+  "county": "Bennington",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Melinda Beebe",
+    "email": "clerk@peruvt.org",
+    "phone": "(802) 824-3065",
+    "fax": "N/A",
+    "office": {
+      "street": "402 Main St",
+      "city": "Peru",
+      "state": "VT",
+      "zip": "05152"
+    },
+    "mailing": {
+      "street": "PO Box 127",
+      "city": "Peru",
+      "state": "VT",
+      "zip": "05152"
+    },
+    "hours": "T, Th 8:30am - 4pm",
+    "closedBeforeElection": "Office closed for general elections/federal holidays.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Bennington-Rutland",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-Rutland.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Bennington",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Bennington.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

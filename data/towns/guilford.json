@@ -1,0 +1,71 @@
+{
+  "slug": "guilford",
+  "name": "Guilford",
+  "type": "town",
+  "county": "Windham",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Uriel Najera",
+    "email": "townclerk@guilfordvt.gov",
+    "phone": "(802) 254-6857",
+    "fax": "802-257-5764",
+    "office": {
+      "street": "236 School Rd",
+      "city": "Guilford",
+      "state": "VT",
+      "zip": "05301"
+    },
+    "mailing": {
+      "street": "236 School Rd",
+      "city": "Guilford",
+      "state": "VT",
+      "zip": "05301"
+    },
+    "hours": "Nov - Mar: M 10am - 4pm; T – Th 8am - 4pm // April - Oct: M 10am - 4pm; T - Th 9am - 5pm",
+    "closedBeforeElection": "The Town Clerk election week schedule: M 10am - 4pm; T 8am - 10pm (limited to election only); W 10am - 2pm; Th out of office; Closed F - Sun.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham-1",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-1.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windham",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windham.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

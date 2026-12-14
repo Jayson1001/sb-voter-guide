@@ -1,0 +1,71 @@
+{
+  "slug": "norton",
+  "name": "Norton",
+  "type": "town",
+  "county": "Essex",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Patricia O'Bin",
+    "email": "townofnorton@gmail.com",
+    "phone": "(802) 822-9935",
+    "fax": "802-822-9965",
+    "office": {
+      "street": "12 VT Route 114 E",
+      "city": "Norton",
+      "state": "VT",
+      "zip": "05907"
+    },
+    "mailing": {
+      "street": "PO Box 33",
+      "city": "Norton",
+      "state": "VT",
+      "zip": "05907"
+    },
+    "hours": "T, Th 10am - 3pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Essex-Orleans",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Essex-Orleans.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Essex",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Essex.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

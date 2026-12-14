@@ -1,0 +1,71 @@
+{
+  "slug": "eden",
+  "name": "Eden",
+  "type": "town",
+  "county": "Lamoille",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Melissa Whitcomb",
+    "email": "melissa@edenvt.org",
+    "phone": "(802) 635-2528",
+    "fax": "802-635-1724",
+    "office": {
+      "street": "71 Old Schoolhouse Rd",
+      "city": "Eden",
+      "state": "VT",
+      "zip": "05653"
+    },
+    "mailing": {
+      "street": "71 Old Schoolhouse Rd",
+      "city": "Eden",
+      "state": "VT",
+      "zip": "05653"
+    },
+    "hours": "M, W, Th 8am - 4pm; T 8am - 6pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orleans-Lamoille",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-Lamoille.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Lamoille",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Lamoille.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

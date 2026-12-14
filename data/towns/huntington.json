@@ -1,0 +1,71 @@
+{
+  "slug": "huntington",
+  "name": "Huntington",
+  "type": "town",
+  "county": "Chittenden",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Heidi Racht",
+    "email": "huntingtonclerk@gmavt.net",
+    "phone": "(802) 434-2032",
+    "fax": "N/A",
+    "office": {
+      "street": "4930 Main Rd",
+      "city": "Huntington",
+      "state": "VT",
+      "zip": "05462"
+    },
+    "mailing": {
+      "street": "4930 Main Rd",
+      "city": "Huntington",
+      "state": "VT",
+      "zip": "05462"
+    },
+    "hours": "M 8am - 7pm; T, W 8am - 5pm. Closed 12pm - 12:30pm. Closed at noon the day before an election.",
+    "closedBeforeElection": "Feel free to call: 802-434-2032 (home: 802-434-2690)",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Washington-Chittenden",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-Chittenden.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Addison",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Addison.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

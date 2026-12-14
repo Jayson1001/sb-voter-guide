@@ -1,0 +1,71 @@
+{
+  "slug": "strafford",
+  "name": "Strafford",
+  "type": "town",
+  "county": "Orange",
+  "clerk": {
+    "title": "Town Clerk",
+    "name": "Lisa Bragg",
+    "email": "townclerk@straffordvt.org",
+    "phone": "(802) 765-4411",
+    "fax": "802-765-9621",
+    "office": {
+      "street": "227 Justin Morrill Hwy",
+      "city": "Strafford",
+      "state": "VT",
+      "zip": "05072"
+    },
+    "mailing": {
+      "street": "PO Box 27",
+      "city": "Strafford",
+      "state": "VT",
+      "zip": "05072"
+    },
+    "hours": "M - Th 7:30am - 4:30pm",
+    "closedBeforeElection": null,
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+        "retrievedAt": "2026-12-14",
+        "listUpdated": "June 12, 2026"
+      }
+    ]
+  },
+  "aliases": [],
+  "house": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Windsor-Orange-2",
+        "members": 2,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "senate": {
+    "split": false,
+    "districts": [
+      {
+        "id": "Orange",
+        "members": 1,
+        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Orange.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "note": null
+}

@@ -1,0 +1,32 @@
+{
+  "clerks": {
+    "file": "town-clerk-contact-information.xlsx",
+    "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
+    "retrievedAt": "2026-12-14T02:18:33.922Z",
+    "sha256": "3334d2fc9efe4e780af17eddf84020a164101a81aa8d5b7f58633ea95065c6f3"
+  },
+  "houseByTown": {
+    "file": "house-districts-by-town.html",
+    "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
+    "retrievedAt": "2026-12-14T02:18:34.190Z",
+    "sha256": "30ee00dd060f86bc86f0aad835b8f7f8b465661082e3775ea298691c076fe350"
+  },
+  "houseTownsByDistrict": {
+    "file": "house-towns-by-district.html",
+    "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/towns-by-district",
+    "retrievedAt": "2026-12-14T02:18:34.482Z",
+    "sha256": "a1884830099576abbd2315d79278e5e0ccf98f4587f601f35aaf418fe2cfd765"
+  },
+  "senateByTown": {
+    "file": "senate-districts-by-town.html",
+    "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
+    "retrievedAt": "2026-12-14T02:18:34.735Z",
+    "sha256": "6e2c723593b665131ee2d79b3af211af3b5d38a8a4462f8a5fb41b4403d457d3"
+  },
+  "senateTownsByDistrict": {
+    "file": "senate-towns-by-district.html",
+    "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/towns-by-senate-district",
+    "retrievedAt": "2026-12-14T02:18:34.873Z",
+    "sha256": "7670af2ae3d5dfc8ec65d0fdeb5295d8afe915a8a9b944f11d98b9c45f490064"
+  }
+}
