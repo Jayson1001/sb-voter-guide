@@ -73,7 +73,7 @@ const config: Config = {
         display: ['var(--font-display)', 'Quicksand', 'sans-serif'],
         body: ['var(--font-body)', 'Nunito', 'sans-serif'],
         comic: ['var(--font-comic)', 'Bangers', 'Impact', 'sans-serif'],
-        news: ['var(--font-news)', 'Source Serif 4', 'Georgia', 'serif'],
+        news: ['var(--font-news)', '"Source Serif 4"', 'Georgia', 'serif'],
       },
       borderRadius: {
         'xl': '1rem',
