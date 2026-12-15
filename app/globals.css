@@ -201,14 +201,3 @@ body {
     size: letter;
   }
 }
-
-/* vtvoterguide: halftone dot screen, like cheap comic printing */
-.halftone {
-  background-image: radial-gradient(rgba(21, 21, 21, 0.13) 1px, transparent 1.5px);
-  background-size: 7px 7px;
-}
-.halftone-blue {
-  background-color: #1D4F99;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.2px, transparent 1.7px);
-  background-size: 8px 8px;
-}

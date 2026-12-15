@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import TownPicker from "@/components/TownPicker";
-import { Burst, Caption, Kicker, Panel, SourceNote } from "@/components/comic/Comic";
-import { getTown, towns, type Address, type Town } from "@/lib/towns";
+import { Contours, Correction, FoundIn, Label, Note, SectionHeading } from "@/components/vt/Vt";
+import { districts, getDistrict, getTown, towns, type Address, type Source, type Town } from "@/lib/towns";
 import { MY_VOTER_PAGE, SOS_TOWN_MEETING, TOWN_GUIDES, TOWN_MEETING_DAY } from "@/lib/elections";
 
 export const dynamicParams = false;
@@ -16,12 +16,18 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const t = getTown(params.slug);
   if (!t) return {};
   return {
-    title: `${t.name}, VT — town clerk, districts & Town Meeting Day | Vermont Voter Guide`,
-    description: `${t.name} (${t.county} County): your ${t.clerk.title?.toLowerCase() ?? "town clerk"}, your Vermont House and Senate districts, and Town Meeting Day, ${TOWN_MEETING_DAY.label}.`,
+    title: `${t.name}, VT: Town Meeting Day, who represents you, who to call | Vermont Voter Guide`,
+    description: `${t.name} (${t.county} County): what happens on Town Meeting Day (${TOWN_MEETING_DAY.label}), who represents ${t.name} in Montpelier, and how to reach the ${clerkTitle(t)}.`,
   };
 }
 
-const kind = (t: Town) => (t.type === "city" ? "City" : "Town");
+const HOUSE_SEATS = districts.house.reduce((n, d) => n + d.members, 0);
+const SENATE_SEATS = districts.senate.reduce((n, d) => n + d.members, 0);
+
+const clerkTitle = (t: Town) => (t.clerk.title ?? (t.type === "city" ? "City Clerk" : "Town Clerk")).replace(/\s+/g, " ");
+const placeWord = (t: Town) => (t.type === "city" ? "city" : "town");
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+const numberWord = (n: number) => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][n] ?? String(n);
 
 function AddressLines({ a }: { a: Address }) {
   return (
@@ -38,27 +44,77 @@ const sameAddress = (a: Address | null, b: Address | null) =>
 
 const telHref = (p: string) => `tel:+1${p.replace(/\D/g, "").slice(-10)}`;
 
-function Districts({ t, chamber }: { t: Town; chamber: "house" | "senate" }) {
+/** One plain sentence about where the town sits in a chamber. */
+function chamberSentence(t: Town, chamber: "house" | "senate") {
   const c = t[chamber];
-  const label = chamber === "house" ? "Vermont House" : "Vermont Senate";
-  const seat = (n: number) => `${n} ${chamber === "house" ? "Representative" : "Senator"}${n === 1 ? "" : "s"}`;
+  const body = chamber === "house" ? "Vermont House" : "Vermont Senate";
+  const member = chamber === "house" ? ["representative", "representatives"] : ["senator", "senators"];
+  if (c.split) {
+    return `${t.name} is split across ${numberWord(c.districts.length)} ${body} districts, so which one you're in depends on your address.`;
+  }
+  const d = c.districts[0];
+  const others = (getDistrict(chamber, d.id)?.towns.length ?? 1) - 1;
+  const shared = others > 0 ? `, shared with ${plural(others, "other town", "other towns")}` : `, which covers only ${t.name}`;
+  return `${t.name} is in one ${body} district, ${d.id}${shared}. It elects ${plural(d.members, member[0], member[1])}.`;
+}
+
+function DistrictList({ t, chamber }: { t: Town; chamber: "house" | "senate" }) {
+  const c = t[chamber];
+  const seatsEach = new Set(c.districts.map((d) => d.members));
+  const seatNote =
+    seatsEach.size === 1
+      ? ` · ${plural([...seatsEach][0], "seat", "seats")}${c.districts.length > 1 ? " each" : ""}`
+      : "";
   return (
     <div>
-      <h3 className="font-comic text-xl tracking-wide">{label}</h3>
-      <ul className="mt-1 space-y-1">
-        {c.districts.map((d) => (
-          <li key={d.id} className="flex flex-wrap items-baseline gap-x-2">
-            <span className="font-semibold">{d.id}</span>
-            <span className="text-comic-muted text-sm">({seat(d.members)})</span>
-            <a href={d.mapUrl} target="_blank" rel="noopener noreferrer" className="text-sm underline text-comic-blue hover:text-comic-ink">
-              map (PDF)<span className="sr-only"> of {d.id}</span>
+      <Label as="h3" className="text-vt-muted font-semibold mb-2">
+        {chamber === "house" ? "Vermont House" : "Vermont Senate"}
+        {seatNote}
+      </Label>
+      <ul className="font-cond font-bold uppercase text-2xl">
+        {c.districts.map((d, i) => (
+          <li
+            key={d.id}
+            className={`flex items-baseline justify-between gap-3 py-1.5 ${i < c.districts.length - 1 ? "border-b border-dotted border-vt-rule" : ""}`}
+          >
+            <span>
+              {d.id}
+              {seatsEach.size > 1 && (
+                <span className="font-barlow font-normal normal-case text-base text-vt-muted"> ({plural(d.members, "seat", "seats")})</span>
+              )}
+            </span>
+            <a
+              href={d.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono font-normal text-xs underline text-vt-forest hover:text-vt-brown"
+            >
+              Map (PDF)<span className="sr-only"> of {d.id}</span>
             </a>
           </li>
         ))}
       </ul>
-      <SourceNote sources={c.sources} className="mt-2" />
     </div>
   );
+}
+
+/** Every source used on the page, once each, with what we took from it. */
+function sourceRows(t: Town) {
+  const rows = new Map<string, { source: Source; what: string[] }>();
+  const add = (sources: Source[], what: string) => {
+    for (const s of sources) {
+      const row = rows.get(s.url) ?? rows.set(s.url, { source: s, what: [] }).get(s.url)!;
+      if (!row.what.includes(what)) row.what.push(what);
+    }
+  };
+  add(TOWN_MEETING_DAY.sources, "Town Meeting Day date");
+  add([SOS_TOWN_MEETING], "How Town Meeting Day voting works");
+  add(t.house.sources, "House districts");
+  add(t.senate.sources, "Senate districts");
+  t.corrections.forEach((c) => add(c.sources, `Checking the ${c.chamber === "house" ? "House" : "Senate"} districts`));
+  add(t.clerk.sources, "Clerk's name, contact details and hours; county");
+  if (t.house.split || t.senate.split) add([MY_VOTER_PAGE], "Looking up your exact district by address");
+  return [...rows.values()];
 }
 
 export default function TownPage({ params }: { params: { slug: string } }) {
@@ -67,134 +123,181 @@ export default function TownPage({ params }: { params: { slug: string } }) {
   const guide = TOWN_GUIDES[t.slug];
   const split = t.house.split || t.senate.split;
   const { clerk } = t;
+  const title = clerkTitle(t);
 
   return (
-    <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      <nav aria-label="Breadcrumb" className="mb-4 text-sm">
-        <Link href="/towns" className="underline hover:bg-comic-yellow">All Vermont towns</Link>
-        <span aria-hidden="true"> / </span>
-        <span>{t.county} County</span>
-      </nav>
-
-      {/* Masthead */}
-      <header className="border-y-[6px] border-double border-comic-ink py-4 mb-8 flex items-center justify-between gap-4">
-        <div className="min-w-0">
-          <Kicker>
-            {t.county} County · {kind(t)}
-          </Kicker>
-          <h1 className="font-comic text-6xl sm:text-8xl leading-[0.88] mt-2 tracking-wide break-words">{t.name}</h1>
-          {t.aliases.length > 0 && <p className="text-comic-muted mt-1">Also written {t.aliases.join(", ")}</p>}
+    <>
+      <header className="relative overflow-hidden bg-vt-forest text-white">
+        <Contours />
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-7 pt-6 pb-10 sm:pb-12">
+          <nav aria-label="Breadcrumb" className="font-mono text-xs text-vt-gold-light">
+            <Link href="/towns" className="underline hover:text-white">All Vermont towns</Link>
+            <span aria-hidden="true"> / </span>
+            <span>{t.county} County</span>
+          </nav>
+          <div className="mt-10 sm:mt-14 flex flex-wrap items-end justify-between gap-7">
+            <div className="min-w-0 flex-[1_1_520px]">
+              <Label className="text-vt-gold-light">
+                {t.county} County · {t.type === "city" ? "City" : "Town"}
+              </Label>
+              <h1 className="mt-2 font-cond font-extrabold uppercase leading-[0.86] text-6xl sm:text-8xl lg:text-[108px] break-words">
+                {t.name}
+              </h1>
+              {t.aliases.length > 0 && <p className="mt-2 text-vt-gold-light">Also written {t.aliases.join(", ")}</p>}
+              {guide && (
+                <Link
+                  href={guide.href}
+                  className="inline-block mt-6 px-5 py-3 bg-vt-gold text-vt-ink font-semibold rounded hover:bg-vt-gold-light focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+                >
+                  Read {guide.label} →
+                </Link>
+              )}
+            </div>
+            <div className="flex-[0_1_280px] border border-vt-gold-light/55 bg-vt-forest/60 px-5 py-4">
+              <Label className="text-vt-gold-light">Town Meeting Day</Label>
+              <p className="mt-1.5 font-cond font-extrabold uppercase text-[44px] leading-[0.95]">
+                {TOWN_MEETING_DAY.label.split(", ")[0]},
+                <br />
+                {TOWN_MEETING_DAY.label.split(", ").slice(1).join(", ")}
+              </p>
+            </div>
+          </div>
         </div>
-        <Burst top="Town Meeting" bottom={TOWN_MEETING_DAY.short.toUpperCase()} />
       </header>
 
-      {guide && (
-        <Link
-          href={guide.href}
-          className="block mb-8 halftone-blue text-white border-[3px] border-comic-ink shadow-comic-lg px-5 py-4 hover:-translate-y-0.5 transition-transform focus:outline-none focus-visible:ring-4 focus-visible:ring-comic-yellow"
-        >
-          <span className="font-comic text-3xl tracking-wide">★ Read {guide.label} →</span>
-          <span className="block mt-1">Every local race and ballot question, researched and sourced.</span>
-        </Link>
-      )}
-
-      <div className="grid lg:grid-cols-5 gap-6 lg:gap-8 items-start">
-        <div className="lg:col-span-3 space-y-6">
-          <Panel title="Town Meeting Day" id="town-meeting">
-            <p className="text-2xl font-semibold">{TOWN_MEETING_DAY.label}</p>
-            <p className="mt-2 leading-relaxed">
-              {t.name} elects its local officers and votes on its budget and other local questions. Towns vote by floor
-              meeting, by Australian (paper) ballot, or both, and some meet the evening before. {t.name}&apos;s official
-              warning lists what&apos;s on the ballot and when and where to vote. The {clerk.title?.toLowerCase() ?? "clerk"}{" "}
-              can tell you where to find it.
+      <main className="max-w-6xl mx-auto px-5 sm:px-7 py-11 sm:py-14 flex flex-wrap gap-x-14 gap-y-11 items-start">
+        <div className="min-w-0 flex-[999_1_560px] flex flex-col gap-11">
+          <section aria-labelledby="happens">
+            <SectionHeading n="01" id="happens">What happens on March 2</SectionHeading>
+            <p className="text-lg leading-relaxed max-w-[64ch]">
+              {t.name} elects its local officials and votes on its budget and other local questions. Vermont towns vote
+              at a floor meeting, on a paper ballot, or both. The {placeWord(t)}&apos;s official notice of the vote, called
+              the warning, lists everything being decided and when and where to vote. The {title} can tell you where to
+              find it.
             </p>
-            <SourceNote sources={[...TOWN_MEETING_DAY.sources, SOS_TOWN_MEETING]} />
-          </Panel>
+            <FoundIn sources={[...TOWN_MEETING_DAY.sources, SOS_TOWN_MEETING]} />
+          </section>
 
-          <Panel title="Your legislative districts" id="districts">
+          <section aria-labelledby="represents">
+            <SectionHeading n="02" id="represents">Who represents you in Montpelier</SectionHeading>
+            <p className="text-lg leading-relaxed max-w-[64ch]">
+              Vermont&apos;s Legislature has {HOUSE_SEATS} members in the House and {SENATE_SEATS} in the Senate.{" "}
+              {chamberSentence(t, "house")} {chamberSentence(t, "senate")}
+            </p>
             {split && (
-              <Caption className="mb-4">
-                <strong>{t.name} is split</strong> across{" "}
-                {[
-                  t.house.split && `${t.house.districts.length} House districts`,
-                  t.senate.split && `${t.senate.districts.length} Senate districts`,
-                ]
-                  .filter(Boolean)
-                  .join(" and ")}
-                , so your district depends on your address. Check yours on{" "}
-                <a href={MY_VOTER_PAGE.url} target="_blank" rel="noopener noreferrer" className="underline font-semibold">
+              <Note className="mt-5">
+                <strong>Find your exact district</strong> by address on{" "}
+                <a href={MY_VOTER_PAGE.url} target="_blank" rel="noopener noreferrer" className="underline font-semibold text-vt-forest">
                   My Voter Page
-                </a>{" "}
-                or ask the {clerk.title?.toLowerCase() ?? "clerk"}.
-              </Caption>
+                </a>
+                , or ask the {title}.
+              </Note>
             )}
-            {t.note && <Caption className="mb-4">{t.note}</Caption>}
-            <div className="grid sm:grid-cols-2 gap-5">
-              <Districts t={t} chamber="house" />
-              <Districts t={t} chamber="senate" />
+            {t.note && <Note className="mt-5">{t.note}</Note>}
+            <div className="mt-6 grid gap-7 sm:grid-cols-2">
+              <div>
+                <DistrictList t={t} chamber="house" />
+                <FoundIn sources={t.house.sources} />
+              </div>
+              <div>
+                <DistrictList t={t} chamber="senate" />
+                <FoundIn sources={t.senate.sources} />
+              </div>
             </div>
-            <p className="text-sm text-comic-muted mt-4">
-              Legislators are elected in November of even-numbered years. The next statewide election is in 2028.
+            <p className="mt-5 text-[0.97rem] text-vt-muted">
+              Legislators are elected in November of even-numbered years. The next election for these seats is in 2028.
             </p>
-          </Panel>
+            {t.corrections.map((c) => (
+              <Correction key={c.chamber} text={c.text} sources={c.sources} />
+            ))}
+          </section>
+
+          <section aria-labelledby="sources">
+            <SectionHeading n="03" id="sources">Where this information comes from</SectionHeading>
+            <p className="text-lg leading-relaxed max-w-[64ch] mb-4">
+              Everything on this page comes from these official sources.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[560px] border-collapse text-[0.97rem]">
+                <thead>
+                  <tr className="text-left">
+                    <th scope="col" className="font-mono text-xs uppercase tracking-[0.04em] font-semibold py-2 pr-4 border-b-2 border-vt-ink">Source</th>
+                    <th scope="col" className="font-mono text-xs uppercase tracking-[0.04em] font-semibold py-2 border-b-2 border-vt-ink">Used for</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {sourceRows(t).map(({ source, what }) => (
+                    <tr key={source.url} className="border-b border-vt-rule align-top">
+                      <td className="py-2.5 pr-4">
+                        <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline text-vt-forest hover:text-vt-brown">
+                          {source.title}
+                        </a>
+                        {source.listUpdated && <span className="text-vt-muted"> (list updated {source.listUpdated})</span>}
+                      </td>
+                      <td className="py-2.5">{what.join("; ")}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
 
-        <div className="lg:col-span-2 space-y-6">
-          <Panel title={`Your ${clerk.title ?? "Town Clerk"}`} tone="paper" id="clerk">
-            {clerk.name && <p className="text-xl font-semibold">{clerk.name}</p>}
-            <dl className="mt-2 space-y-2 text-[0.97rem]">
+        <aside aria-labelledby="clerk" className="min-w-0 flex-[1_1_300px] flex flex-col gap-6">
+          <div className="bg-white border border-vt-rule px-6 pt-6 pb-5">
+            <Label className="text-vt-brown font-semibold">Who to call with questions</Label>
+            <h2 id="clerk" className="mt-1 font-cond font-bold uppercase text-[34px] leading-none">
+              {clerk.name ?? `The ${title}`}
+            </h2>
+            <p className="mt-1.5 text-vt-muted">
+              {clerk.name ? `${title}. ` : ""}Handles voter registration, absentee and early ballots, and the {placeWord(t)}&apos;s warning.
+            </p>
+            <dl className="mt-4 flex flex-col gap-3 text-base leading-normal">
               {clerk.phone && (
                 <div>
-                  <dt className="sr-only">Phone</dt>
-                  <dd>
-                    <a href={telHref(clerk.phone)} className="underline font-semibold">{clerk.phone}</a>
-                  </dd>
+                  <Label as="dt" className="text-vt-muted text-xs">Phone</Label>
+                  <dd><a href={telHref(clerk.phone)} className="font-semibold underline text-vt-forest">{clerk.phone}</a></dd>
                 </div>
               )}
               {clerk.email && (
                 <div>
-                  <dt className="sr-only">Email</dt>
-                  <dd className="break-all">
-                    <a href={`mailto:${clerk.email}`} className="underline">{clerk.email}</a>
-                  </dd>
+                  <Label as="dt" className="text-vt-muted text-xs">Email</Label>
+                  <dd className="break-all"><a href={`mailto:${clerk.email}`} className="underline text-vt-forest">{clerk.email}</a></dd>
                 </div>
               )}
               {clerk.office && (
                 <div>
-                  <dt className="font-comic tracking-wide text-lg">Office</dt>
+                  <Label as="dt" className="text-vt-muted text-xs">Office</Label>
                   <dd><AddressLines a={clerk.office} /></dd>
                 </div>
               )}
               {clerk.mailing && !sameAddress(clerk.office, clerk.mailing) && (
                 <div>
-                  <dt className="font-comic tracking-wide text-lg">Mailing address</dt>
+                  <Label as="dt" className="text-vt-muted text-xs">Mailing address</Label>
                   <dd><AddressLines a={clerk.mailing} /></dd>
                 </div>
               )}
               {clerk.hours && (
                 <div>
-                  <dt className="font-comic tracking-wide text-lg">Hours</dt>
+                  <Label as="dt" className="text-vt-muted text-xs">Hours</Label>
                   <dd>{clerk.hours}</dd>
                 </div>
               )}
               {clerk.closedBeforeElection && (
                 <div>
-                  <dt className="font-comic tracking-wide text-lg">Around elections</dt>
+                  <Label as="dt" className="text-vt-muted text-xs">Around elections</Label>
                   <dd>{clerk.closedBeforeElection}</dd>
                 </div>
               )}
             </dl>
-            <p className="mt-3 text-sm">
-              The clerk handles voter registration, absentee and early ballots, and your town&apos;s warning.
-            </p>
-            <SourceNote sources={clerk.sources} />
-          </Panel>
+            <FoundIn sources={clerk.sources} />
+          </div>
 
-          <Panel tone="yellow" id="other-town">
-            <TownPicker />
-          </Panel>
-        </div>
-      </div>
-    </main>
+          <div className="bg-vt-panel border border-vt-rule px-6 py-5">
+            <TownPicker label="Look up another town" />
+          </div>
+        </aside>
+      </main>
+    </>
   );
 }

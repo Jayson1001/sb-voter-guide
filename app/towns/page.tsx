@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import TownPicker from "@/components/TownPicker";
-import { Burst, Kicker, Panel, SourceNote } from "@/components/comic/Comic";
+import { Contours, FoundIn, Label } from "@/components/vt/Vt";
 import { towns } from "@/lib/towns";
 import { TOWN_GUIDES, TOWN_MEETING_DAY } from "@/lib/elections";
 
 export const metadata: Metadata = {
   title: "Find your Vermont town | Vermont Voter Guide",
-  description:
-    "Every Vermont town and city: your town clerk, your House and Senate districts, and Town Meeting Day (Tuesday, March 2, 2027).",
+  description: `Every Vermont town and city: what happens on Town Meeting Day (${TOWN_MEETING_DAY.label}), who represents your town in Montpelier, and who to call with questions.`,
 };
 
 const byCounty = towns.reduce<Record<string, typeof towns>>((acc, t) => {
@@ -19,63 +18,70 @@ const counties = Object.keys(byCounty).sort();
 
 export default function TownsIndex() {
   return (
-    <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      {/* Masthead */}
-      <header className="border-y-[6px] border-double border-comic-ink py-4 mb-8">
-        <div className="flex items-center justify-between gap-4">
-          <div>
-            <Kicker>Statewide edition</Kicker>
-            <h1 className="font-comic text-5xl sm:text-7xl leading-[0.9] mt-2 tracking-wide">
-              The Vermont <span className="text-comic-red">Voter</span> Guide
-            </h1>
-            <p className="mt-3 text-lg max-w-xl">
-              {towns.length} towns and cities. Find yours for your town clerk, your legislative districts, and what
-              to know before Town Meeting Day.
+    <>
+      <header className="relative overflow-hidden bg-vt-forest text-white">
+        <Contours />
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-7 pt-14 pb-12 sm:pt-20 flex flex-wrap items-end justify-between gap-8">
+          <div className="min-w-0 flex-[1_1_520px]">
+            <Label className="text-vt-gold-light">The Vermont Voter Guide</Label>
+            <h1 className="mt-2 font-cond font-extrabold uppercase leading-[0.86] text-6xl sm:text-8xl">Find your town</h1>
+            <p className="mt-4 text-lg leading-relaxed max-w-[52ch] text-white/90">
+              All {towns.length} Vermont towns and cities: what happens on Town Meeting Day, who represents your town in
+              Montpelier, and who to call with questions.
             </p>
           </div>
-          <Burst top="Town Meeting" bottom={TOWN_MEETING_DAY.short.toUpperCase()} className="hidden sm:block" />
+          <div className="flex-[0_1_280px] border border-vt-gold-light/55 bg-vt-forest/60 px-5 py-4">
+            <Label className="text-vt-gold-light">Town Meeting Day</Label>
+            <p className="mt-1.5 font-cond font-extrabold uppercase text-[40px] leading-[0.95]">{TOWN_MEETING_DAY.label}</p>
+          </div>
         </div>
       </header>
 
-      <Panel tone="paper" className="shadow-comic-lg mb-10">
-        <TownPicker autoFocus />
-      </Panel>
+      <main className="max-w-6xl mx-auto px-5 sm:px-7 py-11 sm:py-14">
+        <div className="bg-white border border-vt-rule px-6 py-6 max-w-2xl">
+          <TownPicker autoFocus />
+        </div>
 
-      <h2 className="font-comic text-4xl tracking-wide mb-1">Every town, by county</h2>
-      <p className="text-comic-muted mb-5">
-        Towns with a <strong className="text-comic-ink">★ full guide</strong> have their local ballot researched in depth.
-      </p>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {counties.map((c) => (
-          <Panel key={c} title={`${c} County`} as="section" id={`county-${c.toLowerCase().replace(/\s+/g, "-")}`}>
-            <ul className="columns-2 gap-4 text-[0.95rem] leading-7">
-              {byCounty[c].map((t) => (
-                <li key={t.slug} className="break-inside-avoid">
-                  <Link href={`/towns/${t.slug}`} className="underline decoration-comic-red/50 underline-offset-2 hover:decoration-comic-red hover:bg-comic-yellow">
-                    {t.name}
-                  </Link>
-                  {TOWN_GUIDES[t.slug] && (
-                    <>
-                      <span aria-hidden="true"> ★</span>
-                      <span className="sr-only"> (full guide)</span>
-                    </>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </Panel>
-        ))}
-      </div>
+        <h2 className="mt-14 font-cond font-bold uppercase text-4xl leading-none">Every town, by county</h2>
+        <p className="mt-2 mb-6 text-vt-muted">
+          Towns marked ★ also have a full local guide, with every race and question on the ballot.
+        </p>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {counties.map((c) => (
+            <section key={c} aria-labelledby={`county-${c}`} className="bg-white border border-vt-rule px-5 pt-4 pb-5">
+              <h3 id={`county-${c}`} className="font-cond font-bold uppercase text-2xl border-b border-vt-rule pb-2 mb-3">
+                {c} County
+              </h3>
+              <ul className="columns-2 gap-4 text-[0.97rem] leading-7">
+                {byCounty[c].map((t) => (
+                  <li key={t.slug} className="break-inside-avoid">
+                    <Link href={`/towns/${t.slug}`} className="underline decoration-vt-rule underline-offset-2 hover:decoration-vt-forest hover:text-vt-forest">
+                      {t.name}
+                    </Link>
+                    {TOWN_GUIDES[t.slug] && (
+                      <>
+                        <span aria-hidden="true" className="text-vt-brown"> ★</span>
+                        <span className="sr-only"> (full local guide)</span>
+                      </>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
 
-      <SourceNote
-        className="mt-8"
-        sources={[
-          {
-            title: "Vermont Secretary of State — Town Clerk contact information",
-            url: "https://sos.vermont.gov/elections/town-clerks/",
-          },
-        ]}
-      />
-    </main>
+        <FoundIn
+          className="mt-8"
+          sources={[
+            {
+              title: "Vermont Secretary of State — Town Clerk contact information",
+              short: "Secretary of State clerk list",
+              url: "https://sos.vermont.gov/elections/town-clerks/",
+            },
+          ]}
+        />
+      </main>
+    </>
   );
 }

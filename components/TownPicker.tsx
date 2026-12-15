@@ -37,7 +37,7 @@ function search(q: string): Row[] {
   return [...starts, ...contains, ...county].slice(0, 12);
 }
 
-export default function TownPicker({ autoFocus = false }: { autoFocus?: boolean }) {
+export default function TownPicker({ autoFocus = false, label = "Find your town or city" }: { autoFocus?: boolean; label?: string }) {
   const [q, setQ] = useState("");
   const results = useMemo(() => search(q), [q]);
   const router = useRouter();
@@ -51,8 +51,8 @@ export default function TownPicker({ autoFocus = false }: { autoFocus?: boolean 
         if (results[0]) router.push(`/towns/${results[0].slug}`);
       }}
     >
-      <label htmlFor={`${id}-q`} className="block font-comic text-2xl tracking-wide mb-1.5">
-        Find your town or city
+      <label htmlFor={`${id}-q`} className="block font-cond font-bold uppercase text-2xl mb-2">
+        {label}
       </label>
       <div className="flex gap-2">
         <input
@@ -64,13 +64,13 @@ export default function TownPicker({ autoFocus = false }: { autoFocus?: boolean 
           autoComplete="off"
           autoFocus={autoFocus}
           aria-describedby={`${id}-status`}
-          className="flex-1 min-w-0 h-12 px-3 text-lg bg-white border-[3px] border-comic-ink placeholder:text-comic-muted/80 focus:outline-none focus-visible:ring-4 focus-visible:ring-comic-blue/40"
+          className="flex-1 min-w-0 h-12 px-3 text-lg bg-white border border-[#8F8A78] rounded text-vt-ink placeholder:text-vt-muted focus:outline-none focus-visible:ring-4 focus-visible:ring-vt-gold/70"
         />
         <button
           type="submit"
-          className="h-12 px-4 bg-comic-red text-white font-comic text-xl tracking-wider border-[3px] border-comic-ink shadow-comic active:translate-x-0.5 active:translate-y-0.5 active:shadow-none focus:outline-none focus-visible:ring-4 focus-visible:ring-comic-blue/40"
+          className="h-12 px-5 bg-vt-forest text-white font-semibold rounded hover:bg-vt-ink focus:outline-none focus-visible:ring-4 focus-visible:ring-vt-gold/70"
         >
-          Go!
+          Go
         </button>
       </div>
 
@@ -79,9 +79,9 @@ export default function TownPicker({ autoFocus = false }: { autoFocus?: boolean 
       </p>
 
       {q && (
-        <ul className="mt-2 bg-white border-[3px] border-comic-ink divide-y-2 divide-comic-paper-dark">
+        <ul className="mt-2 bg-white border border-vt-rule divide-y divide-vt-rule">
           {results.length === 0 && (
-            <li className="px-3 py-3 text-comic-muted">
+            <li className="px-3 py-3 text-vt-muted">
               No Vermont town matches “{q}”. Unorganized towns and gores aren&apos;t listed yet.
             </li>
           )}
@@ -89,13 +89,13 @@ export default function TownPicker({ autoFocus = false }: { autoFocus?: boolean 
             <li key={t.slug}>
               <Link
                 href={`/towns/${t.slug}`}
-                className="flex items-baseline justify-between gap-3 px-3 py-2.5 min-h-[44px] hover:bg-comic-yellow focus:bg-comic-yellow focus:outline-none"
+                className="flex items-baseline justify-between gap-3 px-3 py-2.5 min-h-[44px] hover:bg-vt-panel focus:bg-vt-panel focus:outline-none"
               >
                 <span className="font-semibold">
                   {t.name}
-                  {t.aliases.length > 0 && <span className="font-normal text-comic-muted"> ({t.aliases[0]})</span>}
+                  {t.aliases.length > 0 && <span className="font-normal text-vt-muted"> ({t.aliases[0]})</span>}
                 </span>
-                <span className="text-sm text-comic-muted shrink-0">{t.county} County</span>
+                <span className="font-mono text-xs text-vt-muted shrink-0">{t.county} County</span>
               </Link>
             </li>
           ))}
