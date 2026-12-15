@@ -96,7 +96,7 @@ function DistrictList({ t, chamber }: { t: Town; chamber: "house" | "senate" }) 
               href={d.mapUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-mono font-normal text-xs underline text-vt-forest hover:text-vt-brown"
+              className="inline-flex items-center min-h-[44px] -my-2 px-2 -mr-2 font-mono font-normal text-xs underline text-vt-forest hover:text-vt-brown"
             >
               Map (PDF)<span className="sr-only"> of {d.id}</span>
             </a>
@@ -138,33 +138,33 @@ export default function TownPage({ params }: { params: { slug: string } }) {
     <>
       <header className="relative overflow-hidden bg-vt-forest text-white">
         <Contours />
-        <div className="relative max-w-6xl mx-auto px-5 sm:px-7 pt-6 pb-10 sm:pb-12">
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-7 pt-5 sm:pt-6 pb-8 sm:pb-12">
           <nav aria-label="Breadcrumb" className="font-mono text-xs text-vt-gold-light">
             <Link href="/towns" className="underline hover:text-white">All Vermont towns</Link>
             <span aria-hidden="true"> / </span>
             <span>{t.county} County</span>
           </nav>
-          <div className="mt-10 sm:mt-14 flex flex-wrap items-end justify-between gap-7">
+          <div className="mt-7 sm:mt-14 flex flex-wrap items-end justify-between gap-6 sm:gap-7">
             <div className="min-w-0 flex-[1_1_520px]">
               <Label className="text-vt-gold-light">
                 {t.county} County · {t.type === "city" ? "City" : "Town"}
               </Label>
-              <h1 className="mt-2 font-cond font-extrabold uppercase leading-[0.86] text-6xl sm:text-8xl lg:text-[108px] break-words">
+              <h1 className="mt-2 font-cond font-extrabold uppercase leading-[0.86] text-[52px] sm:text-8xl lg:text-[108px] break-words text-balance">
                 {t.name}
               </h1>
               {t.aliases.length > 0 && <p className="mt-2 text-vt-gold-light">Also written {t.aliases.join(", ")}</p>}
               {guide && (
                 <Link
                   href={guide.href}
-                  className="inline-block mt-6 px-5 py-3 bg-vt-gold text-vt-ink font-semibold rounded hover:bg-vt-gold-light focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+                  className="inline-flex items-center min-h-[48px] mt-5 sm:mt-6 px-5 py-3 bg-vt-gold text-vt-ink font-semibold rounded hover:bg-vt-gold-light focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
                 >
                   Read {guide.label} →
                 </Link>
               )}
             </div>
-            <div className="flex-[0_1_280px] border border-vt-gold-light/55 bg-vt-forest/60 px-5 py-4">
+            <div className="w-full sm:w-auto sm:flex-[0_1_280px] border border-vt-gold-light/55 bg-vt-forest/60 px-5 py-4">
               <Label className="text-vt-gold-light">Town Meeting Day</Label>
-              <p className="mt-1.5 font-cond font-extrabold uppercase text-[44px] leading-[0.95]">
+              <p className="mt-1.5 font-cond font-extrabold uppercase text-[34px] sm:text-[44px] leading-[0.95]">
                 {TOWN_MEETING_DAY.label.split(", ")[0]},
                 <br />
                 {TOWN_MEETING_DAY.label.split(", ").slice(1).join(", ")}
@@ -174,138 +174,149 @@ export default function TownPage({ params }: { params: { slug: string } }) {
         </div>
       </header>
 
-      <main className="max-w-6xl mx-auto px-5 sm:px-7 py-11 sm:py-14 flex flex-wrap gap-x-14 gap-y-11 items-start">
-        <div className="min-w-0 flex-[999_1_560px] flex flex-col gap-11">
-          <section aria-labelledby="happens">
-            <SectionHeading n="01" id="happens">What happens on March 2</SectionHeading>
-            <p className="text-lg leading-relaxed max-w-[64ch]">
-              {t.name} elects its local officials and votes on its budget and other local questions. Vermont towns vote
-              at a floor meeting, on a paper ballot, or both. The {placeWord(t)}&apos;s official notice of the vote, called
-              the warning, lists everything being decided and when and where to vote. The {title} can tell you where to
-              find it.
-            </p>
-            <FoundIn sources={[...TOWN_MEETING_DAY.sources, SOS_TOWN_MEETING]} />
-          </section>
-
-          <section aria-labelledby="represents">
-            <SectionHeading n="02" id="represents">Who represents you in Montpelier</SectionHeading>
-            <p className="text-lg leading-relaxed max-w-[64ch]">
-              Vermont&apos;s Legislature has {HOUSE_SEATS} members in the House and {SENATE_SEATS} in the Senate.{" "}
-              {legislatureSentences(t)}
-            </p>
-            {split && (
-              <Note className="mt-5">
-                <strong>Find your exact district</strong> by address on{" "}
-                <a href={MY_VOTER_PAGE.url} target="_blank" rel="noopener noreferrer" className="underline font-semibold text-vt-forest">
-                  My Voter Page
-                </a>
-                , or ask the {title}.
-              </Note>
-            )}
-            {t.note && <Note className="mt-5">{t.note}</Note>}
-            <div className="mt-6 grid gap-7 sm:grid-cols-2">
-              <div>
-                <DistrictList t={t} chamber="house" />
-                <FoundIn sources={t.house.sources} />
-              </div>
-              <div>
-                <DistrictList t={t} chamber="senate" />
-                <FoundIn sources={t.senate.sources} />
-              </div>
-            </div>
-            <p className="mt-5 text-[0.97rem] text-vt-muted">
-              Legislators are elected in November of even-numbered years. The next election for these seats is in 2028.
-            </p>
-            {t.corrections.map((c) => (
-              <Correction key={c.chamber} text={c.text} sources={c.sources} />
-            ))}
-          </section>
-
-          <section aria-labelledby="sources">
-            <SectionHeading n="03" id="sources">Where this information comes from</SectionHeading>
-            <p className="text-lg leading-relaxed max-w-[64ch] mb-4">
-              Everything on this page comes from these official sources.
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[560px] border-collapse text-[0.97rem]">
-                <thead>
-                  <tr className="text-left">
-                    <th scope="col" className="font-mono text-xs uppercase tracking-[0.04em] font-semibold py-2 pr-4 border-b-2 border-vt-ink">Source</th>
-                    <th scope="col" className="font-mono text-xs uppercase tracking-[0.04em] font-semibold py-2 border-b-2 border-vt-ink">Used for</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {sourceRows(t).map(({ source, what }) => (
-                    <tr key={source.url} className="border-b border-vt-rule align-top">
-                      <td className="py-2.5 pr-4">
-                        <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline text-vt-forest hover:text-vt-brown">
-                          {source.title}
-                        </a>
-                        {source.listUpdated && <span className="text-vt-muted"> (list updated {source.listUpdated})</span>}
-                      </td>
-                      <td className="py-2.5">{what.join("; ")}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+      {/* Phone shortcuts: the two things most people came for. */}
+      <nav aria-label="Shortcuts" className="lg:hidden bg-vt-panel border-b border-vt-rule">
+        <div className="max-w-6xl mx-auto px-4 py-3 grid grid-cols-2 gap-3">
+          {clerk.phone ? (
+            <a
+              href={telHref(clerk.phone)}
+              className="flex items-center justify-center min-h-[48px] px-3 rounded bg-vt-forest text-white font-semibold text-center leading-tight"
+            >
+              Call the {title}
+            </a>
+          ) : (
+            <a
+              href="#clerk-card"
+              className="flex items-center justify-center min-h-[48px] px-3 rounded bg-vt-forest text-white font-semibold text-center leading-tight"
+            >
+              Contact the {title}
+            </a>
+          )}
+          <a
+            href={split ? MY_VOTER_PAGE.url : "#districts"}
+            {...(split ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            className="flex items-center justify-center min-h-[48px] px-3 rounded border border-vt-forest text-vt-forest bg-white font-semibold text-center leading-tight"
+          >
+            {split ? "Find your district" : "Your districts"}
+          </a>
         </div>
+      </nav>
 
-        <aside aria-labelledby="clerk" className="min-w-0 flex-[1_1_300px] flex flex-col gap-6">
-          <div className="bg-white border border-vt-rule px-6 pt-6 pb-5">
-            <Label className="text-vt-brown font-semibold">Who to call with questions</Label>
-            <h2 id="clerk" className="mt-1 font-cond font-bold uppercase text-[34px] leading-none">
-              {clerk.name ?? `The ${title}`}
-            </h2>
-            <p className="mt-1.5 text-vt-muted">
-              {clerk.name ? `${title}. ` : ""}Handles voter registration, absentee and early ballots, and the {placeWord(t)}&apos;s warning.
-            </p>
-            <dl className="mt-4 flex flex-col gap-3 text-base leading-normal">
-              {clerk.phone && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Phone</Label>
-                  <dd><a href={telHref(clerk.phone)} className="font-semibold underline text-vt-forest">{clerk.phone}</a></dd>
-                </div>
-              )}
-              {clerk.email && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Email</Label>
-                  <dd className="break-all"><a href={`mailto:${clerk.email}`} className="underline text-vt-forest">{clerk.email}</a></dd>
-                </div>
-              )}
-              {clerk.office && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Office</Label>
-                  <dd><AddressLines a={clerk.office} /></dd>
-                </div>
-              )}
-              {clerk.mailing && !sameAddress(clerk.office, clerk.mailing) && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Mailing address</Label>
-                  <dd><AddressLines a={clerk.mailing} /></dd>
-                </div>
-              )}
-              {clerk.hours && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Hours</Label>
-                  <dd>{clerk.hours}</dd>
-                </div>
-              )}
-              {clerk.closedBeforeElection && (
-                <div>
-                  <Label as="dt" className="text-vt-muted text-xs">Around elections</Label>
-                  <dd>{clerk.closedBeforeElection}</dd>
-                </div>
-              )}
-            </dl>
-            <FoundIn sources={clerk.sources} />
-          </div>
+      <main className="max-w-6xl mx-auto px-4 sm:px-7 py-8 sm:py-14 grid gap-y-10 sm:gap-y-11 lg:gap-x-14 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <section aria-labelledby="happens" className="min-w-0 lg:col-start-1 lg:row-start-1">
+          <SectionHeading n="01" id="happens">What happens on March&nbsp;2</SectionHeading>
+          <p className="text-lg leading-relaxed max-w-[64ch]">
+            {t.name} elects its local officials and votes on its budget and other local questions. Vermont towns vote
+            at a floor meeting, on a paper ballot, or both. The {placeWord(t)}&apos;s official notice of the vote, called
+            the warning, lists everything being decided and when and where to vote. The {title} can tell you where to
+            find it.
+          </p>
+          <FoundIn sources={[...TOWN_MEETING_DAY.sources, SOS_TOWN_MEETING]} />
+        </section>
 
-          <div className="bg-vt-panel border border-vt-rule px-6 py-5">
-            <TownPicker label="Look up another town" />
+        <section aria-labelledby="represents" id="districts" className="min-w-0 lg:col-start-1 lg:row-start-2 scroll-mt-4">
+          <SectionHeading n="02" id="represents">Who represents you in Montpelier</SectionHeading>
+          <p className="text-lg leading-relaxed max-w-[64ch]">
+            Vermont&apos;s Legislature has {HOUSE_SEATS} members in the House and {SENATE_SEATS} in the Senate.{" "}
+            {legislatureSentences(t)}
+          </p>
+          {split && (
+            <Note className="mt-5">
+              <strong>Find your exact district</strong> by address on{" "}
+              <a href={MY_VOTER_PAGE.url} target="_blank" rel="noopener noreferrer" className="underline font-semibold text-vt-forest">
+                My Voter Page
+              </a>
+              , or ask the {title}.
+            </Note>
+          )}
+          {t.note && <Note className="mt-5">{t.note}</Note>}
+          <div className="mt-6 grid gap-7 sm:grid-cols-2">
+            <div>
+              <DistrictList t={t} chamber="house" />
+              <FoundIn sources={t.house.sources} />
+            </div>
+            <div>
+              <DistrictList t={t} chamber="senate" />
+              <FoundIn sources={t.senate.sources} />
+            </div>
           </div>
+          <p className="mt-5 text-[0.97rem] text-vt-muted">
+            Legislators are elected in November of even-numbered years. The next election for these seats is in 2028.
+          </p>
+          {t.corrections.map((c) => (
+            <Correction key={c.chamber} text={c.text} sources={c.sources} />
+          ))}
+        </section>
+
+        <aside aria-labelledby="clerk" id="clerk-card" className="min-w-0 self-start bg-white border border-vt-rule px-5 sm:px-6 pt-5 sm:pt-6 pb-5 lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-4">
+          <Label className="text-vt-brown font-semibold">Who to call with questions</Label>
+          <h2 id="clerk" className="mt-1 font-cond font-bold uppercase text-[34px] leading-none">
+            {clerk.name ?? `The ${title}`}
+          </h2>
+          <p className="mt-1.5 text-vt-muted">
+            {clerk.name ? `${title}. ` : ""}Handles voter registration, absentee and early ballots, and the {placeWord(t)}&apos;s warning.
+          </p>
+          <dl className="mt-4 flex flex-col gap-3 text-base leading-normal">
+            {clerk.phone && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Phone</Label>
+                <dd><a href={telHref(clerk.phone)} className="font-semibold underline text-vt-forest">{clerk.phone}</a></dd>
+              </div>
+            )}
+            {clerk.email && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Email</Label>
+                <dd className="break-all"><a href={`mailto:${clerk.email}`} className="underline text-vt-forest">{clerk.email}</a></dd>
+              </div>
+            )}
+            {clerk.office && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Office</Label>
+                <dd><AddressLines a={clerk.office} /></dd>
+              </div>
+            )}
+            {clerk.mailing && !sameAddress(clerk.office, clerk.mailing) && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Mailing address</Label>
+                <dd><AddressLines a={clerk.mailing} /></dd>
+              </div>
+            )}
+            {clerk.hours && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Hours</Label>
+                <dd>{clerk.hours}</dd>
+              </div>
+            )}
+            {clerk.closedBeforeElection && (
+              <div>
+                <Label as="dt" className="text-vt-muted text-xs">Around elections</Label>
+                <dd>{clerk.closedBeforeElection}</dd>
+              </div>
+            )}
+          </dl>
+          <FoundIn sources={clerk.sources} />
         </aside>
+
+        <section aria-labelledby="sources" className="min-w-0 lg:col-start-1 lg:row-start-3">
+          <SectionHeading n="03" id="sources">Where this information comes from</SectionHeading>
+          <p className="text-lg leading-relaxed max-w-[64ch] mb-3">Everything on this page comes from these official sources.</p>
+          <ul className="border-t-2 border-vt-ink">
+            {sourceRows(t).map(({ source, what }) => (
+              <li key={source.url} className="border-b border-vt-rule py-3">
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline text-vt-forest hover:text-vt-brown break-words">
+                  {source.title}
+                </a>
+                {source.listUpdated && <span className="text-vt-muted"> (list updated {source.listUpdated})</span>}
+                <p className="mt-1 text-[0.95rem] text-vt-muted">
+                  <span className="font-mono text-xs uppercase tracking-[0.04em]">Used for:</span> {what.join("; ")}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <div className="min-w-0 self-start bg-vt-panel border border-vt-rule px-5 sm:px-6 py-5 lg:col-start-2 lg:row-start-3">
+          <TownPicker label="Look up another town" />
+        </div>
       </main>
     </>
   );

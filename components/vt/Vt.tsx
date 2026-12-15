@@ -37,14 +37,14 @@ export function Label({ children, className = "", as: Tag = "p" }: { children: R
 /** Numbered section heading: "01  WHAT HAPPENS ON MARCH 2 ———" */
 export function SectionHeading({ n, id, children }: { n: string; id: string; children: ReactNode }) {
   return (
-    <div className="flex items-center gap-3.5 mb-4">
-      <span aria-hidden="true" className="font-cond font-extrabold text-[34px] leading-none text-vt-brown">
+    <div className="flex items-center gap-3 sm:gap-3.5 mb-4">
+      <span aria-hidden="true" className="font-cond font-extrabold text-[28px] sm:text-[34px] leading-none text-vt-brown">
         {n}
       </span>
-      <h2 id={id} className="font-cond font-bold uppercase text-[30px] sm:text-4xl leading-none">
+      <h2 id={id} className="font-cond font-bold uppercase text-[26px] sm:text-4xl leading-[0.95] text-balance">
         {children}
       </h2>
-      <span aria-hidden="true" className="flex-1 border-t border-vt-rule" />
+      <span aria-hidden="true" className="hidden sm:block flex-1 border-t border-vt-rule" />
     </div>
   );
 }

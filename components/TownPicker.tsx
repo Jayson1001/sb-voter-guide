@@ -60,7 +60,7 @@ export default function TownPicker({ autoFocus = false, label = "Find your town 
           type="search"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="e.g. Montpelier, St. Johnsbury…"
+          placeholder="Town or city name"
           autoComplete="off"
           autoFocus={autoFocus}
           aria-describedby={`${id}-status`}
