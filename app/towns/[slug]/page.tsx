@@ -44,18 +44,27 @@ const sameAddress = (a: Address | null, b: Address | null) =>
 
 const telHref = (p: string) => `tel:+1${p.replace(/\D/g, "").slice(-10)}`;
 
-/** One plain sentence about where the town sits in a chamber. */
-function chamberSentence(t: Town, chamber: "house" | "senate") {
-  const c = t[chamber];
-  const body = chamber === "house" ? "Vermont House" : "Vermont Senate";
-  const member = chamber === "house" ? ["representative", "representatives"] : ["senator", "senators"];
-  if (c.split) {
-    return `${t.name} is split across ${numberWord(c.districts.length)} ${body} districts, so which one you're in depends on your address.`;
+/** Plain sentences about where the town sits in the House and Senate. */
+function legislatureSentences(t: Town) {
+  const body = { house: "Vermont House", senate: "Vermont Senate" };
+  const member = { house: ["representative", "representatives"], senate: ["senator", "senators"] };
+  const one = (chamber: "house" | "senate", subject = `${t.name} is`) => {
+    const d = t[chamber].districts[0];
+    const others = (getDistrict(chamber, d.id)?.towns.length ?? 1) - 1;
+    const shared = others > 0 ? `, shared with ${plural(others, "other town", "other towns")}` : `, which covers only ${t.name}`;
+    const [m1, m2] = member[chamber];
+    return `${subject} in one ${body[chamber]} district, ${d.id}${shared}. It elects ${numberWord(d.members)} ${d.members === 1 ? m1 : m2}.`;
+  };
+  const splitCount = (chamber: "house" | "senate") => `${numberWord(t[chamber].districts.length)} ${body[chamber]} districts`;
+  if (t.house.split && t.senate.split) {
+    return `${t.name} is split across ${splitCount("house")} and ${splitCount("senate")}, so which ones you're in depends on your address.`;
   }
-  const d = c.districts[0];
-  const others = (getDistrict(chamber, d.id)?.towns.length ?? 1) - 1;
-  const shared = others > 0 ? `, shared with ${plural(others, "other town", "other towns")}` : `, which covers only ${t.name}`;
-  return `${t.name} is in one ${body} district, ${d.id}${shared}. It elects ${plural(d.members, member[0], member[1])}.`;
+  const splitOne = (chamber: "house" | "senate") =>
+    `${t.name} is split across ${splitCount(chamber)}, so which one you're in depends on your address.`;
+  return [
+    t.house.split ? splitOne("house") : one("house"),
+    t.senate.split ? splitOne("senate") : one("senate", t.house.split ? `${t.name} is` : "It's also"),
+  ].join(" ");
 }
 
 function DistrictList({ t, chamber }: { t: Town; chamber: "house" | "senate" }) {
@@ -182,7 +191,7 @@ export default function TownPage({ params }: { params: { slug: string } }) {
             <SectionHeading n="02" id="represents">Who represents you in Montpelier</SectionHeading>
             <p className="text-lg leading-relaxed max-w-[64ch]">
               Vermont&apos;s Legislature has {HOUSE_SEATS} members in the House and {SENATE_SEATS} in the Senate.{" "}
-              {chamberSentence(t, "house")} {chamberSentence(t, "senate")}
+              {legislatureSentences(t)}
             </p>
             {split && (
               <Note className="mt-5">
