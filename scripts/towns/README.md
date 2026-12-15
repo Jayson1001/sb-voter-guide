@@ -40,6 +40,7 @@ noticed:
 - **Source errors**: the House "by town" page lists Chittenden-6 under South Burlington;
   the statute and the "by district" page both put Chittenden-6 in Shelburne only.
   The Senate pages omit Rutland Town; Act 89 places it in the Rutland district.
+- **Corrections shown to readers**: `byTownErrors` and `missing` entries carry a plain-language `note` and the `sources` involved. The build copies them into the town's `corrections`, and the town page shows them under "A note on this information".
 - **Skipped**: villages and variant spellings in the Legislature tables (checked to
   agree with their town), and unorganized towns and gores (Averill, Avery's Gore,
   Buel's Gore, Ferdinand, Glastenbury, Lewis, Somerset, Warner's Grant, Warren Gore),

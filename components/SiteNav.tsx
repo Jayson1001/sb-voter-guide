@@ -10,6 +10,7 @@ import { useState } from "react";
 // offers, not just a way to get around. Active page is highlighted.
 
 const navItems: { href: string; label: string; desc: string }[] = [
+  { href: "/towns", label: "Towns", desc: "Every Vermont town: clerk, districts, Town Meeting Day" },
   { href: "/general", label: "General", desc: "What's on your November 3 ballot" },
   { href: "/ballot-measures", label: "Ballot Measures", desc: "Proposals 3 & 4, explained" },
   { href: "/how-to-vote", label: "How to Vote", desc: "Register, mail ballots, drop boxes" },

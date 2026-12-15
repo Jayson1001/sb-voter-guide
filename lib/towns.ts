@@ -14,6 +14,8 @@ import senateDistricts from "@/data/districts/senate.json";
 
 export interface Source {
   title: string;
+  /** Short name for "Found in" lines, e.g. "17 V.S.A. § 1893b". */
+  short?: string;
   url: string;
   /** YYYY-MM-DD, when our snapshot was downloaded. */
   retrievedAt?: string;
@@ -58,6 +60,8 @@ export interface Town {
   senate: { split: boolean; districts: DistrictRef[]; sources: Source[] };
   /** A caveat to show on the town page, if any. */
   note: string | null;
+  /** Where we corrected an official source, in plain language, with the sources involved. */
+  corrections: { chamber: "house" | "senate"; text: string; sources: Source[] }[];
 }
 
 export type TownSummary = (typeof townIndex)[number];
