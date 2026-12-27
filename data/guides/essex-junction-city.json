@@ -1,0 +1,1478 @@
+{
+  "slug": "essex-junction-city",
+  "name": "Essex Junction City",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Essex Junction is a city, separate from the Town of Essex since July 1, 2022. A five-member City Council, elected citywide to staggered three-year terms, governs the city and chooses its own president. City and school questions are decided by ballot at an annual meeting, which was held in April through 2026 and moves to Town Meeting Day, March 2, in 2027.",
+    "sources": [
+      {
+        "title": "City of Essex Junction — City Council",
+        "url": "https://www.essexjunction.gov/boards/city-council"
+      },
+      {
+        "title": "Vermont Statutes — City of Essex Junction charter, § 202",
+        "url": "https://legislature.vermont.gov/statutes/section/24APPENDIX/004/00202"
+      },
+      {
+        "title": "City of Essex Junction — Annual Meeting",
+        "url": "https://www.essexjunction.gov/boards/annual-meeting"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.essexjunction.gov",
+    "elections": "https://www.essexjunction.gov/departments/clerk/voter-information",
+    "results": "https://www.essexjunction.gov/departments/clerk/election-results"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Blue Ribbon Pavilion, Champlain Valley Exposition",
+        "address": "105 Pearl Street, Essex Junction, VT 05452",
+        "districts": [
+          "Chittenden-22",
+          "Chittenden-23"
+        ]
+      }
+    ],
+    "hours": "7 a.m. to 7 p.m.",
+    "dropBox": "A secure ballot drop box is outside the City Offices, 2 Lincoln Street, by the parking lot door. For the March 2, 2027 election it is available until the morning of the election.",
+    "earlyVoting": "For the March 2, 2027 election, early voting at the City Clerk's office, 2 Lincoln Street, opens February 10, 2027 and ends at noon on March 1. You can also ask the clerk to mail you a ballot.",
+    "notes": "Ballots are not mailed automatically for the March 2, 2027 city and school election; you have to request one. For the November 2026 general election, all registered voters were sent a ballot by mail. You can register at the polls on election day.",
+    "sources": [
+      {
+        "title": "City of Essex Junction — Voter Information",
+        "url": "https://www.essexjunction.gov/departments/clerk/voter-information"
+      },
+      {
+        "title": "City of Essex Junction — Annual Meeting",
+        "url": "https://www.essexjunction.gov/boards/annual-meeting"
+      },
+      {
+        "title": "City of Essex Junction — 2026 Voter Information (March 12, 2026)",
+        "url": "https://www.essexjunction.gov/news/item/2026-voter-information"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-central-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Central",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Central district elects 3 senators.",
+        "voteForNote": "This district elects three senators, so voters could choose up to three candidates.",
+        "candidates": [
+          {
+            "name": "Nikhil Goyal",
+            "town": "Burlington",
+            "ballotLabel": "Dem/Prog",
+            "parties": [
+              "Democrat",
+              "Progressive"
+            ],
+            "bio": "Nikhil Goyal told Vermont Public he is an adjunct assistant professor of sociology at the University of Vermont. He listed earlier work as senior policy advisor on education to U.S. Sen. Bernie Sanders.",
+            "website": "https://www.nikhilgoyal.com"
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Martine Larocque Gulick has been in the Vermont Senate since 2023. She taught high school for 30 years and spent eight years on the Burlington School Board.",
+            "website": "https://martinelarocquegulick.com"
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Louie Manno told Vermont Public he is a broadcaster, former business owner, voice actor, writer and producer."
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "town": "Essex Town",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Tanya Vyhovsky has been in the Vermont Senate since 2023 and was in the Vermont House from 2021 to 2023. She is a licensed clinical social worker with a counseling practice in Essex.",
+            "website": "https://tanyaforvt.com"
+          }
+        ],
+        "notes": "Sen. Philip Baruth, who held one of the three seats, did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          },
+          {
+            "title": "Vermont Legislature — Senator Martine Larocque Gulick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37408"
+          },
+          {
+            "title": "Vermont Legislature — Senator Tanya Vyhovsky",
+            "url": "https://legislature.vermont.gov/people/single/2026/37410"
+          },
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ],
+        "districtNote": "Covers all of Essex Junction, along with parts of Burlington, Colchester and the Town of Essex, and Winooski."
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-22",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-22",
+        "districtNote": "Lies entirely within Essex Junction and covers most of the city's voters. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Brent Boerger",
+            "town": "Essex Junction City",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ]
+          },
+          {
+            "name": "Karen Dolan",
+            "town": "Essex Junction City",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "State representative since 2021 and a member of the House Judiciary Committee. Works at a community justice center and as a substitute teacher."
+          },
+          {
+            "name": "Lori Houghton",
+            "town": "Essex Junction City",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "State representative since 2017 and House majority leader. Served eight years as an Essex Junction trustee; her family runs Maplehurst Florist."
+          },
+          {
+            "name": "Seth Adam Manley",
+            "town": "Essex Junction City",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ]
+          }
+        ],
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election voter turnout",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf"
+          },
+          {
+            "title": "Vermont Legislature — Rep. Karen Dolan",
+            "url": "https://legislature.vermont.gov/people/single/2026/34708"
+          },
+          {
+            "title": "Vermont Legislature — Rep. Lori Houghton",
+            "url": "https://legislature.vermont.gov/people/single/2026/27166"
+          },
+          {
+            "title": "Vermont Public — Democrats retake supermajorities in Vermont Legislature (November 4, 2026)",
+            "url": "https://www.vermontpublic.org/local-news/2026-11-04/democrats-retake-supermajorities-vermont-legislature"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-23",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-23",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont House has 150 members who serve 2-year terms. Chittenden-23 elects 2 representatives.",
+        "voteForNote": "This district elects two representatives, so voters could choose up to two candidates.",
+        "candidates": [
+          {
+            "name": "Pearl Lucero Beckage",
+            "town": "Essex Town",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ]
+          },
+          {
+            "name": "Rey Garofano",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Rey Garofano has been in the Vermont House since 2022. She has worked for the State of Vermont since 2006 in human services roles, including early childhood education.",
+            "website": "https://reygarofano.org"
+          },
+          {
+            "name": "Erik Post",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Erik Post told Vermont Public he is a career civil servant, a Certified Public Manager and a justice of the peace."
+          },
+          {
+            "name": "Lynn U. Smith",
+            "town": "Essex Town",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Lynn Smith says on her campaign site that she is a private piano teacher who runs a small business from her home. She says she has lived in Essex Junction for more than 45 years.",
+            "website": "https://www.lynnsmithforvthouse.org"
+          }
+        ],
+        "notes": "Leonora Dodge won one of the two Democratic nominations in the August primary but was not on the November ballot. Erik Post was on the ballot as a Democratic candidate instead.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Legislature — Representative Rey Garofano",
+            "url": "https://legislature.vermont.gov/people/single/2026/36257"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          }
+        ],
+        "districtNote": "Covers part of the Town of Essex and part of the City of Essex Junction."
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Katie Ballard",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Marcus Certa",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Raj Chawla",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Diane Clemens",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Cheri Davis",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Dylan Giambatista",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Elaine Haney",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Stephanie Holden",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ryan McLaren",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Cathy Shearer",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Brian Shelden",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Gibson Smith",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Carmon Verasamy",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jordan Verasamy",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Elisa Ziglar",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [],
+    "sampleBallots": [],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 18258,
+            "won": true
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 16850,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 14776,
+            "won": true
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 5725,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 3532,
+            "won": null
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 3059,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 2875,
+            "won": null
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 1601,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-22 (2 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Lori Houghton",
+            "votes": 3122,
+            "won": true
+          },
+          {
+            "name": "Karen Dolan",
+            "votes": 3075,
+            "won": true
+          },
+          {
+            "name": "Brent Boerger",
+            "votes": 1069,
+            "won": false
+          },
+          {
+            "name": "Seth Adam Manley",
+            "votes": 1053,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-23 (2 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Rey Garofano",
+            "votes": 2631,
+            "won": true
+          },
+          {
+            "name": "Erik Post",
+            "votes": 2402,
+            "won": true
+          },
+          {
+            "name": "Lynn U. Smith",
+            "votes": 1373,
+            "won": false
+          },
+          {
+            "name": "Pearl Lucero Beckage",
+            "votes": 1250,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-23 (2 seats)",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Rey Garofano",
+            "votes": 423,
+            "won": null
+          },
+          {
+            "name": "Erik Post",
+            "votes": 374,
+            "won": null
+          },
+          {
+            "name": "Lynn U. Smith",
+            "votes": 160,
+            "won": null
+          },
+          {
+            "name": "Pearl Lucero Beckage",
+            "votes": 145,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Justices of the Peace (15 seats)",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Elaine Haney",
+            "votes": 2897,
+            "won": true
+          },
+          {
+            "name": "Raj Chawla",
+            "votes": 2876,
+            "won": true
+          },
+          {
+            "name": "Dylan Giambatista",
+            "votes": 2808,
+            "won": true
+          },
+          {
+            "name": "Katie Ballard",
+            "votes": 2800,
+            "won": true
+          },
+          {
+            "name": "Diane Clemens",
+            "votes": 2716,
+            "won": true
+          },
+          {
+            "name": "Ryan McLaren",
+            "votes": 2649,
+            "won": true
+          },
+          {
+            "name": "Brian Shelden",
+            "votes": 2605,
+            "won": true
+          },
+          {
+            "name": "Marcus Certa",
+            "votes": 2604,
+            "won": true
+          },
+          {
+            "name": "Cathy Shearer",
+            "votes": 2550,
+            "won": true
+          },
+          {
+            "name": "Carmon Verasamy",
+            "votes": 2543,
+            "won": true
+          },
+          {
+            "name": "Elisa Ziglar",
+            "votes": 2509,
+            "won": true
+          },
+          {
+            "name": "Stephanie Holden",
+            "votes": 2507,
+            "won": true
+          },
+          {
+            "name": "Cheri Davis",
+            "votes": 2503,
+            "won": true
+          },
+          {
+            "name": "Jordan Verasamy",
+            "votes": 2499,
+            "won": true
+          },
+          {
+            "name": "Gibson Smith",
+            "votes": 2367,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Justices of the Peace, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Australian_Ballot_Official_Return_Of_Votes_JP.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Governor",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Amanda Janoo",
+            "votes": 2735,
+            "won": false
+          },
+          {
+            "name": "Phil Scott",
+            "votes": 2462,
+            "won": true
+          },
+          {
+            "name": "Brian Judd",
+            "votes": 22,
+            "won": false
+          },
+          {
+            "name": "June Goodband",
+            "votes": 20,
+            "won": false
+          },
+          {
+            "name": "Dean Roy",
+            "votes": 9,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Proposal 3: right to collectively bargain",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Yes",
+            "votes": 3885,
+            "won": true
+          },
+          {
+            "name": "No",
+            "votes": 1090,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election canvass report",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Proposal 4: equality of rights",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Yes",
+            "votes": 4135,
+            "won": true
+          },
+          {
+            "name": "No",
+            "votes": 858,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election canvass report",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 5275,
+      "registered": 8398,
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election voter turnout",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf"
+        },
+        {
+          "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, November 3, 2026",
+          "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_11-3-26.pdf"
+        },
+        {
+          "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, November 3, 2026",
+          "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_11-3-26.pdf"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central, Democratic primary (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 6598,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 6256,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 5830,
+            "won": true
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 5157,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central, Democratic primary (3 nominations)",
+        "scope": "Essex Junction City only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Elaine Haney",
+            "votes": 1333,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 1036,
+            "won": null
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 965,
+            "won": null
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 955,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, August 11, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_8-11-26.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-23, August 11, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_23_8-11-26.pdf"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-22, Democratic primary (2 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Lori Houghton",
+            "votes": 1328,
+            "won": true
+          },
+          {
+            "name": "Karen Dolan",
+            "votes": 1236,
+            "won": true
+          },
+          {
+            "name": "Matthew Parker Towle",
+            "votes": 343,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          },
+          {
+            "title": "City of Essex Junction — Official Return of Votes, Chittenden-22, August 11, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_Return_Result_CHI_22_8-11-26.pdf"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-04-14",
+    "format": "All voting by ballot at the polls or by early or absentee ballot, held April 14, 2026 rather than on Town Meeting Day in March. City and school district questions were voted the same day.",
+    "turnout": {
+      "ballotsCast": 1439,
+      "registered": 8162
+    },
+    "officers": [
+      {
+        "contest": "City Council (2 seats, three-year terms)",
+        "scope": "Citywide",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Bethany Clark",
+            "votes": 857,
+            "won": true
+          },
+          {
+            "name": "Raj Chawla",
+            "votes": 847,
+            "won": true
+          },
+          {
+            "name": "Marcus Certa",
+            "votes": 649,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Brownell Library Trustee (1 seat, five-year term)",
+        "scope": "Citywide",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Linda Hasan",
+            "votes": 1236,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Article 1: City General Fund budget",
+        "summary": "Approved a General Fund budget of $12,921,469 for July 1, 2026 to June 30, 2027, with $11,891,682 to be raised in property taxes.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 998,
+        "no": 414,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "Article 2: Public works facility bond",
+        "summary": "Allows the city to borrow up to $13,960,000, for up to 30 years, to build a new public works facility. The city said its current buildings are beyond their serviceable life.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 990,
+        "no": 414,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "Article 3: City Council pay",
+        "summary": "Raises City Council members' pay from $2,500 to $3,600 a year starting July 1, 2027.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 827,
+        "no": 589,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 4: Charter change, council president's pay",
+        "summary": "Would have changed the city charter to pay the council president 25 percent more than other council members.",
+        "body": "municipal",
+        "outcome": "failed",
+        "yes": 696,
+        "no": 717,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 5: Charter change, yearly council pay adjustment",
+        "summary": "Changes the city charter so council pay adjusts each July 1 with the Consumer Price Index for the Northeast, instead of being set by voters at the annual meeting.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 779,
+        "no": 628,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "Article 6: Charter change, regular charter review",
+        "summary": "Changes the city charter to require the council to appoint a Charter Review Committee at least once every 12 years.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1178,
+        "no": 213,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 7: Water service line planning loan",
+        "summary": "Allows a planning loan of up to $892,771, repaid over up to 10 years, to identify water service line materials as federal drinking water rules require. The city expected to repay about $400,000 after partial loan forgiveness.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1244,
+        "no": 180,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "Article 8: One-cent tax for social services",
+        "summary": "Creates a one-cent property tax to support social service organizations that serve city residents. The question goes back to voters each year.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 957,
+        "no": 460,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "Article 9: Property tax due dates",
+        "summary": "Sets equal tax payments due March 15 and September 15, which must reach the tax collector by close of business. The city proposed this so postmarks would no longer count as proof of on-time payment.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1081,
+        "no": 290,
+        "sources": [
+          {
+            "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+            "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+          },
+          {
+            "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+            "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+          }
+        ]
+      },
+      {
+        "title": "School Article 2: Essex Westford School District budget",
+        "summary": "Approved $102,014,902 in school spending for the year starting July 1, 2026. The vote count covers Essex Junction, the Town of Essex and Westford together.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 1875,
+        "no": 1165,
+        "sources": [
+          {
+            "title": "WCAX — Voters approve Essex Westford, Missisquoi Valley school budgets (April 15, 2026)",
+            "url": "https://www.wcax.com/2026/04/15/multiple-school-district-budgets-pass-tuesday/"
+          },
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article 1: Short-term borrowing",
+        "summary": "Asked to let the school district borrow for up to one year while waiting for state education payments. We could not open the district's results page to confirm the outcome.",
+        "body": "school",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article 3: Use of the FY2025 fund balance",
+        "summary": "Asked to put $4,034,392 of a $4,234,392 fund balance toward the FY2027 school budget and $200,000 toward future budgets. We could not open the district's results page to confirm the outcome.",
+        "body": "school",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article 4: Center for Technology Essex budget",
+        "summary": "Asked to approve $9,747,737 for the Center for Technology Essex for the year starting July 1, 2026. We could not open the district's results page to confirm the outcome.",
+        "body": "school",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article 5: Center for Technology Essex fund balance",
+        "summary": "Asked to put $300,449 of a $1,053,800 fund balance toward the center's FY2027 budget and $753,351 toward future budgets. We could not open the district's results page to confirm the outcome.",
+        "body": "school",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article 6: Move the school annual meeting to March",
+        "summary": "Asked to move the school district's annual meeting from the second Tuesday in April to the first Tuesday in March, starting in 2027. The city now lists the school election for March 2, 2027, but we could not open the district's results page to confirm the vote.",
+        "body": "school",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+            "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+          },
+          {
+            "title": "City of Essex Junction — Annual Meeting",
+            "url": "https://www.essexjunction.gov/boards/annual-meeting"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "City of Essex Junction — Official Results, Annual Meeting, April 14, 2026",
+        "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Annual_Meeting/ann_mtg_official_results_2026.pdf"
+      },
+      {
+        "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+        "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+      },
+      {
+        "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+        "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "City of Essex Junction General Fund",
+      "fiscalYear": "FY2027 (July 1, 2026 – June 30, 2027)",
+      "total": 12921469,
+      "summary": "Up $502,228, or 4.0 percent, from the year before, with $11,891,682 raised in property taxes. Before the 2026 reappraisal, the city estimated a $118 yearly increase in city taxes on a $280,000 home. After the reappraisal, the General Fund tax rate was set at $0.6007, and the average residential property value rose from $280,000 to $470,000.",
+      "sources": [
+        {
+          "title": "City of Essex Junction — FY27 General Fund budget",
+          "url": "https://www.essexjunction.gov/fileadmin/files/Finance/Budget_Documents/FY27_Budgets_for_Annual_Report_040126.pdf"
+        },
+        {
+          "title": "City of Essex Junction — City Annual Meeting Next Week (April 7, 2026)",
+          "url": "https://www.essexjunction.gov/news/item/city-annual-meeting-next-week"
+        },
+        {
+          "title": "City of Essex Junction — Your Tax Bill Explained, FY27",
+          "url": "https://www.essexjunction.gov/fileadmin/files/Finance/FY27_Tax_Bill_Insert.pdf"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Essex Westford School District",
+      "fiscalYear": "FY2027 (starting July 1, 2026)",
+      "total": 102014902,
+      "summary": "Covers schools in Essex Junction, the Town of Essex and Westford. The district estimated education spending of $14,468 per pupil, up 2.82 percent. WCAX reported that property taxes might go down under the new budget.",
+      "sources": [
+        {
+          "title": "Essex Westford School District — 2026 Annual Meeting warning (posted by the Town of Westford)",
+          "url": "https://westfordvt.us/wp-content/uploads/2026/03/scan_nwheel_2026-03-11-12-25-45.pdf"
+        },
+        {
+          "title": "WCAX — Voters approve Essex Westford, Missisquoi Valley school budgets (April 15, 2026)",
+          "url": "https://www.wcax.com/2026/04/15/multiple-school-district-budgets-pass-tuesday/"
+        },
+        {
+          "title": "WCAX — Essex Westford school budget could lower property taxes (April 14, 2026)",
+          "url": "https://www.wcax.com/2026/04/14/essex-westford-school-budget-could-lower-property-taxes/"
+        }
+      ]
+    },
+    {
+      "kind": "municipal",
+      "name": "City of Essex Junction General Fund (proposed)",
+      "fiscalYear": "FY2028 (starting July 1, 2027)",
+      "total": 13778647,
+      "summary": "A proposal, not yet final, that goes to voters March 2, 2027. It is up $857,178, or 6.6 percent. The city estimates a 2.7 percent tax rate increase, to $0.6172, or $77 more a year on a home assessed at $470,000.",
+      "sources": [
+        {
+          "title": "City of Essex Junction — Annual Meeting",
+          "url": "https://www.essexjunction.gov/boards/annual-meeting"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "City Council",
+    "members": [
+      {
+        "name": "Amber Thibeault",
+        "role": "President",
+        "ward": null,
+        "termEnds": "2027"
+      },
+      {
+        "name": "Tim Miller",
+        "role": "Vice President",
+        "ward": null,
+        "termEnds": "2027"
+      },
+      {
+        "name": "Bethany Clark",
+        "role": "Clerk",
+        "ward": null,
+        "termEnds": "2029"
+      },
+      {
+        "name": "Raj Chawla",
+        "role": null,
+        "ward": null,
+        "termEnds": "2029"
+      },
+      {
+        "name": "Brian Shelden",
+        "role": null,
+        "ward": null,
+        "termEnds": "2028"
+      }
+    ],
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "title": "City of Essex Junction — City Council",
+        "url": "https://www.essexjunction.gov/boards/city-council"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "City Council",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "City Council",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Brownell Library Trustee",
+        "ward": null,
+        "termYears": 5
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-13",
+        "event": "Public hearing on the proposed FY28 city budget, 6:30 p.m."
+      },
+      {
+        "date": "2027-01-14",
+        "event": "Last day to file petitions, signed by at least 5 percent of voters, to put an article on the city ballot"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate petitions due to the City Clerk by 5 p.m., with at least 30 valid signatures"
+      },
+      {
+        "date": "2027-01-27",
+        "event": "City Council finalizes the budget and adopts the ballot warning"
+      },
+      {
+        "date": "2027-02-10",
+        "event": "Early voting opens at the City Clerk's office and requested ballots are mailed"
+      },
+      {
+        "date": "2027-03-01",
+        "event": "Community meal and informational hearing on ballot items; early voting ends at noon"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Annual Meeting voting, 7 a.m. to 7 p.m., Blue Ribbon Pavilion"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "FY28 city General Fund budget",
+        "summary": "Voters will decide the city budget for the year starting July 1, 2027. The current proposal is $13,778,647, and the council can still change it before it finalizes the ballot on January 27."
+      }
+    ],
+    "notes": "The council was still discussing in December 2026 whether to ask voters to continue the one-cent economic development tax and the one-cent social services tax. The library trustee seat is based on a three-year term won in April 2024. The city and school elections are on the same day.",
+    "sources": [
+      {
+        "title": "City of Essex Junction — Voter Information",
+        "url": "https://www.essexjunction.gov/departments/clerk/voter-information"
+      },
+      {
+        "title": "City of Essex Junction — Annual Meeting & Budget Timeline",
+        "url": "https://www.essexjunction.gov/boards/annual-meeting/annual-meeting-budget-timeline"
+      },
+      {
+        "title": "City of Essex Junction — Annual Meeting",
+        "url": "https://www.essexjunction.gov/boards/annual-meeting"
+      },
+      {
+        "title": "City of Essex Junction — City Council",
+        "url": "https://www.essexjunction.gov/boards/city-council"
+      },
+      {
+        "title": "City of Essex Junction — City Council packet, December 16, 2026",
+        "url": "https://www.essexjunction.gov/fileadmin/files/town/City_Council/Meetings/2026/12/CC_Packet_20261216.pdf"
+      },
+      {
+        "title": "City of Essex Junction — Official Results, Annual Meeting, April 9, 2024",
+        "url": "https://www.essexjunction.gov/fileadmin/files/Administration/Clerk/Official_City_meeting_results_4-09-24.pdf"
+      },
+      {
+        "title": "Vermont Statutes — City of Essex Junction charter, § 301",
+        "url": "https://legislature.vermont.gov/statutes/section/24APPENDIX/004/00301"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "State Senate, Chittenden-Central candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-10-26",
+      "url": "https://www.youtube.com/watch?v=blDxgOnn5cM"
+    },
+    {
+      "title": "State House, Chittenden-22 candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-16",
+      "url": "https://www.youtube.com/watch?v=c_VoSXt0tnI"
+    },
+    {
+      "title": "State House, Chittenden-23 candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-11",
+      "url": "https://www.youtube.com/watch?v=RIAfwNbDupU"
+    },
+    {
+      "title": "State Senate, Chittenden-Central Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-06",
+      "url": "https://www.youtube.com/watch?v=6iOZSlE3PEQ"
+    },
+    {
+      "title": "State Senate, Chittenden-Central Democratic primary forum in Winooski",
+      "host": "Vermont Conservation Voters and partner groups, recorded by Town Meeting TV",
+      "date": "2026-06-25",
+      "url": "https://www.youtube.com/watch?v=3kcfby_eSc4"
+    },
+    {
+      "title": "State House, Chittenden-22 Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-06-24",
+      "url": "https://www.youtube.com/watch?v=bGpwfAX5pH0"
+    },
+    {
+      "title": "Essex Westford School Board, Essex Junction seats candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-03-25",
+      "url": "https://www.youtube.com/watch?v=tacAJkusDLA"
+    },
+    {
+      "title": "Essex Junction City Council candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-03-20",
+      "url": "https://www.youtube.com/watch?v=g0R-Qj88Ek4"
+    }
+  ],
+  "gaps": [
+    "We could not open the Essex Westford School District website, so we have not confirmed who won the two Essex Junction school board seats in April 2026 or the results of the other school ballot questions.",
+    "We have not confirmed which Essex Junction school board seats will be on the March 2, 2027 ballot.",
+    "We did not find reliable background information on Brent Boerger, Seth Adam Manley or Pearl Lucero Beckage, so their entries have no biography.",
+    "We did not find an official or news account of why Leonora Dodge, who won a Democratic nomination in Chittenden-23, was not on the November ballot.",
+    "Sample ballots for the November 2026 election are no longer posted on the city's website.",
+    "We have not confirmed whether the charter changes voters approved in April 2026 have taken effect.",
+    "The city's justice of the peace return lists 8,410 registered voters in November 2026, while its two House district returns and the Secretary of State's turnout report add up to 8,398. We used 8,398."
+  ]
+}

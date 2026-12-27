@@ -863,12 +863,10 @@
     "county": "Chittenden",
     "house": [
       "Chittenden-22",
-      "Chittenden-23",
-      "Chittenden-24"
+      "Chittenden-23"
     ],
     "senate": [
-      "Chittenden-Central",
-      "Chittenden-North"
+      "Chittenden-Central"
     ]
   },
   {
@@ -878,7 +876,6 @@
     "type": "town",
     "county": "Chittenden",
     "house": [
-      "Chittenden-22",
       "Chittenden-23",
       "Chittenden-24"
     ],

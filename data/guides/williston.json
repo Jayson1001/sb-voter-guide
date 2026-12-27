@@ -1,0 +1,1475 @@
+{
+  "slug": "williston",
+  "name": "Williston",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Williston is governed by a five-member selectboard elected town-wide, which sets policy and supervises an appointed town manager. The annual Town Meeting is held on a Monday evening, and voters decide budgets, other ballot questions and local offices by ballot the next day. Most of the town is in the Chittenden-2 House district and a southern part is in Chittenden-8.",
+    "sources": [
+      {
+        "title": "Town of Williston — Selectboard",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_DIR&SEC=%7B70C5470F-A23D-438B-BE53-58C272DBEDFE%7D"
+      },
+      {
+        "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+      },
+      {
+        "title": "Town of Williston — Election Information",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B71396674-ED7A-40A2-BB53-BFB69804664F%7D&DE=%7B24855C30-009F-4976-B33F-0E9D499E58DD%7D"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.town.williston.vt.us/",
+    "elections": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B71396674-ED7A-40A2-BB53-BFB69804664F%7D&DE=%7B24855C30-009F-4976-B33F-0E9D499E58DD%7D",
+    "results": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_Combined_Results_Chi_2_and_Chi_8.pdf"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Vermont National Guard Armory",
+        "address": "7846 Williston Road, Williston",
+        "districts": [
+          "Chittenden-2",
+          "Chittenden-8"
+        ]
+      }
+    ],
+    "hours": "7:00 AM – 7:00 PM",
+    "dropBox": "Secure drive-up ballot drop box in the rear parking lot of Town Hall, 7900 Williston Road. The town says it is checked several times a day during election season, including weekends.",
+    "earlyVoting": "Request an early or absentee ballot from the Town Clerk in person, in writing, by phone, by email or online at vote.vermont.gov. The clerk's office at Town Hall, 7900 Williston Road, is open Monday to Friday, 8:00 AM – 4:30 PM.",
+    "notes": "The whole town votes at one polling place. Your House district matters only in the August and November elections, not at Town Meeting. For the November general election, a ballot is mailed to every registered voter.",
+    "sources": [
+      {
+        "title": "Town of Williston — Election Information",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B71396674-ED7A-40A2-BB53-BFB69804664F%7D&DE=%7B24855C30-009F-4976-B33F-0E9D499E58DD%7D"
+      },
+      {
+        "title": "Town of Williston — Town Clerk",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B71396674-ED7A-40A2-BB53-BFB69804664F%7D"
+      },
+      {
+        "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+      },
+      {
+        "title": "Williston Observer — Picture this: Library plans come into focus as ballots arrive",
+        "url": "https://www.willistonobserver.com/news/williston/picture-this-library-plans-come-into-focus-as-ballots-arrive/article_554d11dd-f2fa-4b9e-8dd8-1449c77d38dd.html"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-se-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Southeast",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": false,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Southeast district elects 3 senators, who pass state legislation, approve the state budget, and confirm the Governor's key appointments.",
+        "voteForNote": "This district elects three senators, so you can vote for up to three candidates — from any party, in any combination.",
+        "candidates": [
+          {
+            "name": "Thomas Chittenden",
+            "town": "South Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Thomas Chittenden grew up in South Burlington and previously served on the South Burlington City Council. He was elected to the Vermont Senate representing Chittenden Southeast.",
+            "notablePositions": [
+              "Former South Burlington City Councilor",
+              "Grew up in South Burlington"
+            ],
+            "website": "https://www.thomaschittenden.com"
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "town": "Shelburne",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Kesha Ram Hinsdale has been Senate Majority Leader since January 2025. She served in the Vermont House from 2009 to 2016 and has been in the Senate since 2021. She is the first woman of color to serve in the Vermont Senate.",
+            "notablePositions": [
+              "Senate Majority Leader since January 2025",
+              "First woman of color to serve in the Vermont Senate",
+              "Focus on climate, housing, and racial equity"
+            ],
+            "website": "https://keshaforvermont.com"
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "town": "Williston",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Virginia Lyons is a Vermont State Senator representing the Chittenden Southeast district. She has served in the Senate for multiple terms.",
+            "notablePositions": [
+              "Chittenden Southeast representative"
+            ]
+          },
+          {
+            "name": "Bruce Roy",
+            "town": "Williston",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Retired IBM engineer and Air Force veteran.",
+            "website": "https://www.roy4vt.org"
+          },
+          {
+            "name": "Javen Sears",
+            "town": "South Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "UVM student and South Burlington High School class of 2020 graduate.",
+            "notablePositions": [
+              "Recent SBHS graduate (2020)",
+              "UVM student"
+            ],
+            "website": "https://www.javensears.com"
+          },
+          {
+            "name": "Rohan St Marthe",
+            "town": "Jericho",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Jericho resident. Was the Republican candidate for this Senate district in 2022 and 2024."
+          }
+        ],
+        "notes": "Rohan St Marthe won a Republican nomination as a write-in candidate in the August primary.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-2",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-2",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "candidates": [
+          {
+            "name": "Angela Arsenault",
+            "town": "Williston",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent who serves on the House Judiciary Committee. Has worked as a journalist and writer, moved to Williston in 2010, and has chaired the Champlain Valley School District board."
+          },
+          {
+            "name": "Erin Brady",
+            "town": "Williston",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent who is vice chair of the House Education Committee. Has taught social studies at Colchester High School since 2006 and has served on the Champlain Valley School District board."
+          }
+        ],
+        "districtNote": "Covers most of Williston. A southern part of town is in Chittenden-8. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "notes": "Two candidates ran for two seats, so the race was uncontested.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Williston Observer — Candidates line up for party primaries",
+            "url": "https://www.willistonobserver.com/news/region_state/candidates-line-up-for-party-primaries/article_8a021f14-fef6-4ef3-b6a8-6afc7e519514.html"
+          },
+          {
+            "title": "Vermont Legislature — Representative Angela Arsenault",
+            "url": "https://legislature.vermont.gov/people/single/2026/37362"
+          },
+          {
+            "title": "Vermont Legislature — Representative Erin Brady",
+            "url": "https://legislature.vermont.gov/people/single/2026/34740"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-8",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-8",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Bridget Burkhardt",
+            "town": "South Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Bridget Burkhardt was elected to the Vermont House in 2024 and is serving her first term, representing a South Burlington district.",
+            "notablePositions": [
+              "First-term representative (elected 2024)",
+              "South Burlington representative"
+            ],
+            "website": "https://burkhardtforvt.com"
+          },
+          {
+            "name": "Mitchel Cypes",
+            "town": "South Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ]
+          }
+        ],
+        "districtNote": "Covers part of South Burlington and part of Williston. Not sure which district you're in? Look it up at mvp.vermont.gov."
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Angela Arsenault",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ellie Beckett",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Norman \"Pat\" Boyden",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Charity Clark",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Greta D'Agostino",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Phyllis Golodetz",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Debbie Ingram",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jeanne Jensen",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ted Kenney",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Tony Lamb",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ginny Lyons",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Terry Macaig",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Sarah Mason",
+          "ballotLabel": "Independent",
+          "parties": [
+            "Independent"
+          ]
+        },
+        {
+          "name": "Andy Mikell",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Anthony O'Rourke",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Olivia O'Rourke",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Cindy Provost",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Sharon Rae Quinn",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Elliott Rice",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Bruce Roy",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Cindy Roy",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Carter Smith",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Dave Turner",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Ruth Wallman",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Andrew West",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Margaret Widmeier",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [
+      {
+        "title": "Article 1: Library renovation and expansion bond, up to $9 million",
+        "summary": "Asked whether the town could borrow up to $9 million to renovate and expand the Dorothy Alling Memorial Library, reduced by any grants and other available funds. It was a smaller version of the $13.9 million plan voted on in March and May. Before the vote, the town manager's best estimate of the cost was $72 to $108 a year on a $300,000 home.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 3177,
+        "no": 2844,
+        "sources": [
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-2 and Chittenden-8 combined",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_Combined_Results_Chi_2_and_Chi_8.pdf"
+          },
+          {
+            "title": "Williston Observer — Third time's the charm",
+            "url": "https://www.willistonobserver.com/news/williston/third-time-s-the-charm/article_cacaee8c-b2d7-4a61-8e69-8691df86bfb7.html"
+          },
+          {
+            "title": "Williston Observer — Picture this: Library plans come into focus as ballots arrive",
+            "url": "https://www.willistonobserver.com/news/williston/picture-this-library-plans-come-into-focus-as-ballots-arrive/article_554d11dd-f2fa-4b9e-8dd8-1449c77d38dd.html"
+          }
+        ]
+      }
+    ],
+    "sampleBallots": [],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Southeast (3 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 28868,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 26395,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 24883,
+            "won": true
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 11372,
+            "won": false
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 7735,
+            "won": false
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 6918,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Williston Observer — Voters return incumbents to Legislature",
+            "url": "https://www.willistonobserver.com/news/region_state/voters-return-incumbents-to-legislature/article_8e0a2995-c45a-4df1-b42f-0a3a3eae822c.html"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Southeast: Williston votes",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 4091,
+            "won": null
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 3755,
+            "won": null
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 3238,
+            "won": null
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 2402,
+            "won": null
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 1380,
+            "won": null
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 1323,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-2 and Chittenden-8 combined",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_Combined_Results_Chi_2_and_Chi_8.pdf"
+          },
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-2",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_District_Chittenden-2.pdf"
+          },
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-8",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_District_Chittenden-8.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-2 (2 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Erin Brady",
+            "votes": 3982,
+            "won": true
+          },
+          {
+            "name": "Angela Arsenault",
+            "votes": 3841,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-2",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_District_Chittenden-2.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-8 (1 seat)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Bridget Burkhardt",
+            "votes": 1732,
+            "won": true
+          },
+          {
+            "name": "Mitchel Cypes",
+            "votes": 828,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Williston Observer — Voters return incumbents to Legislature",
+            "url": "https://www.willistonobserver.com/news/region_state/voters-return-incumbents-to-legislature/article_8e0a2995-c45a-4df1-b42f-0a3a3eae822c.html"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-8: Williston votes",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Bridget Burkhardt",
+            "votes": 314,
+            "won": null
+          },
+          {
+            "name": "Mitchel Cypes",
+            "votes": 194,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Williston — November 3, 2026 results, Chittenden-8",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_District_Chittenden-8.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Justices of the Peace (15 seats)",
+        "scope": "Williston only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Ginny Lyons",
+            "votes": 3289,
+            "won": true
+          },
+          {
+            "name": "Charity Clark",
+            "votes": 3240,
+            "won": true
+          },
+          {
+            "name": "Angela Arsenault",
+            "votes": 3142,
+            "won": true
+          },
+          {
+            "name": "Ellie Beckett",
+            "votes": 3096,
+            "won": true
+          },
+          {
+            "name": "Ted Kenney",
+            "votes": 2967,
+            "won": true
+          },
+          {
+            "name": "Debbie Ingram",
+            "votes": 2886,
+            "won": true
+          },
+          {
+            "name": "Terry Macaig",
+            "votes": 2775,
+            "won": true
+          },
+          {
+            "name": "Tony Lamb",
+            "votes": 2735,
+            "won": true
+          },
+          {
+            "name": "Greta D'Agostino",
+            "votes": 2687,
+            "won": true
+          },
+          {
+            "name": "Jeanne Jensen",
+            "votes": 2680,
+            "won": true
+          },
+          {
+            "name": "Andy Mikell",
+            "votes": 2626,
+            "won": true
+          },
+          {
+            "name": "Sarah Mason",
+            "votes": 2601,
+            "won": true
+          },
+          {
+            "name": "Carter Smith",
+            "votes": 2586,
+            "won": true
+          },
+          {
+            "name": "Ruth Wallman",
+            "votes": 2304,
+            "won": true
+          },
+          {
+            "name": "Elliott Rice",
+            "votes": 2164,
+            "won": true
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 1956,
+            "won": false
+          },
+          {
+            "name": "Cindy Roy",
+            "votes": 1537,
+            "won": false
+          },
+          {
+            "name": "Anthony O'Rourke",
+            "votes": 1534,
+            "won": false
+          },
+          {
+            "name": "Cindy Provost",
+            "votes": 1422,
+            "won": false
+          },
+          {
+            "name": "Olivia O'Rourke",
+            "votes": 1417,
+            "won": false
+          },
+          {
+            "name": "Norman \"Pat\" Boyden",
+            "votes": 1388,
+            "won": false
+          },
+          {
+            "name": "Dave Turner",
+            "votes": 1228,
+            "won": false
+          },
+          {
+            "name": "Andrew West",
+            "votes": 1200,
+            "won": false
+          },
+          {
+            "name": "Margaret Widmeier",
+            "votes": 1168,
+            "won": false
+          },
+          {
+            "name": "Sharon Rae Quinn",
+            "votes": 1154,
+            "won": false
+          },
+          {
+            "name": "Phyllis Golodetz",
+            "votes": 1142,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 6153,
+      "registered": 8682,
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election voter turnout",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf"
+        },
+        {
+          "title": "Town of Williston — November 3, 2026 results, Chittenden-2 and Chittenden-8 combined",
+          "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/11.3.26_Williston_VT_Combined_Results_Chi_2_and_Chi_8.pdf"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "Democratic primary, State Senate, Chittenden Southeast (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 9332,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 9160,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 8428,
+            "won": true
+          },
+          {
+            "name": "Elizabeth Ann Hunt",
+            "votes": 6571,
+            "won": false
+          },
+          {
+            "name": "Joanna Grossman",
+            "votes": 5131,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "Republican primary, State Senate, Chittenden Southeast (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Bruce Roy",
+            "votes": 1187,
+            "won": true
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 773,
+            "won": true
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 83,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "Town Meeting was held Monday, March 2, at 7:00 PM at Williston Central School. Voting by ballot on budgets, other questions and local offices was Tuesday, March 3, from 7:00 AM to 7:00 PM at the National Guard Armory.",
+    "turnout": {
+      "ballotsCast": 2496,
+      "registered": null
+    },
+    "officers": [
+      {
+        "contest": "Selectboard, 3-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Jeanne Jensen",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Selectboard, 2-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "McKew Devitt",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Town Clerk, 3-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Sarah Mason",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Library Trustee, 5-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Stephen Perkins",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Champlain Water District representative, 3-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Liz Royer",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Champlain Valley School District director, 3-year term",
+        "scope": "Williston only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Erin Henderson",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Article 5: Town budget",
+        "summary": "Authorized general fund spending of $17,015,375 for July 1, 2026 to June 30, 2027, with $9,010,000 of it raised by taxes.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1472,
+        "no": 973,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 6: Library expansion and Village Green bond, up to $13.9 million (overturned May 19)",
+        "summary": "Asked whether the town could borrow up to $13.9 million to renovate and expand the Dorothy Alling Memorial Library and improve the Village Green. It passed on March 3, but voters overturned that approval in a special vote on May 19, 2026.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1262,
+        "no": 1215,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters approve library expansion",
+            "url": "https://www.willistonobserver.com/community/schools/voters-approve-library-expansion/article_f00916df-554d-462f-8ed7-98b9fc07353f.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          },
+          {
+            "title": "WCAX — Williston votes down library expansion bond",
+            "url": "https://www.wcax.com/2026/05/20/williston-votes-down-library-expansion-bond/"
+          }
+        ]
+      },
+      {
+        "title": "Special vote, May 19, 2026: Overturn the March library bond",
+        "summary": "A resident petition forced a second vote on the $13.9 million library bond. A yes vote was to overturn the March approval and a no vote was to keep it. Yes won, so the March bond did not go ahead.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1597,
+        "no": 1537,
+        "sources": [
+          {
+            "title": "WCAX — Williston votes down library expansion bond",
+            "url": "https://www.wcax.com/2026/05/20/williston-votes-down-library-expansion-bond/"
+          },
+          {
+            "title": "Williston Observer — Selectboard sets May 19 library revote",
+            "url": "https://www.willistonobserver.com/news/williston/selectboard-sets-may-19-library-revote/article_b8c5a91d-b7a8-457f-abdd-cea1a5c525b9.html"
+          }
+        ]
+      },
+      {
+        "title": "Article 7: Emergency medical training reserve fund",
+        "summary": "Created a reserve fund for training and certifying emergency medical staff employed by the Williston Fire Department. The wording allowed the fund to be paid into at a later date.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 8: Environmental Reserve Fund tax",
+        "summary": "Continued a tax of half a cent per $100 of assessed value, estimated to raise $110,000, to conserve open space and public lands. That is $5 a year for every $100,000 of assessed value.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1830,
+        "no": 571,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — Environmental Reserve Fund 2026 ballot item",
+            "url": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B0E21BB98-B36C-42D2-854F-DCAE7A4F679B%7D"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Article 17: Charter change to end the elected listers",
+        "summary": "Replaced the elected board of listers with a professionally qualified assessor hired or contracted by the town. The Legislature later approved the charter change as Act M-12.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          },
+          {
+            "title": "Vermont Legislature — Act M-12 (2026), Williston charter amendments",
+            "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACTM012/ACTM012%20As%20Enacted.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article VII: Champlain Valley School District budget",
+        "summary": "Approved $107,860,285 for the 2026-2027 school year. The ballot estimated spending of $15,962 per pupil, 2.7% more than the year before. The vote count covers all five district towns.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 4085,
+        "no": 2210,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article VIII: Use of the school fund balance",
+        "summary": "Put $1,000,000 of the district's fund balance toward the 2026-2027 budget and set aside the remaining $1,612,489 for future budgets. Voters in all five district towns decided this question.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article IX: School bus and van bond, up to $250,000",
+        "summary": "Allowed the district to borrow up to $250,000 for up to two school buses and two minivans. Voters in all five district towns decided this question.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School Article X: School building bond, up to $13 million",
+        "summary": "Allowed the district to borrow up to $13 million for building work, including gym flooring, lighting and heating and ventilation at Williston schools. Voters in all five district towns decided this question.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Williston Observer — Voters say 'yes' across the ballot",
+            "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+          },
+          {
+            "title": "Williston Observer — Voters approve library expansion",
+            "url": "https://www.willistonobserver.com/community/schools/voters-approve-library-expansion/article_f00916df-554d-462f-8ed7-98b9fc07353f.html"
+          },
+          {
+            "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+            "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+      },
+      {
+        "title": "Williston Observer — Voters say 'yes' across the ballot",
+        "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+      },
+      {
+        "title": "Williston Observer — Voters approve library expansion",
+        "url": "https://www.willistonobserver.com/community/schools/voters-approve-library-expansion/article_f00916df-554d-462f-8ed7-98b9fc07353f.html"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "Town of Williston general fund budget",
+      "fiscalYear": "FY 2027 (July 1, 2026 – June 30, 2027)",
+      "total": 17015375,
+      "summary": "Approved by voters in March 2026, with $9,010,000 raised by property taxes. The Williston Observer reported it as a 6.75% spending increase. The town lists the FY 2027 municipal tax rate as 0.4123, or about $412 for every $100,000 of assessed value.",
+      "sources": [
+        {
+          "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+          "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+        },
+        {
+          "title": "Williston Observer — Voters say 'yes' across the ballot",
+          "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+        },
+        {
+          "title": "Town of Williston — FY 2028 Town Manager's draft operating budget (December 1, 2026)",
+          "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/FY_2028_Managers_Draft_Operating_Budget_%28Transmittal_12.1.26%29%281%29.pdf"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Champlain Valley School District budget",
+      "fiscalYear": "FY 2027 (2026-2027 school year)",
+      "total": 107860285,
+      "summary": "Covers schools in Williston, Charlotte, Hinesburg, Shelburne and St. George. It was reported as a 5% spending increase. Before the vote, school administrators estimated Williston's school tax rate would rise about 8.7%, to $2,030 for every $100,000 of assessed value; state action could still have changed that figure.",
+      "sources": [
+        {
+          "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+          "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+        },
+        {
+          "title": "Williston Observer — Voters say 'yes' across the ballot",
+          "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Williston Selectboard",
+    "members": [
+      {
+        "name": "Ted Kenney",
+        "role": "Chair",
+        "ward": null,
+        "termEnds": "March 2027"
+      },
+      {
+        "name": "Greta D'Agostino",
+        "role": "Vice Chair",
+        "ward": null,
+        "termEnds": "March 2027"
+      },
+      {
+        "name": "Ellie Beckett",
+        "role": null,
+        "ward": null,
+        "termEnds": "March 2028"
+      },
+      {
+        "name": "McKew Devitt",
+        "role": null,
+        "ward": null,
+        "termEnds": "March 2028"
+      },
+      {
+        "name": "Jeanne Jensen",
+        "role": null,
+        "ward": null,
+        "termEnds": "March 2029"
+      }
+    ],
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "title": "Town of Williston — Selectboard",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_DIR&SEC=%7B70C5470F-A23D-438B-BE53-58C272DBEDFE%7D"
+      },
+      {
+        "title": "Town of Williston — 2025 Annual Town Report (includes the warnings for March 2 and 3, 2026)",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Final_Town_Report_2025.pdf"
+      },
+      {
+        "title": "Williston Observer — Voters say 'yes' across the ballot",
+        "url": "https://www.willistonobserver.com/community/schools/voters-say-yes-across-the-ballot/article_4d95053a-2a8f-4699-871b-a49d37cc4724.html"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Selectboard",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Selectboard",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "Library Trustee",
+        "ward": null,
+        "termYears": 5
+      },
+      {
+        "office": "Library Trustee",
+        "ward": null,
+        "termYears": 5
+      },
+      {
+        "office": "Champlain Valley School District director",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Champlain Valley School District director",
+        "ward": null,
+        "termYears": 3
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-05",
+        "event": "Public hearing on the draft town budgets, 8:00 PM at Town Hall and on Zoom"
+      },
+      {
+        "date": "2027-01-19",
+        "event": "Selectboard is scheduled to finalize the town budget"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate consent forms and petitions are due to the Town Clerk by 5:00 PM"
+      },
+      {
+        "date": "2027-03-01",
+        "event": "Town Meeting, 7:00 PM at the Williston Central School auditorium"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Voting by ballot, 7:00 AM – 7:00 PM at the National Guard Armory"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "FY 2028 town budget (draft)",
+        "summary": "The town manager's draft is $18,026,895, up 5.94%. It estimates a municipal tax rate of 0.4448, or about $33 more per year for every $100,000 of assessed value. The selectboard can change it before it goes to voters."
+      },
+      {
+        "title": "FY 2028 Champlain Valley School District budget (proposal)",
+        "summary": "The proposal is about $112 million, up 3.8%, with an estimated 7% property tax increase. The school board has until January to finalize it."
+      }
+    ],
+    "notes": "These are the open seats and dates the town has posted. The final ballot has not been published.",
+    "sources": [
+      {
+        "title": "Town of Williston — Election Information",
+        "url": "https://www.town.williston.vt.us/index.asp?Type=B_BASIC&SEC=%7B71396674-ED7A-40A2-BB53-BFB69804664F%7D&DE=%7B24855C30-009F-4976-B33F-0E9D499E58DD%7D"
+      },
+      {
+        "title": "Town of Williston — Notice of public hearing, draft FY 2028 budgets",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/Budget_Hearing_Notice_FY_28%281%29.pdf"
+      },
+      {
+        "title": "Town of Williston — FY 2028 Town Manager's draft operating budget (December 1, 2026)",
+        "url": "https://www.town.williston.vt.us/vertical/sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/FY_2028_Managers_Draft_Operating_Budget_%28Transmittal_12.1.26%29%281%29.pdf"
+      },
+      {
+        "title": "Williston Observer — CVSD tax increase below statewide average",
+        "url": "https://www.willistonobserver.com/news/region_state/cvsd-tax-increase-below-statewide-average/article_ab5df2ed-2358-49ac-86c1-c27fc0a364b3.html"
+      },
+      {
+        "title": "Williston Observer — Schools get specific about staff cuts",
+        "url": "https://www.willistonobserver.com/community/schools/schools-get-specific-about-staff-cuts/article_ad3e3e0f-a5e3-4814-8ebf-19dba7771a8c.html"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "Williston budget and ballot items presentation, Town Meeting Day 2026",
+      "host": "Town Meeting TV",
+      "date": "2026-01-22",
+      "url": "https://www.youtube.com/watch?v=i0yqWQmUbxo"
+    },
+    {
+      "title": "Williston Selectboard candidate forum (uncontested), Town Meeting Day 2026",
+      "host": "Town Meeting TV",
+      "date": "2026-02-11",
+      "url": "https://www.youtube.com/watch?v=RkuopP3Yj8s"
+    },
+    {
+      "title": "Williston public hearing on the library bond reconsideration vote",
+      "host": "Town Meeting TV",
+      "date": "2026-05-18",
+      "url": "https://www.youtube.com/watch?v=DHA-ImW5ojw"
+    },
+    {
+      "title": "Chittenden-Southeast Senate Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-01",
+      "url": "https://www.youtube.com/watch?v=7UadvbdvNR4"
+    },
+    {
+      "title": "Chittenden-8 House candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-02",
+      "url": "https://www.youtube.com/watch?v=A198x80OdlY"
+    },
+    {
+      "title": "Chittenden-Southeast Senate candidate forum, part 1",
+      "host": "Town Meeting TV",
+      "date": "2026-09-18",
+      "url": "https://www.youtube.com/watch?v=WALnOBOUCLo"
+    },
+    {
+      "title": "Chittenden-2 House candidate forum (uncontested)",
+      "host": "Town Meeting TV",
+      "date": "2026-09-23",
+      "url": "https://www.youtube.com/watch?v=oq4BA-Pxh68"
+    },
+    {
+      "title": "Williston library bond forum",
+      "host": "Town Meeting TV",
+      "date": "2026-10-01",
+      "url": "https://www.youtube.com/watch?v=eGERnCmO6f8"
+    },
+    {
+      "title": "Chittenden-Southeast Senate candidate forum",
+      "host": "League of Women Voters, aired by Town Meeting TV",
+      "date": "2026-10-01",
+      "url": "https://www.youtube.com/watch?v=Uj-u_QmijX8"
+    },
+    {
+      "title": "Chittenden-Southeast Senate candidate forum, part 2",
+      "host": "Town Meeting TV",
+      "date": "2026-10-08",
+      "url": "https://www.youtube.com/watch?v=RpqcotT79LA"
+    }
+  ],
+  "gaps": [
+    "We could not find vote counts for the candidates elected in March 2026. The Williston Observer reported who won and that every race was uncontested.",
+    "We could not find vote counts for the March 2026 questions on the emergency medical training fund and the elected listers, or for the school district's fund balance, bus and building bond questions. The Williston Observer reported that all of them passed.",
+    "The March 2026 town counts come from news reports of unofficial results. We could not find an official results sheet for that election on the town's website.",
+    "We could not find the exact number of registered voters for March 2026. The Williston Observer reported turnout as 29% of registered voters.",
+    "We could not confirm the final school tax rate Williston property owners were charged for 2026-2027. The figure shown is an estimate from before the vote.",
+    "We did not find Williston-only vote counts for the August 2026 legislative primaries, so the primary results cover the whole Senate district.",
+    "We did not find blank sample ballots for November 2026. The town's posted results are written on copies of the ballot, so they show the full ballot."
+  ]
+}

@@ -1,0 +1,1460 @@
+{
+  "slug": "essex-town",
+  "name": "Essex Town",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "The Town of Essex is run by a five-member Selectboard, elected townwide, which hires a town manager. It has been a separate municipality from the City of Essex Junction since July 1, 2022. Town voters decide the budget and other questions by ballot at the polls on Town Meeting Day, and Essex Westford School District questions were voted on separately in April 2026.",
+    "sources": [
+      {
+        "title": "Town of Essex — Selectboard",
+        "url": "https://www.essexvt.gov/354/SELECTBOARD"
+      },
+      {
+        "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+        "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+      },
+      {
+        "title": "Essex Westford School District — Official ballot, April 14, 2026, Part 1",
+        "url": "https://essexvt.gov/DocumentCenter/View/16654/EWSD-Ballot-2026---Part-1"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.essexvt.gov",
+    "elections": "https://www.essexvt.gov/245/Voter-Information",
+    "results": "https://www.essexvt.gov/659/Voting-Results"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Essex Middle School",
+        "address": "60 Founders Road, Essex, VT",
+        "districts": [
+          "Chittenden-23",
+          "Chittenden-24"
+        ]
+      }
+    ],
+    "hours": "7:00 AM – 7:00 PM",
+    "dropBox": "A secure ballot box at the Town Office, 81 Main Street, takes ballots after hours and on weekends. For the March 2, 2027 vote it is open until the night of March 1, 2027.",
+    "earlyVoting": "Ballots for the March 2, 2027 vote will be available in February. They are not mailed automatically. Request one with the state form, through the Vermont Voter Portal, or from the clerk's office at 81 Main Street, open Monday to Friday, 8:00 AM to 4:30 PM.",
+    "notes": "These details are for Town Meeting Day, March 2, 2027. Ballots must be received by 7:00 PM that day, and you can register to vote at the polls. The Town Office is inside the City of Essex Junction, but it serves Town of Essex voters.",
+    "sources": [
+      {
+        "title": "Town of Essex — Voter Information",
+        "url": "https://www.essexvt.gov/245/Voter-Information"
+      },
+      {
+        "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+        "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-central-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Central",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Central district elects 3 senators.",
+        "voteForNote": "This district elects three senators, so voters could choose up to three candidates.",
+        "candidates": [
+          {
+            "name": "Nikhil Goyal",
+            "town": "Burlington",
+            "ballotLabel": "Dem/Prog",
+            "parties": [
+              "Democrat",
+              "Progressive"
+            ],
+            "bio": "Nikhil Goyal told Vermont Public he is an adjunct assistant professor of sociology at the University of Vermont. He listed earlier work as senior policy advisor on education to U.S. Sen. Bernie Sanders.",
+            "website": "https://www.nikhilgoyal.com"
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Martine Larocque Gulick has been in the Vermont Senate since 2023. She taught high school for 30 years and spent eight years on the Burlington School Board.",
+            "website": "https://martinelarocquegulick.com"
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Louie Manno told Vermont Public he is a broadcaster, former business owner, voice actor, writer and producer."
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "town": "Essex Town",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Tanya Vyhovsky has been in the Vermont Senate since 2023 and was in the Vermont House from 2021 to 2023. She is a licensed clinical social worker with a counseling practice in Essex.",
+            "website": "https://tanyaforvt.com"
+          }
+        ],
+        "notes": "Sen. Philip Baruth, who held one of the three seats, did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          },
+          {
+            "title": "Vermont Legislature — Senator Martine Larocque Gulick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37408"
+          },
+          {
+            "title": "Vermont Legislature — Senator Tanya Vyhovsky",
+            "url": "https://legislature.vermont.gov/people/single/2026/37410"
+          },
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ],
+        "districtNote": "In Essex Town, this race was on the ballot for voters in House district Chittenden-23."
+      },
+      {
+        "id": "chittenden-north-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden North",
+        "districtNote": "In Essex Town, this race was on the ballot for voters in House district Chittenden-24. The district also includes Milton, Fairfax and Westford.",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden-North district elects 1 senator.",
+        "candidates": [
+          {
+            "name": "Ashley R. Bartley",
+            "town": "Fairfax",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Ashley Bartley has represented Franklin-1 in the Vermont House since 2023 and was vice-chair of the House Committee on General and Housing. She works in human resources.",
+            "website": "http://ashleybartley.org"
+          },
+          {
+            "name": "Irene Wrenner",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Irene Wrenner was in the Vermont Senate for one two-year term that began in 2023. She was on the Essex Selectboard for 12 years and has worked in communication, human resources and information technology.",
+            "website": "https://www.wrenner4senate.org"
+          }
+        ],
+        "notes": "Irene Wrenner was elected. Sen. Chris Mattos, who held the seat, did not seek re-election.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Business Magazine — Representative Ashley Bartley to run for State Senate",
+            "url": "https://vermontbiz.com/node/243610"
+          },
+          {
+            "title": "Vermont Legislature — Representative Ashley Bartley",
+            "url": "https://legislature.vermont.gov/people/single/2026/37389"
+          },
+          {
+            "title": "Vermont Legislature — Senator Irene Wrenner",
+            "url": "https://legislature.vermont.gov/people/single/2024/37415"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          }
+        ]
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-23",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-23",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont House has 150 members who serve 2-year terms. Chittenden-23 elects 2 representatives.",
+        "voteForNote": "This district elects two representatives, so voters could choose up to two candidates.",
+        "candidates": [
+          {
+            "name": "Pearl Lucero Beckage",
+            "town": "Essex Town",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ]
+          },
+          {
+            "name": "Rey Garofano",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Rey Garofano has been in the Vermont House since 2022. She has worked for the State of Vermont since 2006 in human services roles, including early childhood education.",
+            "website": "https://reygarofano.org"
+          },
+          {
+            "name": "Erik Post",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Erik Post told Vermont Public he is a career civil servant, a Certified Public Manager and a justice of the peace."
+          },
+          {
+            "name": "Lynn U. Smith",
+            "town": "Essex Town",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Lynn Smith says on her campaign site that she is a private piano teacher who runs a small business from her home. She says she has lived in Essex Junction for more than 45 years.",
+            "website": "https://www.lynnsmithforvthouse.org"
+          }
+        ],
+        "notes": "Leonora Dodge won one of the two Democratic nominations in the August primary but was not on the November ballot. Erik Post was on the ballot as a Democratic candidate instead.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Legislature — Representative Rey Garofano",
+            "url": "https://legislature.vermont.gov/people/single/2026/36257"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          }
+        ],
+        "districtNote": "Covers part of the Town of Essex and part of the City of Essex Junction."
+      },
+      {
+        "id": "chittenden-24",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-24",
+        "districtNote": "Every vote in this race was cast in Essex Town.",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "description": "The Vermont House has 150 members who serve 2-year terms. Chittenden-24 elects 1 representative.",
+        "candidates": [
+          {
+            "name": "Alyssa Black",
+            "town": "Essex Town",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Alyssa Black has been in the Vermont House since 2021 and chaired the House Health Care Committee. She has worked in health care administration at a family practice and is a partner in an automotive repair shop in Essex."
+          },
+          {
+            "name": "Stephanie Mack",
+            "town": "Essex Town",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Stephanie Mack says on her campaign site that she is a business and financial operations consultant. She says she founded an accounting practice in 2015, sold it in 2025, and runs a wellness shop in Essex.",
+            "website": "https://stephaniemackvt.com"
+          }
+        ],
+        "notes": "Alyssa Black was elected.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Final Results CHI 24",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17571/November-3-2026-General-Election---Final-Results-CHI-24"
+          },
+          {
+            "title": "Vermont Legislature — Representative Alyssa Black",
+            "url": "https://legislature.vermont.gov/people/single/2026/34710"
+          },
+          {
+            "title": "Stephanie Mack campaign site — About",
+            "url": "https://stephaniemackvt.com/about"
+          }
+        ]
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Iris Banks",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Alyssa Black",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Kel Carpenter",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Caleb Crocker",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Patricia Crocker",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Roger Crocker",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Noah Detzer",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Phil Diesing",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Maryse Dunbar",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Betsy Dunn",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Sue Firman",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Barb Greck",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Dawn Hill-Fleury",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Georgia Lavigne",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ron Lawrence",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Liam Mack",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Craig Metz",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Cari Papp",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Erik Post",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Cynthia Seivwright",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ken Signorello",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Kirk Smith",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Lynn U. Smith",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Margaret Smith",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "John Sonnick",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Eric Stewart",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Michelle Teegarden",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ron Tucker",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Irene Wrenner",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [
+      {
+        "title": "1% local tax on retail sales",
+        "summary": "Asked whether the Town should add a 1% tax on retail sales, with half of the money used to lower town property tax rates.",
+        "body": "municipal",
+        "outcome": "failed",
+        "yes": 2748,
+        "no": 3257,
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Local Ballot Final Results",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17572/November-3-2026-General-Election---Local-Ballot-Final-Results"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "title": "1% local tax on meals and alcoholic beverages",
+        "summary": "Asked whether the Town should add a 1% tax on meals and alcoholic beverages, with half of the money used to lower town property tax rates.",
+        "body": "municipal",
+        "outcome": "failed",
+        "yes": 2826,
+        "no": 3174,
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Local Ballot Final Results",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17572/November-3-2026-General-Election---Local-Ballot-Final-Results"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "title": "1% local tax on rooms",
+        "summary": "Asked whether the Town should add a 1% tax on rooms, with half of the money used to lower town property tax rates. Voters said yes, but the Town posted the official notice too late, so voters must approve it again before it counts. The Town expects that vote on March 2, 2027.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 3643,
+        "no": 2357,
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Local Ballot Final Results",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17572/November-3-2026-General-Election---Local-Ballot-Final-Results"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Town of Essex — Notice about the warning of the local option tax questions",
+            "url": "https://www.essexvt.gov/CivicAlerts.aspx?AID=531"
+          },
+          {
+            "title": "Vermont Public — Voters largely rejected local option tax questions in 3 towns",
+            "url": "https://www.vermontpublic.org/local-news/2026-11-04/voters-largely-rejected-local-option-tax-questions-3-towns"
+          }
+        ]
+      }
+    ],
+    "sampleBallots": [],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 16850,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 18258,
+            "won": true
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 5725,
+            "won": false
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 14776,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 1967,
+            "won": null
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 2333,
+            "won": null
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 1275,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 1963,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Final Results CHI 23",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17570/November-3-2026-General-Election---Final-Results-CHI-23"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden North",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Ashley R. Bartley",
+            "votes": 5475,
+            "won": false
+          },
+          {
+            "name": "Irene Wrenner",
+            "votes": 5718,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden North",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Ashley R. Bartley",
+            "votes": 983,
+            "won": null
+          },
+          {
+            "name": "Irene Wrenner",
+            "votes": 1386,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Final Results CHI 24",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17571/November-3-2026-General-Election---Final-Results-CHI-24"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-23 (2 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Pearl Lucero Beckage",
+            "votes": 1250,
+            "won": false
+          },
+          {
+            "name": "Rey Garofano",
+            "votes": 2631,
+            "won": true
+          },
+          {
+            "name": "Erik Post",
+            "votes": 2402,
+            "won": true
+          },
+          {
+            "name": "Lynn U. Smith",
+            "votes": 1373,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-23 (2 seats)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Pearl Lucero Beckage",
+            "votes": 1105,
+            "won": null
+          },
+          {
+            "name": "Rey Garofano",
+            "votes": 2208,
+            "won": null
+          },
+          {
+            "name": "Erik Post",
+            "votes": 2028,
+            "won": null
+          },
+          {
+            "name": "Lynn U. Smith",
+            "votes": 1213,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Final Results CHI 23",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17570/November-3-2026-General-Election---Final-Results-CHI-23"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-24",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Alyssa Black",
+            "votes": 1489,
+            "won": true
+          },
+          {
+            "name": "Stephanie Mack",
+            "votes": 926,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Final Results CHI 24",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17571/November-3-2026-General-Election---Final-Results-CHI-24"
+          }
+        ]
+      },
+      {
+        "contest": "Justice of the Peace (15 seats)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Iris Banks",
+            "votes": 2610,
+            "won": true
+          },
+          {
+            "name": "Alyssa Black",
+            "votes": 3157,
+            "won": true
+          },
+          {
+            "name": "Kel Carpenter",
+            "votes": 2487,
+            "won": true
+          },
+          {
+            "name": "Caleb Crocker",
+            "votes": 1428,
+            "won": false
+          },
+          {
+            "name": "Patricia Crocker",
+            "votes": 1530,
+            "won": false
+          },
+          {
+            "name": "Roger Crocker",
+            "votes": 1410,
+            "won": false
+          },
+          {
+            "name": "Noah Detzer",
+            "votes": 2408,
+            "won": true
+          },
+          {
+            "name": "Phil Diesing",
+            "votes": 1327,
+            "won": false
+          },
+          {
+            "name": "Maryse Dunbar",
+            "votes": 1514,
+            "won": false
+          },
+          {
+            "name": "Betsy Dunn",
+            "votes": 2816,
+            "won": true
+          },
+          {
+            "name": "Sue Firman",
+            "votes": 2403,
+            "won": true
+          },
+          {
+            "name": "Barb Greck",
+            "votes": 1331,
+            "won": false
+          },
+          {
+            "name": "Dawn Hill-Fleury",
+            "votes": 2919,
+            "won": true
+          },
+          {
+            "name": "Georgia Lavigne",
+            "votes": 2490,
+            "won": true
+          },
+          {
+            "name": "Ron Lawrence",
+            "votes": 1466,
+            "won": false
+          },
+          {
+            "name": "Liam Mack",
+            "votes": 1422,
+            "won": false
+          },
+          {
+            "name": "Craig Metz",
+            "votes": 1319,
+            "won": false
+          },
+          {
+            "name": "Cari Papp",
+            "votes": 1279,
+            "won": false
+          },
+          {
+            "name": "Erik Post",
+            "votes": 2581,
+            "won": true
+          },
+          {
+            "name": "Cynthia Seivwright",
+            "votes": 2286,
+            "won": true
+          },
+          {
+            "name": "Ken Signorello",
+            "votes": 2409,
+            "won": true
+          },
+          {
+            "name": "Kirk Smith",
+            "votes": 1385,
+            "won": false
+          },
+          {
+            "name": "Lynn U. Smith",
+            "votes": 1602,
+            "won": false
+          },
+          {
+            "name": "Margaret Smith",
+            "votes": 2486,
+            "won": true
+          },
+          {
+            "name": "John Sonnick",
+            "votes": 1588,
+            "won": false
+          },
+          {
+            "name": "Eric Stewart",
+            "votes": 2234,
+            "won": true
+          },
+          {
+            "name": "Michelle Teegarden",
+            "votes": 2482,
+            "won": true
+          },
+          {
+            "name": "Ron Tucker",
+            "votes": 1364,
+            "won": false
+          },
+          {
+            "name": "Irene Wrenner",
+            "votes": 2897,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Town of Essex — November 3, 2026 General Election, Local Ballot Final Results",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/17572/November-3-2026-General-Election---Local-Ballot-Final-Results"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 6194,
+      "registered": 9316,
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election voter turnout",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf"
+        },
+        {
+          "title": "Town of Essex — November 3, 2026 General Election, Local Ballot Final Results",
+          "url": "https://www.essexvt.gov/DocumentCenter/View/17572/November-3-2026-General-Election---Local-Ballot-Final-Results"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "Democratic primary, State Senate, Chittenden Central (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 6598,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 6256,
+            "won": true
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 5157,
+            "won": false
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 5830,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "All voting was by ballot at Essex Middle School, 7:00 AM to 7:00 PM. An informational hearing was held the evening before, March 2.",
+    "turnout": {
+      "ballotsCast": 1516,
+      "registered": 9171
+    },
+    "officers": [
+      {
+        "contest": "Moderator (1-year term)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "John Sonnick",
+            "votes": 1286,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          }
+        ]
+      },
+      {
+        "contest": "Selectboard (3-year terms, 2 seats)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Andy Watts",
+            "votes": 977,
+            "won": true
+          },
+          {
+            "name": "Ken Signorello",
+            "votes": 575,
+            "won": false
+          },
+          {
+            "name": "Meg Zimmerman",
+            "votes": 1012,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          }
+        ]
+      },
+      {
+        "contest": "Selectboard (1-year term, 1 seat)",
+        "scope": "Essex Town only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Ethan Lawrence",
+            "votes": 760,
+            "won": true
+          },
+          {
+            "name": "Noah Detzer",
+            "votes": 597,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Article I: Town budget, fiscal year 2027",
+        "summary": "Approved a $17,189,166 general fund budget for July 1, 2026 to June 30, 2027.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1125,
+        "no": 379,
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          },
+          {
+            "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+          }
+        ]
+      },
+      {
+        "title": "Article II: Human services funding",
+        "summary": "Added an amount equal to 1% of the general fund budget, $171,892, for nonprofit groups that serve Essex residents.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1124,
+        "no": 379,
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          },
+          {
+            "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+          }
+        ]
+      },
+      {
+        "title": "Article III: Continue the Upper Main Street municipal complex (advisory)",
+        "summary": "Asked whether the Selectboard should keep making progress on a new municipal complex at 80-90 Upper Main Street. The vote was advice only and did not approve any construction.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1031,
+        "no": 466,
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          },
+          {
+            "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+          }
+        ]
+      },
+      {
+        "title": "Article IV: Design infrastructure for the municipal complex (advisory)",
+        "summary": "Asked whether the Selectboard should finish designing roads, water, sewer and stormwater systems for the site. The question capped the cost at $2 million, limited where the money could come from, and required another vote before any construction.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1032,
+        "no": 465,
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          },
+          {
+            "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+          }
+        ]
+      },
+      {
+        "title": "Article V: Five-member Development Review Board",
+        "summary": "Set the size of the Development Review Board at five members instead of seven. The question was put on the ballot by a voter petition.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 774,
+        "no": 719,
+        "sources": [
+          {
+            "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+          },
+          {
+            "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+            "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+          }
+        ]
+      },
+      {
+        "title": "School district budget, fiscal year 2027 (voted April 14, 2026)",
+        "summary": "Approved $102,014,902 for the Essex Westford School District. This was a separate vote on April 14, and the counts are from news coverage and cover the whole district: Essex Town, Essex Junction and Westford.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 1875,
+        "no": 1165,
+        "sources": [
+          {
+            "title": "WCAX — Voters approve Essex Westford, Missisquoi Valley school budgets",
+            "url": "https://www.wcax.com/2026/04/15/multiple-school-district-budgets-pass-tuesday/"
+          },
+          {
+            "title": "Essex Westford School District — Official ballot, April 14, 2026, Part 1",
+            "url": "https://essexvt.gov/DocumentCenter/View/16654/EWSD-Ballot-2026---Part-1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+        "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+      },
+      {
+        "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+        "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "Town of Essex general fund",
+      "fiscalYear": "FY2027 (July 1, 2026 – June 30, 2027)",
+      "total": 17189166,
+      "summary": "Up $823,203, or 5.03%, from the year before. Before the vote, the Town estimated the budget would raise the municipal tax rate by 2.54%, or $51.80 on a home assessed at $280,000. Voters also approved a separate $171,892 for human services, which brings the total to $17,361,058. These estimates were made before the townwide reappraisal took effect.",
+      "sources": [
+        {
+          "title": "Town of Essex — 2025 Annual Report and guide for Town Meeting, March 3, 2026",
+          "url": "https://www.essexvt.gov/Archive.aspx?ADID=10415"
+        },
+        {
+          "title": "Town of Essex — Official Results, Annual Town Meeting, March 3, 2026",
+          "url": "https://www.essexvt.gov/DocumentCenter/View/16344/Election-Official-results-3-3-26"
+        }
+      ]
+    },
+    {
+      "kind": "municipal",
+      "name": "Town of Essex general fund (proposed)",
+      "fiscalYear": "FY2028 (July 1, 2027 – June 30, 2028)",
+      "total": 17998852,
+      "summary": "This is the town manager's November 24, 2026 proposal, not an approved budget. It would be a 4.71% increase. The Town projects a tax rate increase of 2.96%, or 4.39% if voters also approve 1% for human services.",
+      "sources": [
+        {
+          "title": "Town of Essex — FY28 Proposed General Fund Budget",
+          "url": "https://www.essexvt.gov/DocumentCenter/View/17684/FY28-Proposed-General-Fund-Budget-pdf"
+        },
+        {
+          "title": "Town of Essex — Budget process and schedule",
+          "url": "https://www.essexvt.gov/1087/Budget"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Essex Westford School District",
+      "fiscalYear": "FY2027 (July 1, 2026 – June 30, 2027)",
+      "total": 102014902,
+      "summary": "The district serves Essex Town, Essex Junction and Westford. The ballot estimated spending of $14,468 per pupil, up 2.82%. WCAX reported that property taxes might go down under this budget.",
+      "sources": [
+        {
+          "title": "Essex Westford School District — Official ballot, April 14, 2026, Part 1",
+          "url": "https://essexvt.gov/DocumentCenter/View/16654/EWSD-Ballot-2026---Part-1"
+        },
+        {
+          "title": "WCAX — Voters approve Essex Westford, Missisquoi Valley school budgets",
+          "url": "https://www.wcax.com/2026/04/15/multiple-school-district-budgets-pass-tuesday/"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Essex Selectboard",
+    "members": [
+      {
+        "name": "Shannon Jackson",
+        "role": "Chair",
+        "ward": null,
+        "termEnds": "2028"
+      },
+      {
+        "name": "Ethan Lawrence",
+        "role": "Vice Chair",
+        "ward": null,
+        "termEnds": "2027"
+      },
+      {
+        "name": "Meg Zimmerman",
+        "role": "Clerk",
+        "ward": null,
+        "termEnds": "2029"
+      },
+      {
+        "name": "Kendall Chamberlin",
+        "role": null,
+        "ward": null,
+        "termEnds": "2028"
+      },
+      {
+        "name": "Andy Watts",
+        "role": null,
+        "ward": null,
+        "termEnds": "2029"
+      }
+    ],
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "title": "Town of Essex — Selectboard",
+        "url": "https://www.essexvt.gov/354/SELECTBOARD"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Moderator",
+        "ward": null,
+        "termYears": 1
+      },
+      {
+        "office": "Selectboard",
+        "ward": null,
+        "termYears": 3
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-04",
+        "event": "Selectboard budget work session, 6:30 PM"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate petitions due to the town clerk by 5:00 PM, with at least 30 valid signatures and a consent form"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Public hearing on the FY2028 budget, 6:35 PM"
+      },
+      {
+        "date": "2027-02-08",
+        "event": "Informational hearing on ballot items, 7:00 PM at Essex Middle School (Town Showcase starts at 5:00 PM)"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Town Meeting Day voting, 7:00 AM to 7:00 PM at Essex Middle School"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "Rooms tax, second vote",
+        "summary": "Voters approved a 1% tax on rooms on November 3, 2026, but the official notice was posted late. The Town says it must be approved again and expects that vote on Town Meeting Day."
+      },
+      {
+        "title": "Animal control ordinance",
+        "summary": "The Selectboard voted on October 19, 2026 to put animal control ordinance language on the March 2027 ballot. The final wording was not confirmed."
+      },
+      {
+        "title": "Town budget, fiscal year 2028",
+        "summary": "Voters will be asked to approve a general fund budget. The town manager proposed $17,998,852, and the Selectboard can change that before the vote."
+      }
+    ],
+    "notes": "The Selectboard seat is now held by Ethan Lawrence, and the moderator is John Sonnick. The Town says its meeting schedule may change, and more ballot questions may be added.",
+    "sources": [
+      {
+        "title": "Town of Essex — Nominating Petitions",
+        "url": "https://www.essexvt.gov/1144/Nominating-Petitions"
+      },
+      {
+        "title": "Town of Essex — Budget process and schedule",
+        "url": "https://www.essexvt.gov/1087/Budget"
+      },
+      {
+        "title": "Town of Essex — Town Meeting",
+        "url": "https://www.essexvt.gov/818/Town-Meeting"
+      },
+      {
+        "title": "Town of Essex — FY28 Proposed General Fund Budget",
+        "url": "https://www.essexvt.gov/DocumentCenter/View/17684/FY28-Proposed-General-Fund-Budget-pdf"
+      },
+      {
+        "title": "Town of Essex — Notice about the warning of the local option tax questions",
+        "url": "https://www.essexvt.gov/CivicAlerts.aspx?AID=531"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "State Representative, Chittenden-24 (Essex) Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-02",
+      "url": "https://www.youtube.com/watch?v=qQlWKVN6YAg"
+    },
+    {
+      "title": "State Representative, Chittenden-23 (Essex) Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-11",
+      "url": "https://www.youtube.com/watch?v=RIAfwNbDupU"
+    },
+    {
+      "title": "State Senator, Chittenden-North Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-21",
+      "url": "https://www.youtube.com/watch?v=jWrLl5_hAsc"
+    },
+    {
+      "title": "Essex Ballot Items Presentation (November 2026)",
+      "host": "Town Meeting TV",
+      "date": "2026-10-21",
+      "url": "https://www.youtube.com/watch?v=fFdDmPQIIS4"
+    },
+    {
+      "title": "State Senator, Chittenden-Central Democratic Primary Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-06",
+      "url": "https://www.youtube.com/watch?v=6iOZSlE3PEQ"
+    },
+    {
+      "title": "Essex Westford School Board, Essex Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-03-25",
+      "url": "https://www.youtube.com/watch?v=Jcl0JJvgG2E"
+    },
+    {
+      "title": "Essex Selectboard (3-year terms) Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-10",
+      "url": "https://www.youtube.com/watch?v=oi-2O7tGXyU"
+    },
+    {
+      "title": "Essex Selectboard (1-year term) Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-09",
+      "url": "https://www.youtube.com/watch?v=mCtmfzs_w1c"
+    },
+    {
+      "title": "Essex Budget and Ballot Items Presentation (March 2026)",
+      "host": "Town Meeting TV",
+      "date": "2026-01-23",
+      "url": "https://www.youtube.com/watch?v=pB_SIyMLLbE"
+    }
+  ],
+  "gaps": [
+    "We could not find a reliable biography for Pearl Lucero Beckage, so none is shown.",
+    "We could not find a source explaining why Leonora Dodge, who won a Democratic nomination in August, was replaced on the November ballot by Erik Post.",
+    "We could not open the school district's own results page. The April 14, 2026 budget count comes from WCAX, and we could not confirm the school board winners or the results of the other school questions.",
+    "One of those school questions asked to move the district's annual meeting from April to March starting in 2027. We could not confirm whether it passed, so we do not know when the 2027 school vote will be.",
+    "We could not find sample ballots for the November 3, 2026 election on the Town's website.",
+    "The Town's website now shows polling details for March 2027. We did not find a posted page confirming the polling place used on November 3, 2026.",
+    "We did not find the final fiscal year 2027 municipal tax rate, set after the townwide reappraisal. The tax figures shown are estimates made before the vote.",
+    "The state's primary report gives legislative results for whole districts only, so we could not show how Essex Town alone voted in the August primary for State Senate.",
+    "We did not find a recorded general election forum for the Chittenden-Central Senate race."
+  ]
+}

@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import GeneralBanner from "@/components/GeneralBanner";
 import SiteNav from "@/components/SiteNav";
 import { SITE_NAME } from "@/lib/area";
+import { guideNav } from "@/lib/guides";
 import "./globals.css";
 
 // Font files live in app/fonts (SIL Open Font License) so builds don't
@@ -51,7 +52,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <GeneralBanner />
-        <SiteNav />
+        <SiteNav guides={guideNav} />
         <div id="main" tabIndex={-1}>
           {children}
         </div>

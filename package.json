@@ -7,10 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "prebuild": "node scripts/towns/build-towns.mjs --check",
+    "prebuild": "node scripts/towns/build-towns.mjs --check && node scripts/guides/check.mjs",
     "towns:fetch": "node scripts/towns/fetch-sources.mjs",
     "towns:build": "node scripts/towns/build-towns.mjs",
-    "towns:check": "node scripts/towns/build-towns.mjs --check"
+    "towns:check": "node scripts/towns/build-towns.mjs --check",
+    "guides:check": "node scripts/guides/check.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

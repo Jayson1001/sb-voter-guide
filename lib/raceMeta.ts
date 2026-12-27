@@ -20,6 +20,7 @@ const partyHues: Record<string, string> = {
   "Dem/Prog": "bg-blue-50 text-blue-700 border-blue-200",
   "Dem/Rep": "bg-blue-50 text-blue-700 border-blue-200",
   "Republican": "bg-red-50 text-red-700 border-red-200",
+  "Prog/Dem": "bg-emerald-50 text-emerald-700 border-emerald-200",
   "Progressive": "bg-emerald-50 text-emerald-700 border-emerald-200",
   "Independent": "bg-warmgray-100 text-warmgray-700 border-warmgray-200",
   "Freedom and Unity": "bg-amber-50 text-amber-800 border-amber-200",
@@ -58,5 +59,6 @@ export const statusLabels: Record<string, string> = {
 // the chip gets a tooltip spelling that out.
 export const ballotLabelTitle: Record<string, string> = {
   "Dem/Prog": "Nominated by the Democratic and Progressive parties",
+  "Prog/Dem": "Nominated by the Progressive and Democratic parties",
   "Dem/Rep": "Nominated by the Democratic and Republican parties",
 };

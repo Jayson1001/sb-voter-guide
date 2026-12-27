@@ -8,6 +8,8 @@ import officeExplainers from "@/data/office-explainers.json";
 
 type Explainer = {
   blurb: string;
+  /** Used on other towns' pages when `blurb` talks about South Burlington. */
+  townBlurb?: string;
   link?: { label: string; href: string };
 };
 
@@ -25,7 +27,7 @@ const ChevronIcon = () => (
   </svg>
 );
 
-export default function OfficeExplainer({ office }: { office: string }) {
+export default function OfficeExplainer({ office, otherTown = false }: { office: string; otherTown?: boolean }) {
   const explainer = explainers[office];
   if (!explainer) return null;
 
@@ -37,7 +39,7 @@ export default function OfficeExplainer({ office }: { office: string }) {
         <ChevronIcon />
       </summary>
       <div className="px-4 pb-3.5 pt-0.5">
-        <p className="text-warmgray-600 text-sm leading-relaxed">{explainer.blurb}</p>
+        <p className="text-warmgray-600 text-sm leading-relaxed">{(otherTown && explainer.townBlurb) || explainer.blurb}</p>
         {explainer.link && (
           <a
             href={explainer.link.href}
