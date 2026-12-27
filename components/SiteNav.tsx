@@ -16,8 +16,8 @@ const areaItems: { href: string; label: string; desc: string }[] = [
 
 // Everything below covers South Burlington only, so it shows only inside that guide.
 const southBurlingtonItems: typeof areaItems = [
-  { href: "/general", label: "General", desc: "What's on your November 3 ballot" },
-  { href: "/ballot-measures", label: "Ballot Measures", desc: "Proposals 3 & 4, explained" },
+  { href: "/general", label: "General", desc: "What was on the November 3 ballot" },
+  { href: "/ballot-measures", label: "Ballot Measures", desc: "November's Proposals 3 & 4, explained" },
   { href: "/how-to-vote", label: "How to Vote", desc: "Register, mail ballots, drop boxes" },
   { href: "/primary-results", label: "Primary Results", desc: "Who won on August 11" },
   { href: "/sources", label: "Sources", desc: "Where every fact comes from" },
