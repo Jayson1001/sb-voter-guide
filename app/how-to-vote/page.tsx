@@ -76,8 +76,8 @@ const faqs: { question: string; answer: ReactNode }[] = [
     question: "Will I get a ballot in the mail?",
     answer: (
       <>
-        Yes &mdash; for the November 3 general election, Vermont mails a ballot to every active registered voter. You can
-        vote by mail, use a drop box, or vote in person at your polling place (
+        For general elections, yes: Vermont mails a ballot to every active registered voter. For other elections,
+        including Town Meeting Day, ask the City Clerk how to get one (
         <Src href={SOS_MAIL_URL}>Vermont Secretary of State</Src>).
       </>
     ),
@@ -87,8 +87,8 @@ const faqs: { question: string; answer: ReactNode }[] = [
     answer: (
       <>
         Mark your ballot, follow the instructions that come with it, and return it in the 24/7 drop box at City Hall
-        (180 Market Street) or at your polling place. It must arrive by 7:00 PM on Election Day, so it&apos;s now too
-        late to put it in the mail (<Src href={SOS_MAIL_URL}>Vermont Secretary of State</Src>;{" "}
+        (180 Market Street) or at your polling place. You can also mail it back, but leave plenty of time: it must
+        arrive by 7:00 PM on Election Day (<Src href={SOS_MAIL_URL}>Vermont Secretary of State</Src>;{" "}
         <Src href={CITY_ELECTIONS_URL}>City of South Burlington</Src>).
       </>
     ),
@@ -118,9 +118,8 @@ const faqs: { question: string; answer: ReactNode }[] = [
     answer: (
       <>
         Yes. Use the 24/7 drop box near the main and back entrances of City Hall (180 Market Street), or bring your
-        ballot to your polling place by 7:00 PM on Election Day. Early in-person voting at the Clerk&apos;s Office ends
-        at noon the day before the election, so for the November 3 general election it closed at{" "}
-        <strong>noon on Monday, November 2</strong> (
+        ballot to your polling place by 7:00 PM on Election Day. Early in-person voting at the Clerk&apos;s Office ended
+        at noon the day before the November 3 general election; check with the Clerk for the next one (
         <a href={CITY_ELECTIONS_URL} target="_blank" rel="noopener noreferrer" className="text-sage-600 hover:text-sage-800 underline">
           City of South Burlington, Elections &amp; Voting
         </a>
@@ -227,7 +226,8 @@ export default function HowToVotePage() {
             {[
               { label: "Registration deadline", value: "None — same-day registration" },
               { label: "Photo ID required", value: "No" },
-              { label: "General Election", value: "November 3, 2026" },
+              { label: "Next election", value: "Town Meeting Day: Tuesday, March 2, 2027" },
+              { label: "General Election (done)", value: "November 3, 2026" },
               { label: "Primary (done)", value: "August 11, 2026 — see results" },
               { label: "Polling hours", value: "7:00 AM – 7:00 PM" },
               { label: "Mail ballots (general)", value: "Sent automatically to all active registered voters" },

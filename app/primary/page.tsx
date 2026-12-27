@@ -337,7 +337,7 @@ export default function PrimaryPage() {
               href="/general"
               className="inline-flex items-center justify-center gap-2 bg-terracotta-500 hover:bg-terracotta-600 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition-colors"
             >
-              Now: the November 3 general election
+              See the November 3 general election guide
               <ArrowRightIcon />
             </Link>
           </div>

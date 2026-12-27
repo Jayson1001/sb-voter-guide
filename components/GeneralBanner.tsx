@@ -14,7 +14,7 @@ import { CITY_RESULTS, daysUntilGeneral, electionPhase, type ElectionPhase } fro
 export default function GeneralBanner() {
   const pathname = usePathname();
   const [days, setDays] = useState<number | null>(null);
-  const [phase, setPhase] = useState<ElectionPhase | null>(null);
+  const [phase, setPhase] = useState<ElectionPhase>("closed");
 
   useEffect(() => {
     setDays(daysUntilGeneral());

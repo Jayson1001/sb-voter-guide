@@ -5,11 +5,10 @@ import primaryResults from "@/data/primary-results.json";
 import type { GeneralRace } from "@/components/GeneralRaceCard";
 
 const SOS_RESULTS = "https://sos.vermont.gov/elections/election-info-resources/elections-results-data";
-const SOS_MAIL_BALLOTS = "https://sos.vermont.gov/elections/voters/early-absentee-voting/";
 const CITY_ELECTIONS = "https://www.southburlingtonvt.gov/211/Elections-Voting";
 const CITY_PRIMARY_RESULTS = "https://www.southburlingtonvt.gov/716/August-11-2026-Vermont-Primary-Results";
-// The City posts each election's results as a new page under this one.
-const CITY_RESULTS = "https://www.southburlingtonvt.gov/567/Election-Results";
+// The City's own Nov 3 count. It is labeled unofficial and covers South Burlington only.
+const CITY_RESULTS = "https://www.southburlingtonvt.gov/723/November-3-2026-General-Election-Results";
 
 const CalendarIcon = () => (
   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -45,11 +44,8 @@ const ArchiveIcon = () => (
 // Dates from Aug 11 on. Each one carries the official source it came from.
 const keyDates: { date: string; event: string; type: string; note?: string; badge?: string; href?: string; sources?: { label: string; url: string }[] }[] = [
   { date: "Aug 11", event: "Vermont Primary Election — done", type: "past", note: "Each party picked its November nominees. See who won on the primary results page.", href: "/primary-results" },
-  { date: "First half of Oct", event: "General election ballots arrive in mailboxes", type: "milestone", note: "Vermont mails a ballot to every active registered voter. If yours hasn't shown up by mid-October, contact the City Clerk.", sources: [{ label: "Vermont Secretary of State", url: "https://sos.vermont.gov/node/1246" }] },
-  { date: "Mon, Nov 2 · noon", event: "Early in-person voting at the City Clerk's office — closed", type: "past", note: "Ended at noon the day before the election. You can still drop off your ballot or vote at the polls on Nov 3.", sources: [{ label: "City of South Burlington", url: CITY_ELECTIONS }] },
-  { date: "Nov 3", event: "Vermont General Election", type: "election", badge: "Up next", note: "Polls open 7 AM – 7 PM. Same-day registration at the polls. Still have your mailed ballot? It's too late to mail it — use the 24/7 drop box at City Hall or bring it to your polling place by 7 PM.", sources: [{ label: "Vermont Secretary of State", url: SOS_MAIL_BALLOTS }, { label: "City of South Burlington", url: CITY_ELECTIONS }] },
-  { date: "Nov 3 · after 7 PM", event: "Results start coming in", type: "milestone", note: "Unofficial results are reported town by town on election night. The City posts South Burlington's results on its Election Results page.", sources: [{ label: "City of South Burlington", url: CITY_RESULTS }, { label: "Vermont Secretary of State", url: SOS_RESULTS }] },
-  { date: "Nov 10", event: "Results canvassed and certified", type: "milestone", note: "Canvassing committees meet one week after the election to certify the results; recount petitions are due within seven days of the election.", sources: [{ label: "17 V.S.A. § 2592", url: "https://legislature.vermont.gov/statutes/section/17/051/02592" }, { label: "17 V.S.A. § 2602", url: "https://legislature.vermont.gov/statutes/section/17/051/02602" }] },
+  { date: "Nov 3", event: "Vermont General Election — done", type: "past", note: "The City's South Burlington count is unofficial. Statewide results come from the Secretary of State.", sources: [{ label: "City of South Burlington results", url: CITY_RESULTS }, { label: "Vermont Secretary of State", url: SOS_RESULTS }] },
+  { date: "Tue, March 2, 2027", event: "Town Meeting Day", type: "election", badge: "Up next", note: "South Burlington votes on local officials, budgets and other local questions. The City Clerk can tell you what's on the ballot once the City's official notice, called the warning, is out.", sources: [{ label: "17 V.S.A. § 2640", url: "https://legislature.vermont.gov/statutes/section/17/055/02640" }] },
 ];
 
 // Offices on the November 3 ballot for South Burlington, with candidate
@@ -92,7 +88,7 @@ export default function Home() {
               <span className="block text-cream-200">Voter Guide 2026</span>
             </h1>
             <p className="text-cream-100 text-lg sm:text-xl max-w-2xl mx-auto mb-6 leading-relaxed">
-              Everything South Burlington residents need for the 2026 elections. Up next: the general election on November 3.
+              Everything South Burlington residents need for the 2026 elections. The November 3 general election is over. Next up: Town Meeting Day on Tuesday, March 2, 2027.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 mt-2 text-cream-100">
               <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full">
@@ -101,7 +97,7 @@ export default function Home() {
               </div>
               <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full">
                 <CalendarIcon />
-                <span className="font-medium">General Election &bull; Nov 3</span>
+                <span className="font-medium">Town Meeting Day &bull; March 2, 2027</span>
               </div>
             </div>
           </div>
@@ -116,37 +112,22 @@ export default function Home() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
 
-        {/* General Main Event — the facts people need for November */}
+        {/* What just happened, and what's next */}
         <section className="bg-gradient-to-br from-sage-500 to-sage-600 rounded-2xl p-6 sm:p-8 mb-8 text-white shadow-soft animate-fade-in">
           <div className="mb-5">
             <span className="inline-block text-xs font-semibold bg-white/20 backdrop-blur-sm px-2 py-0.5 rounded-full uppercase tracking-wide mb-2">
-              Up next &bull; November 3
+              Election over &bull; November 3
             </span>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold mb-1">The November 3 general election is next</h2>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold mb-1">The November 3 general election is over</h2>
             <p className="text-sage-50 text-sm sm:text-base leading-relaxed">
-              This is the one that decides who actually takes office. Vermont has same-day registration, so there&apos;s still no deadline to register. And November is simpler than August in two ways.
+              The City has posted South Burlington&apos;s vote counts for every race and both constitutional amendments. They&apos;re
+              marked unofficial and cover South Burlington only, so for statewide results, see the{" "}
+              <a href={SOS_RESULTS} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Secretary of State</a>.
             </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 gap-4 mb-5">
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
-              <p className="font-display font-bold mb-1 flex items-center gap-2">
-                <span aria-hidden="true">📬</span> Your ballot comes to you
-              </p>
-              <p className="text-sage-50 text-sm leading-relaxed">
-                Vermont mailed a general-election ballot to <strong>every</strong> active registered voter. Still have yours? It&apos;s too late to mail it &mdash; drop it in the 24/7 drop box at City Hall (180 Market Street) or bring it to your polling place by <strong>7 PM on Election Day, November 3</strong>. Or just vote in person (
-                <a href={SOS_MAIL_BALLOTS} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Secretary of State</a>;{" "}
-                <a href={CITY_ELECTIONS} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">City of South Burlington</a>).
-              </p>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
-              <p className="font-display font-bold mb-1 flex items-center gap-2">
-                <span aria-hidden="true">🗳️</span> One ballot, no party to pick
-              </p>
-              <p className="text-sage-50 text-sm leading-relaxed">
-                No three-ballot shuffle this time. You get one ballot with every party&apos;s nominee (plus independents) side by side, so you can mix and match however you like. (Your State House race depends on your district.)
-              </p>
-            </div>
+            <p className="text-sage-50 text-sm sm:text-base leading-relaxed mt-3">
+              <strong>Next up: Town Meeting Day, Tuesday, March 2, 2027.</strong> Vermont has no registration deadline, so you
+              can register any time, including that day at the polls.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-3">
@@ -154,7 +135,7 @@ export default function Home() {
               href="/general"
               className="inline-flex items-center gap-2 bg-white text-sage-700 hover:bg-cream-100 px-5 py-2.5 rounded-lg font-semibold text-sm transition-colors"
             >
-              See what&apos;s on your ballot — General Guide
+              What was on the ballot
               <ArrowRightIcon />
             </Link>
             <Link
@@ -170,7 +151,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-sage-700/40 hover:bg-sage-700/60 text-white border border-white/30 px-5 py-2.5 rounded-lg font-medium text-sm transition-colors"
             >
-              Election night results (City)
+              South Burlington results (City)
               <ArrowRightIcon />
             </a>
             <Link
@@ -190,10 +171,10 @@ export default function Home() {
               <div className="flex items-start justify-between">
                 <div>
                   <span className="inline-block bg-white/20 text-white text-xs font-semibold px-2 py-0.5 rounded-full mb-2">
-                    November 3, 2026 &bull; Up next
+                    November 3, 2026 &bull; Election over
                   </span>
                   <h2 className="font-display text-2xl font-bold">General Election Guide</h2>
-                  <p className="text-sage-100 text-sm mt-1">Every race on your November ballot — and who&apos;s running for it</p>
+                  <p className="text-sage-100 text-sm mt-1">Every race on the November ballot, and who ran</p>
                 </div>
                 <div className="bg-white/20 rounded-xl p-3 group-hover:bg-white/30 transition-colors">
                   <ArrowRightIcon />
@@ -201,7 +182,7 @@ export default function Home() {
               </div>
             </Link>
             <div className="p-6">
-              <p className="text-warmgray-600 text-xs font-semibold uppercase tracking-wide mb-3">On the ballot</p>
+              <p className="text-warmgray-600 text-xs font-semibold uppercase tracking-wide mb-3">What was on the ballot</p>
               <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
                 {[...generalRaces, ...generalAdditions].map((race, i) => (
                   <li key={i} className="flex items-start gap-2 text-sm text-warmgray-700">
@@ -214,7 +195,7 @@ export default function Home() {
               </ul>
               <div className="mt-4 pt-4 border-t border-warmgray-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                 <p className="text-xs text-warmgray-600">
-                  No city or school questions this time. Candidate list:{" "}
+                  There were no city or school questions. Candidate list:{" "}
                   <a href={generalRacesData.candidateSource.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-sage-700">
                     Vermont Secretary of State
                   </a>{" "}
@@ -306,11 +287,11 @@ export default function Home() {
             <div>
               <h2 className="font-display text-xl font-bold text-warmgray-800 mb-2">About This Guide</h2>
               <p className="text-warmgray-600 leading-relaxed">
-                The August 11 primary picked each party&apos;s nominees; the November 3 general election picks who takes office.
-                This independent, nonpartisan guide covers every race on South Burlington&apos;s November ballot — from Governor down to your local State House representative.
+                The August 11 primary picked each party&apos;s nominees; the November 3 general election picked who takes office.
+                This independent, nonpartisan guide covers every race that was on South Burlington&apos;s November ballot — from Governor down to your local State House representative.
               </p>
               <p className="text-warmgray-600 text-sm mt-2">
-                Primary results and the archived primary guide are still here if you want to look back.
+                The general election guide, primary results and archived primary guide are still here if you want to look back.
               </p>
             </div>
           </div>
@@ -353,16 +334,16 @@ export default function Home() {
         <div className="bg-white rounded-2xl shadow-soft p-6 mb-8">
           <div className="flex items-center justify-between gap-3 mb-3">
             <h2 className="font-display text-lg font-bold text-warmgray-800">What&apos;s New</h2>
-            <span className="text-xs text-warmgray-600 font-medium">Updated November 2, 2026</span>
+            <span className="text-xs text-warmgray-600 font-medium">Updated December 26, 2026</span>
           </div>
           <ul className="space-y-2 text-sm text-warmgray-700">
             <li className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-terracotta-500 flex-shrink-0" />
-              <span><strong>Election Eve update.</strong> Early in-person voting at the Clerk&apos;s office has closed. If you still have your mailed ballot, don&apos;t mail it &mdash; use the 24/7 drop box at City Hall or bring it to your polling place by 7 PM on Nov 3. Results will be posted on the City&apos;s <a href={CITY_RESULTS} target="_blank" rel="noopener noreferrer" className="text-sage-600 hover:text-sage-800 underline">Election Results page</a>.</span>
+              <span><strong>The November 3 election is over.</strong> The City has posted <a href={CITY_RESULTS} target="_blank" rel="noopener noreferrer" className="text-sage-600 hover:text-sage-800 underline">South Burlington&apos;s unofficial results</a>. Next is Town Meeting Day on March 2, 2027.</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-terracotta-500 flex-shrink-0" />
-              <span><strong>The guide now points at November 3.</strong> The <Link href="/general" className="text-sage-600 hover:text-sage-800 underline">general election guide</Link> is front and center; the August guide is archived at <Link href="/primary" className="text-sage-600 hover:text-sage-800 underline">/primary</Link>.</span>
+              <span><strong>Past guides are still here.</strong> See the <Link href="/general" className="text-sage-600 hover:text-sage-800 underline">general election guide</Link> and the <Link href="/primary" className="text-sage-600 hover:text-sage-800 underline">August primary guide</Link>.</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-sage-500 flex-shrink-0" />
@@ -371,11 +352,11 @@ export default function Home() {
             <li className="flex items-start gap-2">
               <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-sage-500 flex-shrink-0" />
               <span>
-                <strong>The November ballot is set</strong>, per the{" "}
+                <strong>Who was on the November ballot</strong>, per the{" "}
                 <a href={generalRacesData.candidateSource.url} target="_blank" rel="noopener noreferrer" className="text-sage-600 hover:text-sage-800 underline">Secretary of State&apos;s candidate list</a>.
                 Besides the party nominees, independents Phoenix K. Altair, Adam Ortiz, Suzanne &ldquo;Suz&rdquo; Seymour, and
-                Ryan P. Walton are running for U.S. House, Brian Judd for Governor, and Sean Miller for High Bailiff. Lynn LaFleur,
-                Ivar Kronick, Edwin Howell Kemon, and Jace Laquerre are the Republican nominees in races where the primary winner later withdrew. Every
+                Ryan P. Walton ran for U.S. House, Brian Judd for Governor, and Sean Miller for High Bailiff. Lynn LaFleur,
+                Ivar Kronick, Edwin Howell Kemon, and Jace Laquerre were the Republican nominees in races where the primary winner later withdrew. Every
                 race is on the <Link href="/general" className="text-sage-600 hover:text-sage-800 underline">general election guide</Link>.
               </span>
             </li>
@@ -452,9 +433,9 @@ export default function Home() {
               <span className="text-xl">🗳️</span>
             </div>
             <div className="flex-1">
-              <h3 className="font-display text-lg font-bold text-warmgray-800 mb-1">New on the November ballot: Justices of the Peace</h3>
+              <h3 className="font-display text-lg font-bold text-warmgray-800 mb-1">Also on the November ballot: Justices of the Peace</h3>
               <p className="text-warmgray-700 text-sm leading-relaxed">
-                They weren&apos;t on the August ballot — JPs are elected in November. South Burlington has {generalRacesData.justicesOfThePeace.candidates.length} candidates for {generalRacesData.justicesOfThePeace.seats} seats this year. If you&apos;ve never been sure what a JP does, you&apos;re in good company; we point you to the official answer on the <Link href="/general#justices-of-the-peace" className="text-sage-700 hover:text-sage-900 underline">general election guide</Link>.
+                They weren&apos;t on the August ballot — JPs are elected in November. South Burlington had {generalRacesData.justicesOfThePeace.candidates.length} candidates for {generalRacesData.justicesOfThePeace.seats} seats this year. If you&apos;ve never been sure what a JP does, you&apos;re in good company; we point you to the official answer on the <Link href="/general#justices-of-the-peace" className="text-sage-700 hover:text-sage-900 underline">general election guide</Link>.
               </p>
             </div>
           </div>
@@ -507,7 +488,7 @@ export default function Home() {
               </div>
               <div>
                 <p className="font-medium text-warmgray-800 text-sm">Mail Ballots</p>
-                <p className="text-xs text-warmgray-600">Nov 3 general: mailed to every active registered voter automatically.</p>
+                <p className="text-xs text-warmgray-600">Mailed automatically for general elections. For Town Meeting Day, ask the City Clerk.</p>
               </div>
             </a>
           </div>
@@ -523,7 +504,7 @@ export default function Home() {
                 <div className="flex items-start justify-between gap-3 mb-2">
                   <div>
                     <span className="inline-block bg-sage-50 text-sage-700 text-xs font-semibold px-2 py-0.5 rounded-full mb-2">
-                      Also on Nov 3
+                      Also on the Nov 3 ballot
                     </span>
                     <h3 className="font-display text-lg font-bold text-warmgray-800">Two constitutional amendments</h3>
                   </div>
@@ -532,7 +513,7 @@ export default function Home() {
                   </span>
                 </div>
                 <p className="text-warmgray-600 text-sm leading-relaxed">
-                  Every voter gets these, whatever district you&apos;re in. Plain-English summaries and the arguments on both sides.
+                  Every voter got these, whatever their district. Plain-English summaries and the arguments on both sides.
                 </p>
                 <ul className="mt-3 space-y-1">
                   {generalAdditions.map((item, i) => (
@@ -552,7 +533,7 @@ export default function Home() {
               </span>
               <h3 className="font-display text-base font-bold text-warmgray-700 mb-1">New leadership coming to Montpelier</h3>
               <p className="text-warmgray-600 text-sm leading-relaxed">
-                Both House Speaker <strong>Jill Krowinski</strong> (D-Burlington) and Senate President Pro Tem <strong>Phil Baruth</strong> (D/P-Chittenden Central) aren&apos;t seeking reelection — so both chambers get new leaders in the 2027 session, the first open contest for both top posts in years.
+                Both House Speaker <strong>Jill Krowinski</strong> (D-Burlington) and Senate President Pro Tem <strong>Phil Baruth</strong> (D/P-Chittenden Central) didn&apos;t seek reelection, so both chambers get new leaders in the 2027 session, the first open contest for both top posts in years.
               </p>
             </div>
           </div>
@@ -567,6 +548,21 @@ export default function Home() {
             <p className="font-display font-semibold text-warmgray-700">Past results</p>
           </div>
           <div className="space-y-3">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white rounded-xl p-4">
+              <div>
+                <p className="font-medium text-warmgray-700">November 3, 2026 General Election</p>
+                <p className="text-warmgray-600 text-sm">South Burlington&apos;s unofficial counts, from the City</p>
+              </div>
+              <a
+                href={CITY_RESULTS}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-medium text-warmgray-600 hover:text-warmgray-800 bg-white border border-warmgray-200 hover:border-warmgray-300 px-4 py-2 rounded-lg transition-colors flex-shrink-0"
+              >
+                View Results
+                <ArrowRightIcon />
+              </a>
+            </div>
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white rounded-xl p-4">
               <div>
                 <p className="font-medium text-warmgray-700">August 11, 2026 Vermont Primary</p>
