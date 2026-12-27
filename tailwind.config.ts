@@ -10,6 +10,20 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // vtvoterguide palette (design E). Text pairs used, all WCAG AA:
+        // ink/paper 14.5, muted/paper 6.0, forest/paper 11.6, white/forest 12.3,
+        // gold/forest 7.4, gold-light/forest 8.8, ink/gold 9.2, brown/paper 5.6.
+        vt: {
+          paper: '#FAF8F2',
+          panel: '#F3EEDF',
+          rule: '#CFC8B4',
+          ink: '#22261F',
+          muted: '#5E6156',
+          forest: '#1E3A2F',
+          gold: '#E9C46A',
+          'gold-light': '#E8D9A8',
+          brown: '#8A5A12',
+        },
         // Warm cream backgrounds
         cream: {
           50: '#FEFDFB',
@@ -60,6 +74,10 @@ const config: Config = {
       fontFamily: {
         display: ['var(--font-display)', 'Quicksand', 'sans-serif'],
         body: ['var(--font-body)', 'Nunito', 'sans-serif'],
+        // vtvoterguide (design E)
+        cond: ['var(--font-cond)', '"Barlow Condensed"', '"Arial Narrow"', 'sans-serif'],
+        barlow: ['var(--font-barlow)', 'Barlow', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-mono)', '"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       borderRadius: {
         'xl': '1rem',

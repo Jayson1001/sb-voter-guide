@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "prebuild": "node scripts/towns/build-towns.mjs --check",
+    "towns:fetch": "node scripts/towns/fetch-sources.mjs",
+    "towns:build": "node scripts/towns/build-towns.mjs",
+    "towns:check": "node scripts/towns/build-towns.mjs --check"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
@@ -20,6 +24,7 @@
     "@types/react-dom": "^18.2.18",
     "autoprefixer": "^10.4.17",
     "postcss": "^8.4.33",
+    "read-excel-file": "^9.3.27",
     "tailwindcss": "^3.4.1",
     "typescript": "^5.3.3"
   }
