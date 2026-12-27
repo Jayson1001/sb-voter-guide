@@ -9,8 +9,8 @@ import { useEffect, useState } from "react";
 const GENERAL_ISO = "2026-11-03";
 const POLLS_CLOSE_HOUR = 19;
 
-// The City posts each election's results as a new page under this one.
-export const CITY_RESULTS = "https://www.southburlingtonvt.gov/567/Election-Results";
+// The City's own Nov 3 count (unofficial, South Burlington only).
+export const CITY_RESULTS = "https://www.southburlingtonvt.gov/723/November-3-2026-General-Election-Results";
 
 function vermontNow(): { y: number; m: number; d: number; hour: number } {
   const parts = Object.fromEntries(
@@ -59,7 +59,7 @@ const Pulse = () => (
 // polls close it becomes a link to the City's results.
 export function ElectionDayBadge() {
   const [days, setDays] = useState<number | null>(null);
-  const [phase, setPhase] = useState<ElectionPhase | null>(null);
+  const [phase, setPhase] = useState<ElectionPhase>("closed");
 
   useEffect(() => {
     setDays(daysUntilGeneral());

@@ -80,8 +80,7 @@ export default function CheatSheetPage() {
           </Link>
           <h1 className="font-display text-2xl font-bold mb-2">Ballot Cheat Sheet &mdash; November 3</h1>
           <p className="text-sage-100 text-sm">
-            A practice copy of your ballot. Mark it up at the kitchen table, then bring it along (or just copy your
-            choices onto the real one).
+            This election is over. The practice ballot is kept here for reference.
           </p>
           <button
             className="mt-3 inline-flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -192,9 +191,9 @@ export default function CheatSheetPage() {
             ))}
           </div>
           <ul className="text-warmgray-600 text-xs mt-3 space-y-1 print:mt-1">
-            <li>Polls open 7 AM &ndash; 7 PM on Tuesday, November 3. Same-day registration available.</li>
-            <li>Early voting at the City Clerk&apos;s Office (180 Market Street) ends at noon on Monday, November 2.</li>
-            <li>Mailed ballots are due by 7 PM on November 3; the 24/7 drop box is at City Hall.</li>
+            <li>Polls were open 7 AM &ndash; 7 PM on Tuesday, November 3, with same-day registration.</li>
+            <li>Early voting at the City Clerk&apos;s Office (180 Market Street) ended at noon on Monday, November 2.</li>
+            <li>Mailed ballots were due by 7 PM on November 3.</li>
           </ul>
           <p className="text-[11px] text-warmgray-600 mt-2">
             Source:{" "}
