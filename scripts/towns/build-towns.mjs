@@ -52,10 +52,12 @@ const html = async (key) =>
 
 const sourceRef = (key) => ({
   title: SOURCES[key].title,
+  short: SOURCES[key].short,
   url: SOURCES[key].url,
   retrievedAt: manifest[key].retrievedAt.slice(0, 10),
 });
-const lawRef = (key) => ({ title: LAW[key].title, url: LAW[key].url });
+const lawRef = (key) => ({ title: LAW[key].title, short: LAW[key].short, url: LAW[key].url });
+const anyRef = (key) => (key in SOURCES ? sourceRef(key) : key in LAW ? lawRef(key) : null);
 
 const senateId = (label) => label.replace(/\s+District$/, "").trim();
 
@@ -173,8 +175,9 @@ function assign(chamber, byTown, byDistrict, idOf) {
   const add = (t, id) => (result.get(t) ?? result.set(t, new Set()).get(t)).add(id);
 
   // Known errors in the by-town web table, corrected from the law.
-  for (const [name, bad] of Object.entries(overrides[chamber].byTownErrors ?? {})) {
+  for (const [name, entry] of Object.entries(overrides[chamber].byTownErrors ?? {})) {
     if (name.startsWith("_")) continue;
+    const bad = entry.districts;
     const ds = byTown.get(name) ?? [];
     for (const id of bad) {
       if (!ds.some((d) => idOf(d.label) === id)) fail(`${chamber}: byTownErrors for ${name}/${id} is stale — the source no longer lists it`);
@@ -200,9 +203,9 @@ function assign(chamber, byTown, byDistrict, idOf) {
     }
   }
 
-  for (const [t, ids] of Object.entries(overrides[chamber].missing ?? {})) {
+  for (const [t, entry] of Object.entries(overrides[chamber].missing ?? {})) {
     if (result.has(t)) fail(`${chamber}: "missing" override for ${t} is stale — the source now lists it`);
-    ids.forEach((id) => add(t, id));
+    entry.districts.forEach((id) => add(t, id));
   }
 
   // Villages / variant spellings must agree with their town.
@@ -274,6 +277,18 @@ const overriddenIn = (chamber, t) =>
   t in (overrides[chamber].missing ?? {}) ||
   t in (overrides[chamber].byTownErrors ?? {});
 
+// Plain-language notes shown on a town page when we corrected an official source.
+const correctionsFor = (t) =>
+  ["house", "senate"].flatMap((chamber) =>
+    [overrides[chamber].byTownErrors?.[t], overrides[chamber].missing?.[t]]
+      .filter(Boolean)
+      .map((e) => {
+        if (!e.note || !e.sources?.length) fail(`${chamber}: correction for ${t} needs a note and sources`);
+        const sources = (e.sources ?? []).map((k) => anyRef(k) ?? (fail(`${t}: unknown source key ${k}`), null)).filter(Boolean);
+        return { chamber, text: e.note, sources };
+      })
+  );
+
 const SLUG_ALIASES = Object.fromEntries(Object.entries(aliases).filter(([k]) => !k.startsWith("_")).map(([k, v]) => [v, k]));
 
 const townRecords = [...towns.values()]
@@ -294,6 +309,7 @@ const townRecords = [...towns.values()]
       house: { split: h.length > 1, districts: h.map((id) => ref(houseById, id)), sources: houseSources },
       senate: { split: s.length > 1, districts: s.map((id) => ref(senateById, id)), sources: senateSources },
       note: overrides.notes[t.name] ?? null,
+      corrections: correctionsFor(t.name),
       clerk: {
         ...t.clerk,
         sources: [{ ...sourceRef("clerks"), listUpdated: clerkListUpdated }],

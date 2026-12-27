@@ -26,6 +26,7 @@
     "sources": [
       {
         "title": "Vermont Secretary of State — Town Clerk contact information (Excel)",
+        "short": "Secretary of State clerk list",
         "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx",
         "retrievedAt": "2026-12-14",
         "listUpdated": "June 12, 2026"
@@ -55,11 +56,13 @@
     "sources": [
       {
         "title": "Vermont Legislature — 2022 House Reapportionment, House Districts by Town (Act 89)",
+        "short": "Legislature: House districts by town",
         "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2",
         "retrievedAt": "2026-12-14"
       },
       {
         "title": "17 V.S.A. § 1893b — House of Representatives Districts",
+        "short": "17 V.S.A. § 1893b",
         "url": "https://legislature.vermont.gov/statutes/section/17/034/01893b"
       }
     ]
@@ -81,14 +84,17 @@
     "sources": [
       {
         "title": "Vermont Legislature — 2022 Senate Reapportionment, Senate Districts by Town (Act 89)",
+        "short": "Legislature: Senate districts by town",
         "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-senate-reapportionment/senate-districts-by-town/",
         "retrievedAt": "2026-12-14"
       },
       {
         "title": "2022 Acts and Resolves No. 89 (H.722), as enacted — Senate districts, Sec. 3",
+        "short": "Act 89 (2022)",
         "url": "https://legislature.vermont.gov/Documents/2022/Docs/ACTS/ACT089/ACT089%20As%20Enacted.pdf"
       }
     ]
   },
-  "note": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city. The town's districts are split along lines inside the old town, so check yours with the town clerk."
+  "note": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both the Town of Essex and Essex Junction.",
+  "corrections": []
 }

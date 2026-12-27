@@ -1,6 +1,5 @@
 {
   "_about": "Hand-maintained fixes where the Legislature's web tables can't be joined to the Secretary of State's town list by name. Every entry cites the law it comes from. build-towns.mjs fails if an override no longer matches the source data, so stale entries get noticed.",
-
   "nameAliases": {
     "_about": "Legislature spelling -> Secretary of State town name.",
     "St. George": "Saint George",
@@ -8,7 +7,6 @@
     "St. Albans City": "Saint Albans City",
     "St. Albans Town": "Saint Albans Town"
   },
-
   "ignoredNames": {
     "_about": "Names in the Legislature tables that are not separate towns on the Secretary of State list. Villages and variant spellings must resolve to the same districts as their town (checked by the build).",
     "villages": {
@@ -32,54 +30,106 @@
       "Warren Gore"
     ]
   },
-
   "house": {
     "_about": "The House tables list some city/town pairs under one combined name. Split them using the district text in 17 V.S.A. § 1893b.",
     "source": "houseStatute",
     "byTownErrors": {
       "_about": "Districts the by-town web table lists for a town that the statute does not. 17 V.S.A. § 1893b: CHITTENDEN-6 is a portion of Shelburne only; South Burlington is in CHITTENDEN-8 through CHITTENDEN-12. The by-district table agrees with the statute.",
-      "South Burlington": ["Chittenden-6"]
+      "South Burlington": {
+        "districts": [
+          "Chittenden-6"
+        ],
+        "note": "The Legislature's “House districts by town” page also lists Chittenden-6 for South Burlington. The law that sets the districts (17 V.S.A. § 1893b) and the Legislature's “towns by House district” page both place Chittenden-6 in Shelburne only, so it isn't listed here.",
+        "sources": [
+          "houseByTown",
+          "houseStatute",
+          "houseTownsByDistrict"
+        ]
+      }
     },
     "combined": {
       "Barre": {
-        "Barre City": ["Washington-3"],
-        "Barre Town": ["Washington-Orange"]
+        "Barre City": [
+          "Washington-3"
+        ],
+        "Barre Town": [
+          "Washington-Orange"
+        ]
       },
       "Newport": {
-        "Newport City": ["Orleans-2"],
-        "Newport Town": ["Orleans-Lamoille"]
+        "Newport City": [
+          "Orleans-2"
+        ],
+        "Newport Town": [
+          "Orleans-Lamoille"
+        ]
       },
       "Rutland": {
-        "Rutland City": ["Rutland-4", "Rutland-5", "Rutland-6", "Rutland-7"],
-        "Rutland Town": ["Rutland-2", "Rutland-4"]
+        "Rutland City": [
+          "Rutland-4",
+          "Rutland-5",
+          "Rutland-6",
+          "Rutland-7"
+        ],
+        "Rutland Town": [
+          "Rutland-2",
+          "Rutland-4"
+        ]
       },
       "St. Albans": {
-        "Saint Albans City": ["Franklin-3", "Franklin-8"],
-        "Saint Albans Town": ["Franklin-2", "Franklin-8"]
+        "Saint Albans City": [
+          "Franklin-3",
+          "Franklin-8"
+        ],
+        "Saint Albans Town": [
+          "Franklin-2",
+          "Franklin-8"
+        ]
       },
       "Essex": {
-        "Essex Town": ["Chittenden-22", "Chittenden-23", "Chittenden-24"],
-        "Essex Junction City": ["Chittenden-22", "Chittenden-23", "Chittenden-24"]
+        "Essex Town": [
+          "Chittenden-22",
+          "Chittenden-23",
+          "Chittenden-24"
+        ],
+        "Essex Junction City": [
+          "Chittenden-22",
+          "Chittenden-23",
+          "Chittenden-24"
+        ]
       }
     }
   },
-
   "senate": {
     "_about": "Senate fixes, from Act 89 (2022) Sec. 3.",
     "source": "act89",
     "combined": {
       "Essex": {
-        "Essex Town": ["Chittenden-Central", "Chittenden-North"],
-        "Essex Junction City": ["Chittenden-Central", "Chittenden-North"]
+        "Essex Town": [
+          "Chittenden-Central",
+          "Chittenden-North"
+        ],
+        "Essex Junction City": [
+          "Chittenden-Central",
+          "Chittenden-North"
+        ]
       }
     },
     "missing": {
-      "Rutland Town": ["Rutland"]
+      "Rutland Town": {
+        "districts": [
+          "Rutland"
+        ],
+        "note": "The Legislature's Senate district pages don't list Rutland Town. The law that set the Senate districts, Act 89 of 2022, places it in the Rutland district.",
+        "sources": [
+          "senateByTown",
+          "act89"
+        ]
+      }
     }
   },
-
   "notes": {
-    "Essex Town": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city. The town's districts are split along lines inside the old town, so check yours with the town clerk.",
-    "Essex Junction City": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city (July 1, 2022). Check your exact House and Senate districts with the city clerk."
+    "Essex Town": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both the Town of Essex and Essex Junction.",
+    "Essex Junction City": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both Essex Junction and the Town of Essex."
   }
 }
