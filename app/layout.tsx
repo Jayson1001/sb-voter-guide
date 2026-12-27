@@ -1,21 +1,25 @@
 import type { Metadata } from "next";
-import { Quicksand, Nunito } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
 import GeneralBanner from "@/components/GeneralBanner";
 import SiteNav from "@/components/SiteNav";
 import { SITE_NAME } from "@/lib/area";
 import "./globals.css";
 
-const quicksand = Quicksand({
-  subsets: ["latin"],
-  variable: '--font-display',
-  display: 'swap',
+// Font files live in app/fonts (SIL Open Font License) so builds don't
+// depend on Google Fonts being reachable.
+const quicksand = localFont({
+  src: "./fonts/quicksand.woff2",
+  weight: "300 700",
+  variable: "--font-display",
+  display: "swap",
 });
 
-const nunito = Nunito({
-  subsets: ["latin"],
-  variable: '--font-body',
-  display: 'swap',
+const nunito = localFont({
+  src: "./fonts/nunito.woff2",
+  weight: "200 1000",
+  variable: "--font-body",
+  display: "swap",
 });
 
 // Vercel sets this to the project's own production domain at build time.
