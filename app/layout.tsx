@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "South Burlington Voter Guide",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "South Burlington Voter Guide — what's on your November 3 ballot?" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "South Burlington Voter Guide: know what you're voting on. Races, ballot questions and results, in plain English." }],
   },
   twitter: {
     card: "summary_large_image",

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description:
       "The archived guide to every South Burlington race on the August 11 primary ballot. The primary is over — see the results and the November 3 guide.",
     url: "https://www.sbvoterguide.com/primary",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "South Burlington August 11 primary guide (past election)" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "South Burlington Voter Guide: know what you're voting on. Races, ballot questions and results, in plain English." }],
   },
   twitter: {
     title: "August 11 Primary Guide (past election)",
