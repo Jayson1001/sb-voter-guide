@@ -449,13 +449,13 @@ export default function PrimaryResultsPage() {
               </p>
               <p className="text-warmgray-600 text-sm leading-relaxed mt-3">
                 Quick reminder on how to read this: a primary is a party picking its own team. Winning here means
-                you&apos;re on the November ballot, not in office. That part happens November 3.
+                you were on the November ballot, not in office. That was decided November 3.
               </p>
               <Link
                 href="/general"
                 className="inline-flex items-center gap-2 mt-4 bg-terracotta-500 hover:bg-terracotta-600 text-white px-5 py-2.5 rounded-lg font-medium text-sm transition-colors"
               >
-                Now: the November 3 general election
+                See the November 3 general election guide
                 <ArrowRightIcon />
               </Link>
             </div>

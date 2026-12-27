@@ -11,15 +11,15 @@ const CITY_ELECTIONS = votingInfo.pollingPlacesSource;
 const SOS_MAIL_BALLOTS = "https://sos.vermont.gov/elections/voters/early-absentee-voting/";
 const SOS_REGISTRATION = "https://sos.vermont.gov/elections/voters/registration/";
 const SOS_RESULTS = "https://sos.vermont.gov/elections/election-info-resources/elections-results-data";
-const CITY_RESULTS = "https://www.southburlingtonvt.gov/567/Election-Results";
+const CITY_RESULTS = "https://www.southburlingtonvt.gov/723/November-3-2026-General-Election-Results";
 
 export const metadata = {
-  title: "What's on your Nov 3 ballot? — South Burlington General Election Guide",
+  title: "What was on the Nov 3 ballot — South Burlington General Election Guide",
   description:
-    "Every race on your November 3, 2026 South Burlington ballot, in plain English — Governor, Lt. Governor, U.S. House, the Chittenden-Southeast Senate, your State House district, Justices of the Peace, and Proposals 3 & 4. Independent and nonpartisan.",
+    "Every race on the November 3, 2026 South Burlington ballot, in plain English — Governor, Lt. Governor, U.S. House, the Chittenden-Southeast Senate, your State House district, Justices of the Peace, and Proposals 3 & 4. Independent and nonpartisan.",
   alternates: { canonical: "/general" },
   openGraph: {
-    title: "What's on your Nov 3 ballot?",
+    title: "What was on the Nov 3 ballot",
     description: "Every South Burlington race on the November 3 general election ballot, in plain English.",
     url: "https://www.sbvoterguide.com/general",
   },
@@ -145,7 +145,7 @@ export default function GeneralPage() {
                 November 3, 2026
               </span>
               <h1 className="font-display text-3xl sm:text-4xl font-bold text-white mb-2">Vermont General Election</h1>
-              <p className="text-sage-100 text-base sm:text-lg">All races + two constitutional amendments on the ballot</p>
+              <p className="text-sage-100 text-base sm:text-lg">This election is over. Here is every race and both amendments that were on the ballot.</p>
             </div>
             <div className="flex-shrink-0 bg-white/10 backdrop-blur-sm rounded-2xl px-5 py-4 text-white text-center">
               <p className="text-sage-100 text-xs font-medium uppercase tracking-wide">Election Day</p>
@@ -172,18 +172,29 @@ export default function GeneralPage() {
             </svg>
           </div>
           <div className="flex-1">
-            <p className="font-semibold text-sage-800">This is the actual November ballot</p>
+            <p className="font-semibold text-sage-800">This election is over</p>
             <p className="text-sage-700 text-sm mt-0.5 leading-relaxed">
-              Every candidate below is on the{" "}
+              See{" "}
+              <a href={CITY_RESULTS} target="_blank" rel="noopener noreferrer" className="underline font-semibold hover:text-sage-900">
+                South Burlington&apos;s unofficial results
+              </a>{" "}
+              from the City, or{" "}
+              <a href={SOS_RESULTS} target="_blank" rel="noopener noreferrer" className="underline hover:text-sage-900">
+                statewide results
+              </a>{" "}
+              from the Secretary of State. The guide below is kept as it was before the vote.
+            </p>
+            <p className="text-sage-700 text-sm mt-0.5 leading-relaxed">
+              Every candidate below was on the{" "}
               <a href={SOS_CANDIDATES.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-sage-900">
                 Secretary of State&apos;s official qualified-candidate list
               </a>{" "}
               (updated September 23, 2026), which matches the City&apos;s sample ballots. Each party picked its
               nominees on August 11 (<Link href="/primary-results" className="underline hover:text-sage-900">see the results</Link>).
-              No city or school questions are on this ballot.
+              There were no city or school questions.
             </p>
             <p className="text-sage-700 text-sm mt-2">
-              See your exact ballot (City of South Burlington sample ballots, by House district): <SampleBallotLinks />
+              See the exact ballots (City of South Burlington sample ballots, by House district): <SampleBallotLinks />
             </p>
           </div>
         </div>
@@ -358,8 +369,7 @@ export default function GeneralPage() {
             </div>
             <p className="text-warmgray-600 text-sm leading-relaxed mb-3">
               New this round: JPs weren&apos;t on the August primary ballot &mdash; they&apos;re elected in November.
-              This year South Burlington has <strong>{jp.candidates.length} candidates for {jp.seats} seats</strong>, so
-              you can vote for every name on the list and still have one vote left for a write-in.{" "}
+              This year South Burlington had <strong>{jp.candidates.length} candidates for {jp.seats} seats</strong>.{" "}
               {jp.termNote}{" "}
               <span className="text-xs">
                 (Source:{" "}
@@ -396,7 +406,7 @@ export default function GeneralPage() {
 
         {/* Voter Info */}
         <div className="bg-white rounded-2xl shadow-soft p-6 mb-8">
-          <h2 className="font-display text-xl font-bold text-warmgray-800 mb-4">General Election Voting Info</h2>
+          <h2 className="font-display text-xl font-bold text-warmgray-800 mb-4">How voting worked on November 3</h2>
           <div className="grid sm:grid-cols-2 gap-6 text-sm">
             <div>
               <p className="font-semibold text-warmgray-700 mb-1">Polling Hours</p>
@@ -423,9 +433,8 @@ export default function GeneralPage() {
               <div>
                 <p className="font-semibold text-warmgray-700 mb-1">Mail Ballots</p>
                 <p className="text-warmgray-600">
-                  Vermont mailed a general-election ballot to every active registered voter. If you still have yours,
-                  it&apos;s too late to mail it &mdash; drop it in the 24/7 drop box at City Hall (near the main and back
-                  entrances) or bring it to your polling place. Ballots are due by <strong>7 p.m. on November 3</strong>.{" "}
+                  Vermont mailed a general-election ballot to every active registered voter. Ballots were due by
+                  7 p.m. on November 3.{" "}
                   <span className="text-xs">
                     (Sources:{" "}
                     <a href={SOS_MAIL_BALLOTS} target="_blank" rel="noopener noreferrer" className="underline hover:text-sage-700">Vermont Secretary of State</a>
@@ -437,8 +446,7 @@ export default function GeneralPage() {
               <div>
                 <p className="font-semibold text-warmgray-700 mb-1">Early Voting</p>
                 <p className="text-warmgray-600">
-                  Closed. Early voting at the City Clerk&apos;s Office ended at <strong>noon on Monday, November 2</strong>.
-                  You can still vote in person at your polling place on Election Day.{" "}
+                  Early voting at the City Clerk&apos;s Office ended at noon on Monday, November 2.{" "}
                   <span className="text-xs">
                     (Source:{" "}
                     <a href={CITY_ELECTIONS.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-sage-700">City of South Burlington</a>)
@@ -457,11 +465,11 @@ export default function GeneralPage() {
                 </p>
               </div>
               <div>
-                <p className="font-semibold text-warmgray-700 mb-1">Election Night Results</p>
+                <p className="font-semibold text-warmgray-700 mb-1">Results</p>
                 <p className="text-warmgray-600">
-                  Unofficial results are reported after polls close at 7 p.m. The City posts South Burlington&apos;s on its{" "}
+                  South Burlington&apos;s unofficial counts are on the City&apos;s{" "}
                   <a href={CITY_RESULTS} target="_blank" rel="noopener noreferrer" className="text-terracotta-700 hover:text-terracotta-800 underline">
-                    Election Results page<ExternalLinkIcon />
+                    November 3 results page<ExternalLinkIcon />
                   </a>
                   ; statewide results are on the{" "}
                   <a href={SOS_RESULTS} target="_blank" rel="noopener noreferrer" className="text-terracotta-700 hover:text-terracotta-800 underline">

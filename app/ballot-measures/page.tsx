@@ -90,7 +90,7 @@ export default function BallotMeasuresPage() {
               <div className="w-8 h-8 bg-sage-100 rounded-full flex items-center justify-center text-sage-700 font-bold text-sm flex-shrink-0">3</div>
               <div>
                 <p className="font-semibold text-warmgray-700 mb-0.5">Voter ratification</p>
-                <p>Vermont voters vote Yes or No on November 3, 2026. A simple majority approves it — and it becomes part of the Vermont Constitution.</p>
+                <p>Vermont voters voted Yes or No on November 3, 2026. A simple majority approves an amendment, and it becomes part of the Vermont Constitution.</p>
               </div>
             </div>
           </div>
@@ -102,7 +102,11 @@ export default function BallotMeasuresPage() {
         {/* Confirmed on the ballot */}
         <div className="bg-sage-50 border border-sage-200 rounded-2xl p-5 mb-8 text-sm text-warmgray-700 leading-relaxed">
           <p>
-            <strong className="text-sage-800">On your November 3 ballot:</strong> {ballotMeasuresData.ballotStatus.note}
+            <strong className="text-sage-800">The vote was November 3.</strong> {ballotMeasuresData.ballotStatus.note} See{" "}
+            <a href="https://www.southburlingtonvt.gov/723/November-3-2026-General-Election-Results" target="_blank" rel="noopener noreferrer" className="text-sage-700 hover:text-sage-900 underline">
+              South Burlington&apos;s unofficial results
+            </a>{" "}
+            from the City.
           </p>
           <p className="text-xs text-warmgray-600 mt-2">
             Sources:{" "}

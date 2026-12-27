@@ -19,13 +19,13 @@ const nunito = Nunito({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sbvoterguide.com"),
-  title: "South Burlington Voter Guide 2026 | November 3 General Election",
-  description: "Your plain-English guide to the November 3, 2026 general election for South Burlington, VT — Governor, Lt. Governor, U.S. House, the Chittenden-Southeast Senate, your State House district, county offices, and Proposals 3 & 4. Plus August 11 primary results. A nonpartisan community resource.",
+  title: "South Burlington Voter Guide 2026",
+  description: "The plain-English guide to South Burlington, VT elections. The November 3, 2026 general election is over: see results and every race that was on the ballot — Governor, Lt. Governor, U.S. House, the Chittenden-Southeast Senate, your State House district, county offices, and Proposals 3 & 4. Plus August 11 primary results. A nonpartisan community resource.",
   keywords: ["South Burlington", "Vermont", "voter guide", "2026 election", "Vermont general election", "November 3 2026", "Vermont primary results", "Proposal 3", "Proposal 4", "Vermont legislature", "Chittenden County", "nonpartisan"],
   authors: [{ name: "South Burlington Voter Guide" }],
   openGraph: {
-    title: "South Burlington Voter Guide 2026 — November 3 General Election",
-    description: "Every race on your November 3 ballot, in plain English — Governor, legislature, U.S. House, county offices, and Proposals 3 & 4. Plus the August 11 primary results.",
+    title: "South Burlington Voter Guide 2026",
+    description: "The November 3 election is over. See results and every race that was on the ballot — Governor, legislature, U.S. House, county offices, and Proposals 3 & 4. Plus the August 11 primary results.",
     url: "https://www.sbvoterguide.com",
     type: "website",
     locale: "en_US",
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "South Burlington Voter Guide 2026 — November 3 General Election",
-    description: "Every race on your November 3 South Burlington ballot, in plain English. Plus the August 11 primary results.",
+    title: "South Burlington Voter Guide 2026",
+    description: "The November 3 election is over. See results and every race that was on the South Burlington ballot. Plus the August 11 primary results.",
     images: ["/og.png"],
   },
   robots: {
