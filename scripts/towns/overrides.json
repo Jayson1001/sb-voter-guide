@@ -88,14 +88,12 @@
       },
       "Essex": {
         "Essex Town": [
-          "Chittenden-22",
           "Chittenden-23",
           "Chittenden-24"
         ],
         "Essex Junction City": [
           "Chittenden-22",
-          "Chittenden-23",
-          "Chittenden-24"
+          "Chittenden-23"
         ]
       }
     }
@@ -110,8 +108,7 @@
           "Chittenden-North"
         ],
         "Essex Junction City": [
-          "Chittenden-Central",
-          "Chittenden-North"
+          "Chittenden-Central"
         ]
       }
     },
@@ -129,7 +126,7 @@
     }
   },
   "notes": {
-    "Essex Town": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both the Town of Essex and Essex Junction.",
-    "Essex Junction City": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both Essex Junction and the Town of Essex."
+    "Essex Town": "The 2022 districts were drawn before Essex Junction became its own city on July 1, 2022. The districts listed here are the ones with Town of Essex voters in the Secretary of State's November 2026 turnout report.",
+    "Essex Junction City": "The 2022 districts were drawn before Essex Junction became its own city on July 1, 2022. The districts listed here are the ones with Essex Junction voters in the Secretary of State's November 2026 turnout report."
   }
 }

@@ -1,0 +1,2668 @@
+{
+  "slug": "burlington",
+  "name": "Burlington",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Burlington is a city with an elected mayor and a 12-member City Council: eight councilors elected by ward and four elected by larger districts made up of two wards each. City elections are held by ballot on Town Meeting Day in March, use ranked choice voting for city offices, and are open to legal residents who are not U.S. citizens. State and federal elections are open to U.S. citizens only.",
+    "sources": [
+      {
+        "title": "City of Burlington — Elections",
+        "url": "https://www.burlingtonvt.gov/986/Elections"
+      },
+      {
+        "title": "City of Burlington — Ranked Choice Voting",
+        "url": "https://www.burlingtonvt.gov/191/Ranked-Choice-Voting"
+      },
+      {
+        "title": "Seven Days — Burlington Progressives Back Mayor Mulvaney-Stanak for Second Term",
+        "url": "https://www.sevendaysvt.com/news/burlington-progressives-back-mayor-mulvaney-stanak-for-second-term/"
+      },
+      {
+        "title": "Seven Days — Burlington City Councilors Announce Re-Election Plans",
+        "url": "https://www.sevendaysvt.com/news/burlington-city-councilors-announce-re-election-plans/"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.burlingtonvt.gov",
+    "elections": "https://www.burlingtonvt.gov/986/Elections",
+    "results": "https://www.burlingtonvt.gov/179/Election-Results"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Mater Christi School",
+        "address": "50 Mansfield Avenue",
+        "districts": [
+          "Ward 1"
+        ]
+      },
+      {
+        "name": "Integrated Arts Academy / H.O. Wheeler",
+        "address": "6 Archibald Street",
+        "districts": [
+          "Ward 2"
+        ]
+      },
+      {
+        "name": "Sustainability Academy / Lawrence Barnes Elementary School",
+        "address": "123 North Street",
+        "districts": [
+          "Ward 3"
+        ]
+      },
+      {
+        "name": "Burlington High School",
+        "address": "110 Seahorse Street",
+        "districts": [
+          "Ward 4"
+        ]
+      },
+      {
+        "name": "Burlington Electric Department",
+        "address": "585 Pine Street",
+        "districts": [
+          "Ward 5"
+        ]
+      },
+      {
+        "name": "Edmunds Elementary School",
+        "address": "299 Main Street",
+        "districts": [
+          "Ward 6"
+        ]
+      },
+      {
+        "name": "Robert Miller Recreation Center",
+        "address": "130 Gosse Court",
+        "districts": [
+          "Ward 7"
+        ]
+      },
+      {
+        "name": "Fletcher Free Library",
+        "address": "235 College Street",
+        "districts": [
+          "Ward 8"
+        ]
+      }
+    ],
+    "hours": "7:00 a.m. to 7:00 p.m. on election day",
+    "dropBox": "Five ballot drop boxes: City Hall (Main Street side of the building); Department of Public Works, 645 Pine Street; Fire Station #2, 132 North Avenue (rear of building); Robert Miller Community Center, 130 Gosse Court; and Fire Station #3, 20 Mansfield Avenue. For the March 2, 2027 election, drop boxes close at 4:30 p.m. on Monday, March 1.",
+    "earlyVoting": "For the March 2, 2027 city election, ballots will be mailed to all active registered voters by February 10. If yours has not arrived by February 17, contact or visit the Clerk/Treasurer's Office at City Hall, 149 Church Street, 802-865-7000. Voted ballots can be returned at City Hall Monday through Friday, 8:00 a.m. to 1:00 p.m. and 1:30 to 4:30 p.m., until February 26, and on Monday, March 1, from 8:00 a.m. to 1:00 p.m.",
+    "notes": "Polling places can change up to 40 days before an election. Ward 4 moved to Burlington High School starting with the November 2026 election. Look up your ward and House district with the map tool on the city website. Free interpreters are available at the clerk's office and at polling places.",
+    "sources": [
+      {
+        "title": "City of Burlington — Elections",
+        "url": "https://www.burlingtonvt.gov/986/Elections"
+      },
+      {
+        "title": "City of Burlington — Maps, wards, state districts and polling places",
+        "url": "https://www.burlingtonvt.gov/188/Maps---Wards-State-Districts-Polling-Pla"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-central-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Central",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Central district elects 3 senators.",
+        "voteForNote": "This district elects three senators, so voters could choose up to three candidates.",
+        "candidates": [
+          {
+            "name": "Nikhil Goyal",
+            "town": "Burlington",
+            "ballotLabel": "Dem/Prog",
+            "parties": [
+              "Democrat",
+              "Progressive"
+            ],
+            "bio": "Nikhil Goyal told Vermont Public he is an adjunct assistant professor of sociology at the University of Vermont. He listed earlier work as senior policy advisor on education to U.S. Sen. Bernie Sanders.",
+            "website": "https://www.nikhilgoyal.com"
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Martine Larocque Gulick has been in the Vermont Senate since 2023. She taught high school for 30 years and spent eight years on the Burlington School Board.",
+            "website": "https://martinelarocquegulick.com"
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Louie Manno told Vermont Public he is a broadcaster, former business owner, voice actor, writer and producer."
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "town": "Essex Town",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Tanya Vyhovsky has been in the Vermont Senate since 2023 and was in the Vermont House from 2021 to 2023. She is a licensed clinical social worker with a counseling practice in Essex.",
+            "website": "https://tanyaforvt.com"
+          }
+        ],
+        "notes": "Sen. Philip Baruth, who held one of the three seats, did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          },
+          {
+            "title": "Vermont Legislature — Senator Martine Larocque Gulick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37408"
+          },
+          {
+            "title": "Vermont Legislature — Senator Tanya Vyhovsky",
+            "url": "https://legislature.vermont.gov/people/single/2026/37410"
+          },
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ],
+        "districtNote": "Covers the parts of Burlington in House districts Chittenden-14 through 18, along with Winooski and parts of Essex Junction, Essex and Colchester. Voters in Chittenden-13 vote in the Chittenden Southeast Senate race instead."
+      },
+      {
+        "id": "chittenden-se-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Southeast",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": false,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Southeast district elects 3 senators, who pass state legislation, approve the state budget, and confirm the Governor's key appointments.",
+        "voteForNote": "This district elects three senators, so you can vote for up to three candidates — from any party, in any combination.",
+        "candidates": [
+          {
+            "name": "Thomas Chittenden",
+            "town": "South Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Thomas Chittenden grew up in South Burlington and previously served on the South Burlington City Council. He was elected to the Vermont Senate representing Chittenden Southeast.",
+            "notablePositions": [
+              "Former South Burlington City Councilor",
+              "Grew up in South Burlington"
+            ],
+            "website": "https://www.thomaschittenden.com"
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "town": "Shelburne",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Kesha Ram Hinsdale has been Senate Majority Leader since January 2025. She served in the Vermont House from 2009 to 2016 and has been in the Senate since 2021. She is the first woman of color to serve in the Vermont Senate.",
+            "notablePositions": [
+              "Senate Majority Leader since January 2025",
+              "First woman of color to serve in the Vermont Senate",
+              "Focus on climate, housing, and racial equity"
+            ],
+            "website": "https://keshaforvermont.com"
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "town": "Williston",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Virginia Lyons is a Vermont State Senator representing the Chittenden Southeast district. She has served in the Senate for multiple terms.",
+            "notablePositions": [
+              "Chittenden Southeast representative"
+            ]
+          },
+          {
+            "name": "Bruce Roy",
+            "town": "Williston",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Retired IBM engineer and Air Force veteran.",
+            "website": "https://www.roy4vt.org"
+          },
+          {
+            "name": "Javen Sears",
+            "town": "South Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "UVM student and South Burlington High School class of 2020 graduate.",
+            "notablePositions": [
+              "Recent SBHS graduate (2020)",
+              "UVM student"
+            ],
+            "website": "https://www.javensears.com"
+          },
+          {
+            "name": "Rohan St Marthe",
+            "town": "Jericho",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Jericho resident. Was the Republican candidate for this Senate district in 2022 and 2024."
+          }
+        ],
+        "notes": "Rohan St Marthe won a Republican nomination as a write-in candidate in the August primary.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-13",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-13",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "candidates": [
+          {
+            "name": "Bram Kleppner",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent, in the House since 2025. Works for a clean energy services company and was previously CEO of Danforth Pewter."
+          },
+          {
+            "name": "Karen Paul",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Former Burlington City Councilor who served as council president."
+          }
+        ],
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "notes": "Rep. Tiffany Bluemle did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          },
+          {
+            "title": "Vermont Legislature — Representative Bram Kleppner",
+            "url": "https://legislature.vermont.gov/people/single/2026/40409"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-14",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-14",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "candidates": [
+          {
+            "name": "Elizabeth Allen-Pennebaker",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Former Champlain College professor who works as a cannabis industry consultant."
+          },
+          {
+            "name": "Aaliyah Davila",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "University of Vermont student."
+          },
+          {
+            "name": "Adam Franz",
+            "town": "Burlington",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Helped organize a union at the Healthy Living grocery store."
+          }
+        ],
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "notes": "Elizabeth Allen-Pennebaker was nominated by the Democratic Party after the August primary, in which only one Democrat was on the ballot for the two seats.",
+        "noteSources": [
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-15",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-15",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Ben Bosley",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Describes his background as social work, business and mediation, and says he has lived and worked in Burlington for more than ten years.",
+            "website": "https://benforvermont.com"
+          },
+          {
+            "name": "Brian Cina",
+            "town": "Burlington",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Incumbent, in the House since 2017. Has a private practice in clinical social work and served on the Burlington School Board from 2014 to 2017."
+          },
+          {
+            "name": "Troy Headrick",
+            "town": "Burlington",
+            "ballotLabel": "Independent",
+            "parties": [
+              "Independent"
+            ],
+            "bio": "Incumbent, in the House since 2023. Works at the University of Vermont as an assistant director at the Center for Student Conduct.",
+            "website": "https://www.troyheadrick.com"
+          }
+        ],
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "notes": "Ben Bosley won a Democratic nomination as a write-in candidate in the August primary.",
+        "noteSources": [
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          },
+          {
+            "title": "Ben Bosley — candidate website",
+            "url": "https://benforvermont.com"
+          },
+          {
+            "title": "Vermont Legislature — Representative Brian Cina",
+            "url": "https://legislature.vermont.gov/people/single/2026/27162"
+          },
+          {
+            "title": "Vermont Legislature — Representative Troy Headrick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37392"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-16",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-16",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "candidates": [
+          {
+            "name": "Trang Do",
+            "town": "Burlington",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "University of Vermont graduate who helped organize a union at the Healthy Living grocery store. Moved to Vermont with her family as a child.",
+            "website": "https://www.trangforvt.com"
+          },
+          {
+            "name": "Christopher Haessly",
+            "town": "Burlington",
+            "ballotLabel": "Independent",
+            "parties": [
+              "Independent"
+            ],
+            "bio": "Former member of the Burlington School Board. Ran for mayor of Burlington as an independent in 2024."
+          },
+          {
+            "name": "Jeffrey Peterson",
+            "town": "Burlington",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Political strategist who was communications director for Amanda Janoo's campaign for governor. Previously worked for U.S. Sen. Patrick Leahy.",
+            "website": "https://www.jeffreyforvt.com"
+          }
+        ],
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "notes": "Reps. Jill Krowinski and Kate Logan did not seek reelection. Trang Do won a Democratic nomination as a write-in candidate in the August primary.",
+        "noteSources": [
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          },
+          {
+            "title": "Trang Do — candidate website",
+            "url": "https://www.trangforvt.com"
+          },
+          {
+            "title": "WCAX — Burlington Mayoral Campaign Countdown: The independents",
+            "url": "https://www.wcax.com/2024/02/27/burlington-mayoral-campaign-countdown-independents/"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-17",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-17",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Abbey Duke",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent, in the House since 2024. Founded the Burlington catering company Sugarsnap, which she sold in 2025.",
+            "website": "https://www.abbeyduke.com"
+          }
+        ],
+        "noteSources": [
+          {
+            "title": "Vermont Legislature — Representative Abbey Duke",
+            "url": "https://legislature.vermont.gov/people/single/2026/40324"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-18",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-18",
+        "districtNote": "Covers part of Burlington. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": true,
+        "candidates": [
+          {
+            "name": "Ali Dieng",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Former Burlington City Councilor. Ran for mayor of Burlington in 2021."
+          },
+          {
+            "name": "Dave Hartnett",
+            "town": "Burlington",
+            "ballotLabel": "Independent",
+            "parties": [
+              "Independent"
+            ],
+            "bio": "Former Burlington City Councilor."
+          },
+          {
+            "name": "Carol Ode",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent serving her fifth term in the House, where she is on the Ways and Means Committee.",
+            "website": "https://carolodeforhouse.com/about/"
+          }
+        ],
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "notes": "Rep. Bob Hooper resigned from one of the two seats before the election.",
+        "noteSources": [
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          },
+          {
+            "title": "Vermont Legislature — Representative Carol Ode",
+            "url": "https://legislature.vermont.gov/people/single/2026/27161"
+          }
+        ]
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Sue Alenick",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Gene Bergman",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Bob Bolyard",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Marek Broderick",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Andy Brown",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Floyd Campbell",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Andrew Damian Champagne",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Brian Cina",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Zachary Cummings",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Aaliyah Davila",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Paul Decelles",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Sam Doherty",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Christopher Aaron Felker",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Michaela Finneran",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Adam Franz",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Carmen George",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Melo Grant",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Grace Grundhauser",
+          "ballotLabel": "Independent",
+          "parties": [
+            "Independent"
+          ]
+        },
+        {
+          "name": "Zoraya Hightower",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Jake Hofmann",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ray Ingram",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Monika Ivancic",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Liam Johnson",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Kevin King",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Erin Kranichfeld",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jill Krowinski",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Mark Leopold",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jim Letourneau",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Erhard Mahnke",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Louie Manno",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Patricia Myers",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Carter Neubieser",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Ryan Nick",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Bill Oetjen",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Barb Prine",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Helaine \"Lainey\" Rappaport",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Karen Rowell",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Lawrence Saveall",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Sean Selby",
+          "ballotLabel": "Green",
+          "parties": [
+            "Green"
+          ]
+        },
+        {
+          "name": "Jeffrey \"Phinn\" Sonin",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jane Stromberg",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        },
+        {
+          "title": "Seven Days — Obituary: Andrew Damian Champagne, 1963–2026",
+          "url": "https://www.sevendaysvt.com/life-lines/obituaries/obituary-andrew-damian-champagne-1963-2026/"
+        }
+      ]
+    },
+    "localQuestions": [],
+    "sampleBallots": [
+      {
+        "title": "Sample ballot, Chittenden-13, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12823"
+      },
+      {
+        "title": "Sample ballot, Chittenden-14, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12824"
+      },
+      {
+        "title": "Sample ballot, Chittenden-15, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12825"
+      },
+      {
+        "title": "Sample ballot, Chittenden-16, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12826"
+      },
+      {
+        "title": "Sample ballot, Chittenden-17, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12827"
+      },
+      {
+        "title": "Sample ballot, Chittenden-18, Nov 3, 2026 (PDF)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12828"
+      }
+    ],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central (elect 3)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 18258,
+            "won": true
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 16850,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 14776,
+            "won": true
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 5725,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (elect 3)",
+        "scope": "Burlington only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 9978,
+            "won": null
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 9467,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 7865,
+            "won": null
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 2274,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-14, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13040"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-15, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13041"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-16, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13042"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-17, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13043"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-18, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13044"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Southeast (elect 3)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 28868,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 26395,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 24883,
+            "won": true
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 11372,
+            "won": false
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 7735,
+            "won": false
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 6918,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Southeast (elect 3)",
+        "scope": "Burlington only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 3414,
+            "won": null
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 3286,
+            "won": null
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 3099,
+            "won": null
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 548,
+            "won": null
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 322,
+            "won": null
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 249,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-13, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13046"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-13 (elect 2)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Bram Kleppner",
+            "votes": 3271,
+            "won": true
+          },
+          {
+            "name": "Karen Paul",
+            "votes": 3237,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-13, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13046"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-14 (elect 2)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Elizabeth Allen-Pennebaker",
+            "votes": 1066,
+            "won": true
+          },
+          {
+            "name": "Adam Franz",
+            "votes": 835,
+            "won": true
+          },
+          {
+            "name": "Aaliyah Davila",
+            "votes": 166,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-14, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13040"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-15 (elect 2)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Ben Bosley",
+            "votes": 1629,
+            "won": true
+          },
+          {
+            "name": "Brian Cina",
+            "votes": 1525,
+            "won": true
+          },
+          {
+            "name": "Troy Headrick",
+            "votes": 785,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-15, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13041"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-16 (elect 2)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Trang Do",
+            "votes": 2200,
+            "won": true
+          },
+          {
+            "name": "Jeffrey Peterson",
+            "votes": 1929,
+            "won": true
+          },
+          {
+            "name": "Christopher Haessly",
+            "votes": 598,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-16, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13042"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-17 (elect 1)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Abbey Duke",
+            "votes": 2028,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-17, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13043"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-18 (elect 2)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Carol Ode",
+            "votes": 2545,
+            "won": true
+          },
+          {
+            "name": "Ali Dieng",
+            "votes": 2330,
+            "won": true
+          },
+          {
+            "name": "Dave Hartnett",
+            "votes": 2116,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-18, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13044"
+          }
+        ]
+      },
+      {
+        "contest": "Justice of the Peace (elect 15)",
+        "scope": "Burlington only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Sue Alenick",
+            "votes": 6378,
+            "won": true
+          },
+          {
+            "name": "Jill Krowinski",
+            "votes": 6337,
+            "won": true
+          },
+          {
+            "name": "Carmen George",
+            "votes": 6334,
+            "won": true
+          },
+          {
+            "name": "Erin Kranichfeld",
+            "votes": 5844,
+            "won": true
+          },
+          {
+            "name": "Bob Bolyard",
+            "votes": 5493,
+            "won": true
+          },
+          {
+            "name": "Helaine \"Lainey\" Rappaport",
+            "votes": 5229,
+            "won": true
+          },
+          {
+            "name": "Michaela Finneran",
+            "votes": 5155,
+            "won": true
+          },
+          {
+            "name": "Zoraya Hightower",
+            "votes": 5007,
+            "won": true
+          },
+          {
+            "name": "Sam Doherty",
+            "votes": 4954,
+            "won": true
+          },
+          {
+            "name": "Andrew Damian Champagne",
+            "votes": 4901,
+            "won": true
+          },
+          {
+            "name": "Gene Bergman",
+            "votes": 4699,
+            "won": true
+          },
+          {
+            "name": "Zachary Cummings",
+            "votes": 4668,
+            "won": true
+          },
+          {
+            "name": "Jeffrey \"Phinn\" Sonin",
+            "votes": 4633,
+            "won": true
+          },
+          {
+            "name": "Ryan Nick",
+            "votes": 4519,
+            "won": true
+          },
+          {
+            "name": "Brian Cina",
+            "votes": 4392,
+            "won": true
+          },
+          {
+            "name": "Jane Stromberg",
+            "votes": 4383,
+            "won": false
+          },
+          {
+            "name": "Jake Hofmann",
+            "votes": 4372,
+            "won": false
+          },
+          {
+            "name": "Mark Leopold",
+            "votes": 4321,
+            "won": false
+          },
+          {
+            "name": "Monika Ivancic",
+            "votes": 4248,
+            "won": false
+          },
+          {
+            "name": "Melo Grant",
+            "votes": 4165,
+            "won": false
+          },
+          {
+            "name": "Barb Prine",
+            "votes": 4007,
+            "won": false
+          },
+          {
+            "name": "Erhard Mahnke",
+            "votes": 3793,
+            "won": false
+          },
+          {
+            "name": "Marek Broderick",
+            "votes": 3688,
+            "won": false
+          },
+          {
+            "name": "Adam Franz",
+            "votes": 3240,
+            "won": false
+          },
+          {
+            "name": "Carter Neubieser",
+            "votes": 3135,
+            "won": false
+          },
+          {
+            "name": "Andy Brown",
+            "votes": 2902,
+            "won": false
+          },
+          {
+            "name": "Floyd Campbell",
+            "votes": 2606,
+            "won": false
+          },
+          {
+            "name": "Liam Johnson",
+            "votes": 2544,
+            "won": false
+          },
+          {
+            "name": "Lawrence Saveall",
+            "votes": 2362,
+            "won": false
+          },
+          {
+            "name": "Paul Decelles",
+            "votes": 2034,
+            "won": false
+          },
+          {
+            "name": "Louie Manno",
+            "votes": 1732,
+            "won": false
+          },
+          {
+            "name": "Sean Selby",
+            "votes": 1697,
+            "won": false
+          },
+          {
+            "name": "Aaliyah Davila",
+            "votes": 1616,
+            "won": false
+          },
+          {
+            "name": "Grace Grundhauser",
+            "votes": 1616,
+            "won": false
+          },
+          {
+            "name": "Kevin King",
+            "votes": 1611,
+            "won": false
+          },
+          {
+            "name": "Karen Rowell",
+            "votes": 1560,
+            "won": false
+          },
+          {
+            "name": "Jim Letourneau",
+            "votes": 1540,
+            "won": false
+          },
+          {
+            "name": "Ray Ingram",
+            "votes": 1531,
+            "won": false
+          },
+          {
+            "name": "Patricia Myers",
+            "votes": 1529,
+            "won": false
+          },
+          {
+            "name": "Christopher Aaron Felker",
+            "votes": 1362,
+            "won": false
+          },
+          {
+            "name": "Bill Oetjen",
+            "votes": 1320,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, Justices of the Peace, Nov 3, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13045"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 17946,
+      "registered": 30191,
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election voter turnout (official)",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central, Democratic primary (3 nominees)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 6598,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 6256,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 5830,
+            "won": true
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 5157,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Southeast, Democratic primary (3 nominees)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 9332,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 9160,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 8428,
+            "won": true
+          },
+          {
+            "name": "Elizabeth Ann Hunt",
+            "votes": 6571,
+            "won": false
+          },
+          {
+            "name": "Joanna Grossman",
+            "votes": 5131,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-18, Democratic primary (2 nominees)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Carol Ode",
+            "votes": 1460,
+            "won": true
+          },
+          {
+            "name": "Ali Dieng",
+            "votes": 1284,
+            "won": true
+          },
+          {
+            "name": "Amy Bielawski-Branch",
+            "votes": 852,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          },
+          {
+            "title": "City of Burlington — Official Return of Votes, Chittenden-18, Aug 11, 2026",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12755"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "Annual city election by ballot, with polls open 7:00 a.m. to 7:00 p.m. in each of the eight wards.",
+    "turnout": {
+      "ballotsCast": 8919,
+      "registered": 29446
+    },
+    "officers": [
+      {
+        "contest": "City Councilor, Ward 1 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Carter Neubieser",
+            "votes": 539,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 2 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Gene Bergman",
+            "votes": 799,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 3 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Laura Sánchez-Parkinson",
+            "votes": 598,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 4 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Sarah Carpenter",
+            "votes": 1402,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 5 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Ben Traverse",
+            "votes": 1264,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 6 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Becca Brown McKnight",
+            "votes": 919,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 7 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Evan Litwin",
+            "votes": 1225,
+            "won": true
+          },
+          {
+            "name": "Bill Standen",
+            "votes": 280,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "City Councilor, Ward 8 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Marek Broderick",
+            "votes": 301,
+            "won": true
+          },
+          {
+            "name": "Ryan Nick",
+            "votes": 187,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 1 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Gary L. Golden",
+            "votes": 591,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 2 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Polly Vanderputten",
+            "votes": 815,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 3 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Heather Amato",
+            "votes": 576,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 4 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Melissa Zygmant",
+            "votes": 1285,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 5 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Lucia W. Campriello",
+            "votes": 1197,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 6 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Clare Wool",
+            "votes": 947,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 7 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Polly J. Ericksen",
+            "votes": 1294,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "School Commissioner, Ward 8 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Jacqueline \"Nikki\" O’Toole",
+            "votes": 365,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 1 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Linda A. Sheehey",
+            "votes": 620,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 2 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Julia DiPietro",
+            "votes": 848,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 3 (two-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Deborah Krugipudi",
+            "votes": 588,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 4 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Wendy Rice",
+            "votes": 1372,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 5 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Rachel Fisher",
+            "votes": 1211,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 6 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Leslyn Hall",
+            "votes": 924,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      },
+      {
+        "contest": "Inspector of Election, Ward 7 (three-year term)",
+        "scope": "Burlington only",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Thomas L. Fleury",
+            "votes": 1435,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+          },
+          {
+            "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Question 1: School budget for fiscal year 2027",
+        "summary": "Asked voters to approve $140,807,830 in school spending. The district estimated per pupil education spending of $15,774.58, 6.40% higher than the year before.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 5900,
+        "no": 2879,
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+          },
+          {
+            "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+          }
+        ]
+      },
+      {
+        "title": "Question 2: Increase in police and fire tax rate",
+        "summary": "Asked whether to raise the property tax rate for the police and fire departments by five cents, from a maximum of 10.85 cents to 15.85 cents per $100 of assessed value. The ballot described this as about a 6% increase from the FY26 overall municipal rate.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 6113,
+        "no": 2617,
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+          },
+          {
+            "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+          }
+        ]
+      },
+      {
+        "title": "Question 3: Charter change establishing the Office of Racial Equity, Inclusion, and Belonging",
+        "summary": "Asked whether to write the Office of Racial Equity, Inclusion, and Belonging and its director position into the city charter. The Legislature then approved the change, and the governor signed it on May 26, 2026.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 4959,
+        "no": 3729,
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+          },
+          {
+            "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+          },
+          {
+            "title": "Vermont Legislature — H.956 (Act M-9)",
+            "url": "https://legislature.vermont.gov/bill/status/2026/H.956"
+          }
+        ]
+      },
+      {
+        "title": "Question 4: Compensation for school board members",
+        "summary": "Asked whether to pay school board members $2,000 a year, in quarterly installments of $500.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 5393,
+        "no": 3281,
+        "sources": [
+          {
+            "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+            "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+          },
+          {
+            "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+      },
+      {
+        "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+      },
+      {
+        "title": "City of Burlington — Election Summary Report, March 3, 2026 (unofficial)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11778"
+      },
+      {
+        "title": "City of Burlington — Statement of Votes Cast, March 3, 2026 (unofficial)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11780"
+      },
+      {
+        "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+        "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "City of Burlington general fund budget",
+      "fiscalYear": "FY2027 (July 1, 2026 to June 30, 2027)",
+      "total": 112600000,
+      "summary": "The City Council approved a general fund budget of about $112.6 million on June 15, 2026, by a 10-1 vote. The city said it closed a projected $11 million gap. The municipal tax rate rose from $0.8556 to $0.9097 per $100 of assessed value, which the city estimated at $191 more a year, or 6.3%, on a home valued at $353,000. The amount covers the general fund only.",
+      "sources": [
+        {
+          "title": "City of Burlington — Mayor's FY27 Budget Memo, June 15, 2026",
+          "url": "https://www.burlingtonvt.gov/DocumentCenter/View/12156"
+        },
+        {
+          "title": "Seven Days — Burlington City Council Approves $112.6 Million Budget",
+          "url": "https://www.sevendaysvt.com/news/burlington-city-council-approves-112-6-million-budget/"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Burlington School District budget",
+      "fiscalYear": "FY2027 (2026-27 school year)",
+      "total": 140807830,
+      "summary": "Voters approved the budget on March 3, 2026. It is 4.47% larger than the FY26 budget. Before the vote, the district estimated a 4.7% property tax rate increase, or $266 more on a $370,000 homestead, assuming the state put $75 million toward lowering school taxes. Without that money, it estimated an 8.99% increase.",
+      "sources": [
+        {
+          "title": "Burlington School District — FY27 Budget One-Pager",
+          "url": "https://www.bsdvt.org/wp-content/uploads/2026/01/FY27-Budget-One-Pager-Final.pdf"
+        },
+        {
+          "title": "Burlington School District — FY27 School Budget approved by the board, January 26, 2026",
+          "url": "https://www.bsdvt.org/wp-content/uploads/2026/02/FY27-School-Budget-Budget-Recommendation-20260126-1.pdf"
+        },
+        {
+          "title": "City of Burlington — Declaration of Election Results, Questions, March 3, 2026 (official)",
+          "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11782"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Mayor and City Council",
+    "members": [
+      {
+        "name": "Emma Mulvaney-Stanak",
+        "role": "Mayor",
+        "ward": null,
+        "termEnds": "2027"
+      },
+      {
+        "name": "Carter Neubieser",
+        "role": "City Councilor",
+        "ward": "Ward 1",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Gene Bergman",
+        "role": "City Councilor",
+        "ward": "Ward 2",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Laura Sánchez-Parkinson",
+        "role": "City Councilor",
+        "ward": "Ward 3",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Sarah Carpenter",
+        "role": "City Councilor",
+        "ward": "Ward 4",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Ben Traverse",
+        "role": "City Council President",
+        "ward": "Ward 5",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Becca Brown McKnight",
+        "role": "City Councilor",
+        "ward": "Ward 6",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Evan Litwin",
+        "role": "City Councilor",
+        "ward": "Ward 7",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Marek Broderick",
+        "role": "City Councilor",
+        "ward": "Ward 8",
+        "termEnds": "2028"
+      },
+      {
+        "name": "Melo Grant",
+        "role": "City Councilor",
+        "ward": "Central District (Wards 2 and 3)",
+        "termEnds": "2027"
+      },
+      {
+        "name": "Allie Schachter",
+        "role": "City Councilor",
+        "ward": "East District (Wards 1 and 8)",
+        "termEnds": "2027"
+      },
+      {
+        "name": "Mark Barlow",
+        "role": "City Councilor",
+        "ward": "North District (Wards 4 and 7)",
+        "termEnds": "2027"
+      },
+      {
+        "name": "Ranjit \"Buddy\" Singh",
+        "role": "City Councilor",
+        "ward": "South District (Wards 5 and 6)",
+        "termEnds": "2027"
+      }
+    ],
+    "asOf": "2026-12-10",
+    "sources": [
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 3, 2026 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/11781"
+      },
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 4, 2025 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/8203"
+      },
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 5, 2024 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/413"
+      },
+      {
+        "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+        "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+      },
+      {
+        "title": "Seven Days — Burlington Democrats Officially Nominate Ben Traverse for Mayor",
+        "url": "https://www.sevendaysvt.com/news/burlington-democrats-officially-nominate-ben-traverse-for-mayor/"
+      },
+      {
+        "title": "Seven Days — Burlington Progressives Back Mayor Mulvaney-Stanak for Second Term",
+        "url": "https://www.sevendaysvt.com/news/burlington-progressives-back-mayor-mulvaney-stanak-for-second-term/"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Mayor",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "City Councilor",
+        "ward": "Central District",
+        "termYears": 2
+      },
+      {
+        "office": "City Councilor",
+        "ward": "East District",
+        "termYears": 2
+      },
+      {
+        "office": "City Councilor",
+        "ward": "North District",
+        "termYears": 2
+      },
+      {
+        "office": "City Councilor",
+        "ward": "South District",
+        "termYears": 2
+      },
+      {
+        "office": "School Commissioner",
+        "ward": "Central District",
+        "termYears": 2
+      },
+      {
+        "office": "School Commissioner",
+        "ward": "East District",
+        "termYears": 2
+      },
+      {
+        "office": "School Commissioner",
+        "ward": "North District",
+        "termYears": 2
+      },
+      {
+        "office": "School Commissioner",
+        "ward": "South District",
+        "termYears": 2
+      },
+      {
+        "office": "Ward Clerk",
+        "ward": "Ward 3",
+        "termYears": null
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-14",
+        "event": "Last day to file a petition for a ballot question that is not a charter change (signed by 5% of voters)"
+      },
+      {
+        "date": "2027-01-19",
+        "event": "First public hearing on proposed charter changes, 6:00 p.m., Contois Auditorium, City Hall"
+      },
+      {
+        "date": "2027-01-21",
+        "event": "Second public hearing on proposed charter changes, 6:00 p.m., Contois Auditorium, City Hall"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate petitions due by 5:00 p.m. for mayor, City Council, School Board and ward officers"
+      },
+      {
+        "date": "2027-02-10",
+        "event": "Ballots mailed to all active registered voters by this date"
+      },
+      {
+        "date": "2027-02-26",
+        "event": "Last day to ask for an absentee ballot by mail"
+      },
+      {
+        "date": "2027-03-01",
+        "event": "Clerk's office closes at 1:00 p.m.; ballot drop boxes close at 4:30 p.m."
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Election Day, polls open 7:00 a.m. to 7:00 p.m."
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "Proposed charter change: Non-citizen voter protections",
+        "summary": "Would keep certain voter checklist details confidential, including citizenship status, contact information and birth month and day. Anyone getting a copy of the checklist would have to swear not to use it commercially or knowingly disclose it to a foreign government or, for purposes state law prohibits, to a federal agency."
+      },
+      {
+        "title": "Proposed charter change: Tax classification for second homes and vacant properties",
+        "summary": "Would let the City Council create separate property tax classes for second homes and vacant properties, and set the percentage of market value at which each is assessed. City voters would have to approve."
+      },
+      {
+        "title": "Proposed charter change: Homestead exemption",
+        "summary": "Would exempt up to $50,000 of a homestead's value from non-education property taxes, subject to voter approval. Homes assessed at $350,000 or less would get the full exemption, and it would phase out at $400,000. Tax rates would be adjusted so the city collects the same total."
+      },
+      {
+        "title": "Proposed charter change: Modernizing city government",
+        "summary": "Would update the list of city officials the mayor appoints with City Council approval, and set those appointments on a three-year cycle."
+      },
+      {
+        "title": "Proposed charter change: City Council authority to pledge the credit of the city",
+        "summary": "Would raise the limits on what the City Council can borrow each year without a citywide vote. The general limit would go from $2 million to $5 million in fiscal year 2028 and $10 million in fiscal year 2031. The electric department limit would go from $3 million to $6 million, and a new $6 million limit would cover water, wastewater and stormwater. Voters could still petition for a referendum."
+      },
+      {
+        "title": "Proposed charter change: Stormwater revenue bonds",
+        "summary": "Would add the stormwater system to the water and wastewater systems for which the city can issue bonds repaid from system revenues."
+      }
+    ],
+    "notes": "The six charter changes are proposals the city has scheduled for public hearings, and their wording can change before the ballot is final. Mayor Emma Mulvaney-Stanak (Progressive) and City Council President Ben Traverse (Democratic) have been nominated for mayor by their parties. The candidate filing deadline has not passed.",
+    "sources": [
+      {
+        "title": "City of Burlington — Elections",
+        "url": "https://www.burlingtonvt.gov/986/Elections"
+      },
+      {
+        "title": "City of Burlington — 2027 Annual City Election Calendar",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13090"
+      },
+      {
+        "title": "City of Burlington — Notice of public hearings on proposed charter amendments for March 2, 2027",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/13118"
+      },
+      {
+        "title": "Burlington School District — School Board members",
+        "url": "https://www.bsdvt.org/school-board/members/"
+      },
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 4, 2025 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/8203"
+      },
+      {
+        "title": "City of Burlington — Declaration of Elected Candidates, March 5, 2024 (official)",
+        "url": "https://www.burlingtonvt.gov/DocumentCenter/View/413"
+      },
+      {
+        "title": "City of Burlington — Warning and Notice, 2026 Annual City Meeting (published in Seven Days)",
+        "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/city-of-burlington-warning-notice-2026-annual-city-meeting/"
+      },
+      {
+        "title": "Seven Days — Burlington Democrats Officially Nominate Ben Traverse for Mayor",
+        "url": "https://www.sevendaysvt.com/news/burlington-democrats-officially-nominate-ben-traverse-for-mayor/"
+      },
+      {
+        "title": "Seven Days — Burlington Progressives Back Mayor Mulvaney-Stanak for Second Term",
+        "url": "https://www.sevendaysvt.com/news/burlington-progressives-back-mayor-mulvaney-stanak-for-second-term/"
+      },
+      {
+        "title": "WAMC — Burlington mayor announces reelection campaign",
+        "url": "https://www.wamc.org/news/2026-12-01/burlington-mayor-announces-reelection-campaign"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "State Senate, Chittenden Central: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-10-26",
+      "url": "https://www.youtube.com/watch?v=blDxgOnn5cM"
+    },
+    {
+      "title": "State Senate, Chittenden Southeast: general election forum, part 1",
+      "host": "Town Meeting TV",
+      "date": "2026-09-18",
+      "url": "https://www.youtube.com/watch?v=WALnOBOUCLo"
+    },
+    {
+      "title": "State Senate, Chittenden Southeast: general election forum, part 2",
+      "host": "Town Meeting TV",
+      "date": "2026-10-08",
+      "url": "https://www.youtube.com/watch?v=RpqcotT79LA"
+    },
+    {
+      "title": "State Senate, Chittenden Southeast: League of Women Voters forum",
+      "host": "The League of Women Voters, recorded by Town Meeting TV",
+      "date": "2026-10-01",
+      "url": "https://www.youtube.com/watch?v=Uj-u_QmijX8"
+    },
+    {
+      "title": "State House, Chittenden-13: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-14",
+      "url": "https://www.youtube.com/watch?v=UmTZiTUwNWs"
+    },
+    {
+      "title": "State House, Chittenden-14: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-08",
+      "url": "https://www.youtube.com/watch?v=OFcEZnGy22A"
+    },
+    {
+      "title": "State House, Chittenden-15: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-08",
+      "url": "https://www.youtube.com/watch?v=ZP0IExr6640"
+    },
+    {
+      "title": "State House, Chittenden-16: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-22",
+      "url": "https://www.youtube.com/watch?v=DC6ruG7fdis"
+    },
+    {
+      "title": "State House, Chittenden-17: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-03",
+      "url": "https://www.youtube.com/watch?v=ZQmURaYV6xE"
+    },
+    {
+      "title": "State House, Chittenden-18: general election forum",
+      "host": "Town Meeting TV",
+      "date": "2026-09-10",
+      "url": "https://www.youtube.com/watch?v=d5lgIdcA3Bg"
+    },
+    {
+      "title": "State Senate, Chittenden Central: Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-06",
+      "url": "https://www.youtube.com/watch?v=6iOZSlE3PEQ"
+    },
+    {
+      "title": "State Senate, Chittenden Southeast: Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-01",
+      "url": "https://www.youtube.com/watch?v=7UadvbdvNR4"
+    },
+    {
+      "title": "State House, Chittenden-18: Democratic primary forum",
+      "host": "Town Meeting TV",
+      "date": "2026-06-29",
+      "url": "https://www.youtube.com/watch?v=SAjMfb0qiAg"
+    },
+    {
+      "title": "City Council, Wards 1 and 2: March 2026 forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-04",
+      "url": "https://www.youtube.com/watch?v=qQ-zQH14Dmw"
+    },
+    {
+      "title": "City Council, Wards 3, 4, 5 and 6: March 2026 forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-04",
+      "url": "https://www.youtube.com/watch?v=5T-Kl-34dHw"
+    },
+    {
+      "title": "City Council, Ward 7: March 2026 forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-05",
+      "url": "https://www.youtube.com/watch?v=3c6eTsN_Kh4"
+    },
+    {
+      "title": "City Council, Ward 8: March 2026 forum, part 1",
+      "host": "Town Meeting TV",
+      "date": "2026-02-05",
+      "url": "https://www.youtube.com/watch?v=Mn4jbsWvVUQ"
+    },
+    {
+      "title": "City Council, Ward 8: March 2026 forum, part 2",
+      "host": "Town Meeting TV",
+      "date": "2026-02-18",
+      "url": "https://www.youtube.com/watch?v=R3KNFyZ0VNs"
+    },
+    {
+      "title": "School Commissioner, Wards 1, 4, 5, 6 and 7: March 2026 forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-13",
+      "url": "https://www.youtube.com/watch?v=Rvd9JuEj5RA"
+    }
+  ],
+  "gaps": [
+    "Vote counts for the March 2026 city offices come from the city's unofficial report. The city's official declaration confirms the winners and their percentages, but does not list vote counts.",
+    "In March 2026 no one was elected as Ward 3 clerk, to a three-year inspector of election seat in Ward 3, or to two inspector of election seats in Ward 8. We did not confirm who fills those seats now.",
+    "Andrew Damian Champagne, who is listed among the elected justices of the peace, died on October 27, 2026, according to an obituary in Seven Days. We found no public notice of how that seat will be filled.",
+    "The city has not published a full list of offices on the March 2027 ballot. Other ward clerk and inspector of election seats may also be up.",
+    "The school budget for fiscal year 2028 had not been set when this guide was updated.",
+    "The school tax figures are the district's estimates from before the March 2026 vote. We did not confirm the final school tax rate.",
+    "We found no sample ballots from the March 2026 city election on the city website."
+  ]
+}

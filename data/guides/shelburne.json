@@ -1,0 +1,1201 @@
+{
+  "slug": "shelburne",
+  "name": "Shelburne",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Shelburne is governed by an elected five-member selectboard, which sets the budget, ordinances and tax rates and appoints a town manager. Town Meeting has two parts: an in-person meeting on Monday evening, then ballot voting on Tuesday for officers, the budget and bonds. The town is split between two Vermont House districts, Chittenden-6 and Chittenden-7, and is in the Chittenden Southeast Senate district.",
+    "sources": [
+      {
+        "title": "Town of Shelburne — Selectboard",
+        "url": "https://www.shelburnevt.org/189/Selectboard"
+      },
+      {
+        "title": "Town of Shelburne — Warning, Annual Town Meeting, March 2–3, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/ArchivedAgenda/_03022026-2331"
+      },
+      {
+        "title": "Vermont Legislature — House districts by town",
+        "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.shelburnevt.org/",
+    "elections": "https://www.shelburnevt.org/208/Elections-Voting",
+    "results": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Shelburne Town Center Gymnasium",
+        "address": "5420 Shelburne Road, Shelburne, VT 05482",
+        "districts": [
+          "Chittenden-6",
+          "Chittenden-7"
+        ]
+      }
+    ],
+    "hours": "7:00 a.m. to 7:00 p.m. on Election Day",
+    "dropBox": "A secure drive-up ballot drop box stands outside the north door of the Town Offices, 5420 Shelburne Road. Ballots can also be handed in at the Town Clerk's office during business hours, or at Shelburne Police Dispatch on the ground floor of the same building, which is open 24 hours a day.",
+    "earlyVoting": "Vote early in person at the Town Clerk's office, Monday through Friday, 8:30 a.m. to 5:00 p.m., except holidays. The office closes at 2:00 p.m. the day before every election.",
+    "notes": "Both House districts vote at the same place. The town posts a list of streets by House district on its elections page.",
+    "sources": [
+      {
+        "title": "Town of Shelburne — Elections & Voting",
+        "url": "https://www.shelburnevt.org/208/Elections-Voting"
+      },
+      {
+        "title": "Town of Shelburne — General Election warning 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/DocumentCenter/View/7848/General-Election-Warning-2026"
+      },
+      {
+        "title": "Town of Shelburne — meetings calendar (Town Center address)",
+        "url": "https://www.shelburnevt.org/calendar.aspx?CID=14&month=3&year=2026"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-se-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Southeast",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": false,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Southeast district elects 3 senators, who pass state legislation, approve the state budget, and confirm the Governor's key appointments.",
+        "voteForNote": "This district elects three senators, so you can vote for up to three candidates — from any party, in any combination.",
+        "candidates": [
+          {
+            "name": "Thomas Chittenden",
+            "town": "South Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Thomas Chittenden grew up in South Burlington and previously served on the South Burlington City Council. He was elected to the Vermont Senate representing Chittenden Southeast.",
+            "notablePositions": [
+              "Former South Burlington City Councilor",
+              "Grew up in South Burlington"
+            ],
+            "website": "https://www.thomaschittenden.com"
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "town": "Shelburne",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Kesha Ram Hinsdale has been Senate Majority Leader since January 2025. She served in the Vermont House from 2009 to 2016 and has been in the Senate since 2021. She is the first woman of color to serve in the Vermont Senate.",
+            "notablePositions": [
+              "Senate Majority Leader since January 2025",
+              "First woman of color to serve in the Vermont Senate",
+              "Focus on climate, housing, and racial equity"
+            ],
+            "website": "https://keshaforvermont.com"
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "town": "Williston",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Virginia Lyons is a Vermont State Senator representing the Chittenden Southeast district. She has served in the Senate for multiple terms.",
+            "notablePositions": [
+              "Chittenden Southeast representative"
+            ]
+          },
+          {
+            "name": "Bruce Roy",
+            "town": "Williston",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Retired IBM engineer and Air Force veteran.",
+            "website": "https://www.roy4vt.org"
+          },
+          {
+            "name": "Javen Sears",
+            "town": "South Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "UVM student and South Burlington High School class of 2020 graduate.",
+            "notablePositions": [
+              "Recent SBHS graduate (2020)",
+              "UVM student"
+            ],
+            "website": "https://www.javensears.com"
+          },
+          {
+            "name": "Rohan St Marthe",
+            "town": "Jericho",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Jericho resident. Was the Republican candidate for this Senate district in 2022 and 2024."
+          }
+        ],
+        "notes": "Rohan St Marthe won a Republican nomination as a write-in candidate in the August primary.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-6",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-6",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Kate Lalley",
+            "town": "Shelburne",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Has represented Chittenden-6 since 2023 and has served on the House Transportation Committee. Works as a regional planner for the Lamoille County Planning Commission. Previously served on the Shelburne Selectboard."
+          },
+          {
+            "name": "Deb Mayfield",
+            "town": "Shelburne",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Owns the Country Christmas Loft with her husband and ran the Shelburne Country Store from 2007 to 2022. Has worked in finance and accounting. Has served as a justice of the peace and on the town's board of civil authority."
+          }
+        ],
+        "districtNote": "Covers part of Shelburne, including Shelburne Village and the western side of town. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "noteSources": [
+          {
+            "title": "Shelburne News — Shelburne's House hopefuls share their priorities (October 15, 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-s-house-hopefuls-share-their-priorities/article_9dc66862-3467-433b-81f7-c3401995ae18.html"
+          },
+          {
+            "title": "The Other Paper — Candidates declare for primaries in Chittenden County (2026)",
+            "url": "https://www.vtcng.com/otherpapersbvt/news/local_news/candidates-declare-for-primaries-in-chittenden-county/article_7ffc311f-76e1-4e23-8f33-56a4b2db156c.html"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-7",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-7",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "candidates": [
+          {
+            "name": "Shawn J. Sweeney",
+            "town": "Shelburne",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Has represented Chittenden-7 since 2025. Started a design-build company in Shelburne after an earlier career in film. Previously served on the Shelburne Planning Commission."
+          }
+        ],
+        "districtNote": "Covers the eastern part of Shelburne and all of St. George. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "noteSources": [
+          {
+            "title": "Vermont Legislature — Representative Shawn Sweeney",
+            "url": "https://legislature.vermont.gov/people/single/2026/40407"
+          },
+          {
+            "title": "Vermont Legislature — House districts by town",
+            "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2"
+          }
+        ]
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Nancy E. Baker",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Susan Bowen",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Margaret \"Peggy\" Day",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "William \"Bill\" Deming",
+          "ballotLabel": "Independent",
+          "parties": [
+            "Independent"
+          ]
+        },
+        {
+          "name": "Michael \"Mike\" Donohue",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Susan Holson",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Maria Horn",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "John Kohler",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Joan G. Lenes",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jennifer Leopold",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Janine Loprete",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Sally Martel",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Deborah \"Deb\" Mayfield",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Stephen \"Steve\" Mayfield",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Rebecca Moore",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Judy P. Rosenstreich",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Randolph Rowland",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Lee Suskin",
+          "ballotLabel": "Independent",
+          "parties": [
+            "Independent"
+          ]
+        },
+        {
+          "name": "David W. Webster",
+          "ballotLabel": "Independent",
+          "parties": [
+            "Independent"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [],
+    "sampleBallots": [
+      {
+        "title": "Shelburne sample ballot, Chittenden-6 (PDF)",
+        "url": "https://www.shelburnevt.org/DocumentCenter/View/7847/Sample-Ballot-District-6"
+      },
+      {
+        "title": "Shelburne sample ballot, Chittenden-7 (PDF)",
+        "url": "https://www.shelburnevt.org/DocumentCenter/View/7846/Sample-Ballot-District-7"
+      }
+    ],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Southeast (3 seats)",
+        "scope": "Shelburne only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 3644,
+            "won": null
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 3379,
+            "won": null
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 3318,
+            "won": null
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 1368,
+            "won": null
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 924,
+            "won": null
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 773,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — official General Election results, November 3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official, PDF)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Southeast (3 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 28868,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 26395,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 24883,
+            "won": true
+          },
+          {
+            "name": "Bruce Roy",
+            "votes": 11372,
+            "won": false
+          },
+          {
+            "name": "Javen Sears",
+            "votes": 7735,
+            "won": false
+          },
+          {
+            "name": "Rohan St Marthe",
+            "votes": 6918,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official, PDF)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-6",
+        "scope": "Whole district (all in Shelburne)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Kate Lalley",
+            "votes": 1991,
+            "won": true
+          },
+          {
+            "name": "Deb Mayfield",
+            "votes": 646,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — official General Election results, November 3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official, PDF)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-7",
+        "scope": "Shelburne only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Shawn J. Sweeney",
+            "votes": 1965,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — official General Election results, November 3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official, PDF)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-7",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Shawn J. Sweeney",
+            "votes": 2251,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official, PDF)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Justice of the Peace (15 seats)",
+        "scope": "Shelburne",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Joan G. Lenes",
+            "votes": 3085,
+            "won": true
+          },
+          {
+            "name": "Nancy E. Baker",
+            "votes": 2828,
+            "won": true
+          },
+          {
+            "name": "Jennifer Leopold",
+            "votes": 2711,
+            "won": true
+          },
+          {
+            "name": "Susan Holson",
+            "votes": 2572,
+            "won": true
+          },
+          {
+            "name": "Rebecca Moore",
+            "votes": 2560,
+            "won": true
+          },
+          {
+            "name": "Maria Horn",
+            "votes": 2544,
+            "won": true
+          },
+          {
+            "name": "Randolph Rowland",
+            "votes": 2509,
+            "won": true
+          },
+          {
+            "name": "Judy P. Rosenstreich",
+            "votes": 2502,
+            "won": true
+          },
+          {
+            "name": "David W. Webster",
+            "votes": 1959,
+            "won": true
+          },
+          {
+            "name": "Lee Suskin",
+            "votes": 1907,
+            "won": true
+          },
+          {
+            "name": "William \"Bill\" Deming",
+            "votes": 1690,
+            "won": true
+          },
+          {
+            "name": "Deborah \"Deb\" Mayfield",
+            "votes": 1312,
+            "won": true
+          },
+          {
+            "name": "Michael \"Mike\" Donohue",
+            "votes": 1266,
+            "won": true
+          },
+          {
+            "name": "Susan Bowen",
+            "votes": 1259,
+            "won": true
+          },
+          {
+            "name": "Sally Martel",
+            "votes": 1210,
+            "won": true
+          },
+          {
+            "name": "Margaret \"Peggy\" Day",
+            "votes": 1170,
+            "won": false
+          },
+          {
+            "name": "Stephen \"Steve\" Mayfield",
+            "votes": 1087,
+            "won": false
+          },
+          {
+            "name": "John Kohler",
+            "votes": 1030,
+            "won": false
+          },
+          {
+            "name": "Janine Loprete",
+            "votes": 921,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — official General Election results, November 3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 5120,
+      "registered": 7104,
+      "sources": [
+        {
+          "title": "Town of Shelburne — official General Election results, November 3, 2026 (PDF)",
+          "url": "https://www.shelburnevt.org/DocumentCenter/View/7954/Results-Official-Election-Nov-2026"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Southeast: Democratic primary (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Chittenden",
+            "votes": 9332,
+            "won": true
+          },
+          {
+            "name": "Virginia \"Ginny\" Lyons",
+            "votes": 9160,
+            "won": true
+          },
+          {
+            "name": "Kesha Ram Hinsdale",
+            "votes": 8428,
+            "won": true
+          },
+          {
+            "name": "Elizabeth Ann Hunt",
+            "votes": 6571,
+            "won": false
+          },
+          {
+            "name": "Joanna Grossman",
+            "votes": 5131,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "Town Meeting opened Monday, March 2 at 7:00 p.m. at Shelburne Community School, with a Zoom option, for the floor vote on selectboard pay and a hearing on the ballot items. Officers, the budget and the bond were decided by ballot on Tuesday, March 3, from 7:00 a.m. to 7:00 p.m. at the Town Center Gymnasium.",
+    "turnout": null,
+    "officers": [
+      {
+        "contest": "Selectboard, 2-year term",
+        "scope": "Shelburne",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Matt Wormser",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+          },
+          {
+            "title": "Shelburne News — Uncontested incumbents cover the town meeting ballot in Shelburne (2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/uncontested-incumbents-cover-the-town-meeting-ballot-in-shelburne/article_1a88be06-8134-4d20-b531-f4b643a34485.html"
+          }
+        ]
+      },
+      {
+        "contest": "Selectboard, 3-year term",
+        "scope": "Shelburne",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Andrew Everett",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+          },
+          {
+            "title": "Shelburne News — Uncontested incumbents cover the town meeting ballot in Shelburne (2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/uncontested-incumbents-cover-the-town-meeting-ballot-in-shelburne/article_1a88be06-8134-4d20-b531-f4b643a34485.html"
+          }
+        ]
+      },
+      {
+        "contest": "Champlain Valley School District director, 3-year term",
+        "scope": "Shelburne",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "David Connery",
+            "votes": null,
+            "won": true
+          }
+        ],
+        "sources": [
+          {
+            "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+          },
+          {
+            "title": "Shelburne News — Uncontested incumbents cover the town meeting ballot in Shelburne (2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/uncontested-incumbents-cover-the-town-meeting-ballot-in-shelburne/article_1a88be06-8134-4d20-b531-f4b643a34485.html"
+          }
+        ]
+      },
+      {
+        "contest": "Town moderator, 1-year term",
+        "scope": "Shelburne",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Thomas Little",
+            "votes": null,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — Abstract of Town Meeting, March 2, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_03022026-2996"
+          },
+          {
+            "title": "Shelburne News — Uncontested incumbents cover the town meeting ballot in Shelburne (2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/uncontested-incumbents-cover-the-town-meeting-ballot-in-shelburne/article_1a88be06-8134-4d20-b531-f4b643a34485.html"
+          }
+        ]
+      },
+      {
+        "contest": "Town constable, 2-year term",
+        "scope": "Shelburne",
+        "status": "unofficial",
+        "rows": [
+          {
+            "name": "Robert Lake",
+            "votes": null,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Town of Shelburne — Abstract of Town Meeting, March 2, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_03022026-2996"
+          },
+          {
+            "title": "Shelburne News — Uncontested incumbents cover the town meeting ballot in Shelburne (2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/uncontested-incumbents-cover-the-town-meeting-ballot-in-shelburne/article_1a88be06-8134-4d20-b531-f4b643a34485.html"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Article 1: Selectboard pay",
+        "summary": "Asked whether to keep selectboard pay the same as the year before: $2,000 for the chair and $1,700 for each other member. This was a floor vote at the Monday meeting, not a ballot vote.",
+        "body": "municipal",
+        "outcome": null,
+        "yes": null,
+        "no": null,
+        "sources": [
+          {
+            "title": "Town of Shelburne — Warning, Annual Town Meeting, March 2–3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/ArchivedAgenda/_03022026-2331"
+          },
+          {
+            "title": "Town of Shelburne — Abstract of Town Meeting, March 2, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_03022026-2996"
+          }
+        ]
+      },
+      {
+        "title": "Article 4: Town operating budget",
+        "summary": "Asked voters to adopt a $14,575,945 operating budget for the year starting July 1, 2026, with $10,036,840 of it raised by property taxes.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1285,
+        "no": 418,
+        "sources": [
+          {
+            "title": "Town of Shelburne — Warning, Annual Town Meeting, March 2–3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/ArchivedAgenda/_03022026-2331"
+          },
+          {
+            "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+          }
+        ]
+      },
+      {
+        "title": "Article 5: Capital improvement bond",
+        "summary": "Asked voters to allow up to $1,305,000 in borrowing for a new maintenance building at Davis Park, street paving and sidewalk repairs, rescue station repairs, and a dump truck with sander and plow.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1442,
+        "no": 278,
+        "sources": [
+          {
+            "title": "Town of Shelburne — Warning, Annual Town Meeting, March 2–3, 2026 (PDF)",
+            "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/ArchivedAgenda/_03022026-2331"
+          },
+          {
+            "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+          }
+        ]
+      },
+      {
+        "title": "School Article VII: Champlain Valley School District budget",
+        "summary": "Asked voters in all five district towns to approve $107,860,285 in school spending for 2026-27, or an estimated $15,962 per pupil, up 2.7%. The counts are for the whole district; ballots from the five towns are mixed together and counted as one.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 4085,
+        "no": 2210,
+        "sources": [
+          {
+            "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+            "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+          },
+          {
+            "title": "The Charlotte News — Voting results from Tuesday's voting (March 4, 2026)",
+            "url": "https://www.charlottenewsvt.org/2026/03/04/voting-results-from-tuesdays-voting/"
+          }
+        ]
+      },
+      {
+        "title": "School Article VIII: Use of the fund balance",
+        "summary": "Asked whether to put $1,000,000 of the school district's fund balance toward the 2026-27 budget and hold the remaining $1,612,489 for future budgets. The counts are for the whole district.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 4920,
+        "no": 1337,
+        "sources": [
+          {
+            "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+            "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+          },
+          {
+            "title": "Shelburne News — Champlain Valley budget, bonds pass (March 5, 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/champlain-valley-budget-bonds-pass/article_2c319629-d10d-4872-8a59-f1b44072a5e1.html"
+          }
+        ]
+      },
+      {
+        "title": "School Article IX: Bus and van bond",
+        "summary": "Asked whether to borrow up to $250,000 to buy up to two school buses and two minivans. The counts are for the whole district.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 4342,
+        "no": 1914,
+        "sources": [
+          {
+            "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+            "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+          },
+          {
+            "title": "Shelburne News — Champlain Valley budget, bonds pass (March 5, 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/champlain-valley-budget-bonds-pass/article_2c319629-d10d-4872-8a59-f1b44072a5e1.html"
+          }
+        ]
+      },
+      {
+        "title": "School Article X: School buildings bond",
+        "summary": "Asked whether to borrow up to $13,000,000 for building work at Charlotte Central School, Champlain Valley Union High School, Hinesburg Community School and the Williston schools. The counts are for the whole district.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 4478,
+        "no": 1781,
+        "sources": [
+          {
+            "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+            "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+          },
+          {
+            "title": "Shelburne News — Champlain Valley budget, bonds pass (March 5, 2026)",
+            "url": "https://www.vtcng.com/shelburnenews/news/local_news/champlain-valley-budget-bonds-pass/article_2c319629-d10d-4872-8a59-f1b44072a5e1.html"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Town of Shelburne — Warning, Annual Town Meeting, March 2–3, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/ArchivedAgenda/_03022026-2331"
+      },
+      {
+        "title": "Town of Shelburne — Abstract of Town Meeting, March 2, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_03022026-2996"
+      },
+      {
+        "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+        "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+      },
+      {
+        "title": "Shelburne News — Champlain Valley budget, bonds pass (March 5, 2026)",
+        "url": "https://www.vtcng.com/shelburnenews/news/local_news/champlain-valley-budget-bonds-pass/article_2c319629-d10d-4872-8a59-f1b44072a5e1.html"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "Town of Shelburne general fund operating budget",
+      "fiscalYear": "FY2027 (July 1, 2026 to June 30, 2027)",
+      "total": 14575945,
+      "summary": "Up $649,033 from $13,926,912 the year before, with $10,036,840 to be raised by property taxes. The Annual Report said the town tax bill on a home assessed at $300,000 would rise from $1,647 to $1,740, based on an estimated town rate of $0.5799 per $100. In July the selectboard set the final town rate at $0.5870. The total rate, including schools, is $2.5938 for homesteads and $2.7102 for other property.",
+      "sources": [
+        {
+          "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+          "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+        },
+        {
+          "title": "Town of Shelburne — Fiscal Year 2026-2027 budget (PDF)",
+          "url": "https://www.shelburnevt.org/DocumentCenter/View/7590/Fiscal-Year-2026-2027-Budget"
+        },
+        {
+          "title": "Shelburne Selectboard minutes, July 2, 2026 (PDF)",
+          "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_07022026-3092"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Champlain Valley School District budget",
+      "fiscalYear": "FY2027 (2026-27 school year)",
+      "total": 107860285,
+      "summary": "Covers Charlotte, Hinesburg, Shelburne, St. George and Williston, and is up from $102,724,062 the year before. Before the vote, the district estimated a Shelburne homestead school tax rate of $2.15 per $100, up 14.5%. The town reported a lower final homestead education rate of $2.0061 in July, after the state budget was settled.",
+      "sources": [
+        {
+          "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+          "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+        },
+        {
+          "title": "Shelburne Selectboard agenda, July 2, 2026: tax rates (PDF)",
+          "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Agenda/_07022026-3092"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Shelburne Selectboard",
+    "members": [
+      {
+        "name": "Matt Wormser",
+        "role": "Chair",
+        "ward": null,
+        "termEnds": "2028"
+      },
+      {
+        "name": "Luce Hillman",
+        "role": "Vice Chair",
+        "ward": null,
+        "termEnds": "2027"
+      },
+      {
+        "name": "Michael Ashooh",
+        "role": null,
+        "ward": null,
+        "termEnds": "2028"
+      },
+      {
+        "name": "Andrew Everett",
+        "role": null,
+        "ward": null,
+        "termEnds": "2029"
+      },
+      {
+        "name": "Chunka Mui",
+        "role": null,
+        "ward": null,
+        "termEnds": "2027"
+      }
+    ],
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "title": "Town of Shelburne — Selectboard",
+        "url": "https://www.shelburnevt.org/189/Selectboard"
+      },
+      {
+        "title": "Shelburne Selectboard minutes, March 10, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_03102026-3017"
+      },
+      {
+        "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+        "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+      },
+      {
+        "title": "Shelburne News — Shelburne voters approve millions in spending (March 2026)",
+        "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-voters-approve-millions-in-spending/article_c27b8575-6b5f-491a-b0fd-1dbfc158cb9e.html"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Selectboard (seat held by Luce Hillman)",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "Selectboard (seat held by Chunka Mui)",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Town clerk (held by Diana Vachon)",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Town moderator",
+        "ward": null,
+        "termYears": 1
+      },
+      {
+        "office": "Champlain Valley School District director (seat held by Kate Webb)",
+        "ward": null,
+        "termYears": 3
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-12",
+        "event": "Proposed date for the selectboard's public hearing on the town budget, capital budget and bonds"
+      },
+      {
+        "date": "2027-01-14",
+        "event": "Statewide deadline for voter petitions to put an article on the ballot (signatures from 5% of registered voters)"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Statewide deadline for candidate petitions and consent forms in towns that elect officers by ballot, due to the clerk by 5:00 p.m."
+      },
+      {
+        "date": "2027-02-10",
+        "event": "Local ballots must be available by this date"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Town Meeting Day"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "Town budget for 2027-28",
+        "summary": "The December 15 draft would raise $10,571,841 in property taxes. Staff projected the town tax rate would rise 5.20%, from $0.5876 to $0.6182 per $100, before a town-wide reappraisal changes property values. The draft can still change."
+      },
+      {
+        "title": "Historic buildings bond, up to $20.5 million",
+        "summary": "On December 10 the selectboard agreed to put a $20.5 million bond before voters to renovate the Town Hall, Town Offices and Pierson Building. Staff said grants, incentive loans and donations may lower the cost to taxpayers but are not guaranteed."
+      },
+      {
+        "title": "Capital projects bond, $2.25 million",
+        "summary": "Staff proposed one bond covering paving and sidewalks ($500,000), rebuilding the South Park Drive culvert ($1,100,000) and a highway truck with plow and sander ($250,000), as listed in the December 15 memo. The listed items add up to $1.85 million, not $2.25 million, and the memo does not explain the difference."
+      },
+      {
+        "title": "Champlain Valley School District budget for 2027-28",
+        "summary": "Voters in all five district towns will vote on the school budget. In October the school board set a target of $112,463,000, up 4.3%; the final figure may differ."
+      }
+    ],
+    "notes": "The town had not posted an official warning for the 2027 meeting when this was written, so the ballot questions are plans, not final. The selectboard has also discussed raising the local option tax from 1% to 2%, but it was unclear whether that could be on the ballot in March 2027. The seats listed come from published term end dates.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — 2027 Elections Calendar (PDF)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/town_clerks_local_elections/election_procedure/elections_calendar.pdf"
+      },
+      {
+        "title": "Shelburne Selectboard agenda and staff memo, December 15, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Agenda/_12152026-3196"
+      },
+      {
+        "title": "Shelburne Selectboard minutes, December 10, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Minutes/_12102026-3192"
+      },
+      {
+        "title": "Shelburne Selectboard agenda and staff memo, November 10, 2026 (PDF)",
+        "url": "https://www.shelburnevt.org/AgendaCenter/ViewFile/Agenda/_11102026-3175"
+      },
+      {
+        "title": "The Hinesburg Record — CVSD Holds Annual Budget Forum (October 28, 2026)",
+        "url": "https://www.hinesburgrecord.org/p/cvsd-holds-annual-budget-forum"
+      },
+      {
+        "title": "Town of Shelburne — 238th Annual Report, for the March 2026 Town Meeting (PDF)",
+        "url": "https://www.shelburnevt.org/Archive.aspx?ADID=341"
+      },
+      {
+        "title": "Shelburne News — Shelburne town budget, other ballot items pass (March 6, 2024)",
+        "url": "https://www.vtcng.com/shelburnenews/news/local_news/shelburne-town-budget-other-ballot-items-pass/article_13889f8c-dbee-11ee-a011-4b22289fe0f9.html"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "Chittenden-Southeast Senate candidate forum, part 1",
+      "host": "Town Meeting TV",
+      "date": "2026-09-18",
+      "url": "https://cctv.org/watch-tv/state-senator-chittenden-southeast-district-three-seats-candidate-forum-part-1"
+    },
+    {
+      "title": "Chittenden-Southeast Senate candidate forum",
+      "host": "League of Women Voters, aired by Town Meeting TV",
+      "date": "2026-10-01",
+      "url": "https://cctv.org/watch-tv/the-league-of-women-voters-state-senate-chittenden-southeast-district-candidate-forum"
+    },
+    {
+      "title": "Chittenden-Southeast Senate candidate forum, part 2",
+      "host": "Town Meeting TV",
+      "date": "2026-10-08",
+      "url": "https://cctv.org/watch-tv/state-senator-chittenden-southeast-district-three-seats-candidate-forum-part-2"
+    },
+    {
+      "title": "State Senate, Chittenden-Southeast: Democratic primary candidate forum",
+      "host": "Town Meeting TV",
+      "date": "2026-07-01",
+      "url": "https://www.youtube.com/watch?v=7UadvbdvNR4"
+    }
+  ],
+  "gaps": [
+    "We could not find the town's own results sheet for March 3, 2026. The town budget and bond counts come from the Shelburne News, and we found no vote counts for any of the officers elected that day.",
+    "Thomas Little (moderator) and Robert Lake (constable) were the only candidates listed for their offices in March 2026, but we did not find a source that states they won.",
+    "The town's record of the March 2, 2026 meeting does not say how the floor vote on selectboard pay came out.",
+    "We could not find an exact turnout count for March 3, 2026. The Shelburne News reported that roughly 25% of registered voters took part.",
+    "The school budget and bond counts are for the whole Champlain Valley School District. Ballots from the five towns are counted together, so there is no separate Shelburne count.",
+    "We found district-wide results for the August 2026 Democratic State Senate primary, but not the count for Shelburne alone.",
+    "We found no local Shelburne question on the August 2026 primary ballot, but we did not find a town document that says there was none.",
+    "We could not find a recording of the February 19, 2026 Shelburne candidate forum, or of any forum for the Chittenden-6 or Chittenden-7 House races.",
+    "The school district's website could not be opened with our tools, so school budget figures come from the town's Annual Report and local newspapers.",
+    "The town and the Secretary of State list slightly different numbers of registered voters for November 3, 2026 (7,104 and 7,124). We used the town's official results."
+  ]
+}

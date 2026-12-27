@@ -434,8 +434,7 @@
     "members": 2,
     "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf",
     "towns": [
-      "essex-junction-city",
-      "essex-town"
+      "essex-junction-city"
     ]
   },
   {
@@ -456,7 +455,6 @@
     "members": 1,
     "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-24.pdf",
     "towns": [
-      "essex-junction-city",
       "essex-town"
     ]
   },

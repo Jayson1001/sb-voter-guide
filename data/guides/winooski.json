@@ -1,0 +1,1662 @@
+{
+  "slug": "winooski",
+  "name": "Winooski",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Winooski is governed by a mayor and four city councilors, who set policy and appoint a city manager to run day-to-day operations. There are no wards: councilors are elected citywide, and the whole city votes at one polling place. Local offices, budgets and other questions are decided by ballot each March on Town Meeting Day, and all legal residents, regardless of citizenship status, may vote in city and school elections.",
+    "sources": [
+      {
+        "title": "City of Winooski — City Council",
+        "url": "https://www.winooskivt.gov/1473/City-Council"
+      },
+      {
+        "title": "City of Winooski — Voting and Elections",
+        "url": "https://www.winooskivt.gov/283/Voting-and-Elections"
+      },
+      {
+        "title": "Winooski city charter (24 V.S.A. Appendix, chapter 19)",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/24APPENDIX/019"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://www.winooskivt.gov/",
+    "elections": "https://www.winooskivt.gov/283/Voting-and-Elections",
+    "results": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Winooski Senior Center",
+        "address": "123 Barlow Street, Winooski",
+        "districts": [
+          "Chittenden-21"
+        ]
+      }
+    ],
+    "hours": "7:00 AM - 7:00 PM",
+    "dropBox": "An after-hours drop box is near the entrance to the City Clerk's Office at City Hall, 27 West Allen Street.",
+    "earlyVoting": "Early and absentee ballots are handled by the City Clerk's Office at City Hall, 27 West Allen Street, Monday to Friday, 8 AM - 4 PM. You can also request a ballot at vote.vermont.gov.",
+    "notes": "All legal residents, regardless of citizenship status, may vote in Winooski city and school elections. Only U.S. citizens may vote in state and federal elections. There is no deadline to register: you can register up to and including Election Day.",
+    "sources": [
+      {
+        "title": "City of Winooski — Voting and Elections",
+        "url": "https://www.winooskivt.gov/283/Voting-and-Elections"
+      },
+      {
+        "title": "City of Winooski — 2026 General Election Information",
+        "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=2081"
+      },
+      {
+        "title": "City of Winooski — 2026 Statewide Primary Election Info",
+        "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=2034"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "chittenden-central-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Central",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Central district elects 3 senators.",
+        "voteForNote": "This district elects three senators, so voters could choose up to three candidates.",
+        "candidates": [
+          {
+            "name": "Nikhil Goyal",
+            "town": "Burlington",
+            "ballotLabel": "Dem/Prog",
+            "parties": [
+              "Democrat",
+              "Progressive"
+            ],
+            "bio": "Nikhil Goyal told Vermont Public he is an adjunct assistant professor of sociology at the University of Vermont. He listed earlier work as senior policy advisor on education to U.S. Sen. Bernie Sanders.",
+            "website": "https://www.nikhilgoyal.com"
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Martine Larocque Gulick has been in the Vermont Senate since 2023. She taught high school for 30 years and spent eight years on the Burlington School Board.",
+            "website": "https://martinelarocquegulick.com"
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Louie Manno told Vermont Public he is a broadcaster, former business owner, voice actor, writer and producer."
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "town": "Essex Town",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Tanya Vyhovsky has been in the Vermont Senate since 2023 and was in the Vermont House from 2021 to 2023. She is a licensed clinical social worker with a counseling practice in Essex.",
+            "website": "https://tanyaforvt.com"
+          }
+        ],
+        "notes": "Sen. Philip Baruth, who held one of the three seats, did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          },
+          {
+            "title": "Vermont Legislature — Senator Martine Larocque Gulick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37408"
+          },
+          {
+            "title": "Vermont Legislature — Senator Tanya Vyhovsky",
+            "url": "https://legislature.vermont.gov/people/single/2026/37410"
+          },
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ],
+        "districtNote": "Covers all of Winooski and also includes voters in other communities, among them Burlington, Colchester and Essex."
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-21",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-21",
+        "districtNote": "Covers all of Winooski and no other town.",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "voteForNote": "This district elects two representatives, so you can vote for up to two candidates.",
+        "candidates": [
+          {
+            "name": "Daisy Berbeco",
+            "town": "Winooski",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Incumbent state representative who serves on the House Health Care Committee. Her legislative biography says she was previously the senior advisor for mental health policy at the Vermont Department of Mental Health.",
+            "notablePositions": [
+              "Says she supports moving toward universal, affordable health care",
+              "Says she supports stronger renter protections and shared-equity paths to home ownership"
+            ],
+            "website": "https://www.daisyforwinooski.com"
+          },
+          {
+            "name": "Matt Gile",
+            "town": "Winooski",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "School librarian who says he has worked for the Winooski School District for ten years. His state voter guide statement says he grew up in Colchester and is a former president of the Winooski Education Association.",
+            "notablePositions": [
+              "Says the state can address housing affordability and the cost of health care",
+              "Says the state can address immigration enforcement"
+            ]
+          }
+        ],
+        "notes": "Two candidates were on the ballot for two seats, so the race was uncontested.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          }
+        ]
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Bridget Ahrens",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Steven Berbeco",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Emily Bowers",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Arica Bronz",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Katherine \"Deac\" Decarreau",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Matt Gile",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Diana Gonzalez",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Dillon Hamil",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Felipe Hoyos",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Aurora Hurd",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Stewart Ledbetter",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Katie Livermore",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Kristine Lott",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Kevin McGreal",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Robert Millar",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Bryn Oakleaf",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Michael O'Brien",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Parker Silver",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Al Turkos",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "David Wilcox",
+          "ballotLabel": "Progressive",
+          "parties": [
+            "Progressive"
+          ]
+        },
+        {
+          "name": "Thea Wurzburg",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [],
+    "sampleBallots": [
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — English (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11936/2026-General-Election-Sample-Ballot"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Arabic (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11953/273-WINOOSKI-SAMPLE_ARA"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Burmese (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11954/273-WINOOSKI-SAMPLE_BUR"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — French (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11955/273-WINOOSKI-SAMPLE_FRE"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Nepali (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11956/273-WINOOSKI-SAMPLE_NEP"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Somali (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11957/273-WINOOSKI-SAMPLE_SOM"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Spanish (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11958/273-WINOOSKI-SAMPLE_SPA"
+      },
+      {
+        "title": "Winooski sample ballot, November 3, 2026 — Swahili (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/11959/273-WINOOSKI-SAMPLE_SWA"
+      }
+    ],
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central (three seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 18258,
+            "won": true
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 16850,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 14776,
+            "won": true
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 5725,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (three seats)",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 2167,
+            "won": null
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 2120,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 1870,
+            "won": null
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 520,
+            "won": null
+          },
+          {
+            "name": "Write-ins",
+            "votes": 24,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-21 (two seats)",
+        "scope": "Whole district (Winooski is the entire district)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Daisy Berbeco",
+            "votes": 2347,
+            "won": true
+          },
+          {
+            "name": "Matt Gile",
+            "votes": 2095,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 60,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          },
+          {
+            "title": "WCAX — 2026 general election results",
+            "url": "https://www.wcax.com/politics/election-results/"
+          },
+          {
+            "title": "Vermont Legislature — House districts by town",
+            "url": "https://legislature.vermont.gov/reports-and-research/research/reapportionment/2022-house-of-representatives-reapportionment/districts-by-town-2"
+          }
+        ]
+      },
+      {
+        "contest": "Justice of the Peace (fifteen seats)",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Al Turkos",
+            "votes": 1397,
+            "won": true
+          },
+          {
+            "name": "Kristine Lott",
+            "votes": 1382,
+            "won": true
+          },
+          {
+            "name": "Katherine \"Deac\" Decarreau",
+            "votes": 1360,
+            "won": true
+          },
+          {
+            "name": "Matt Gile",
+            "votes": 1346,
+            "won": true
+          },
+          {
+            "name": "Emily Bowers",
+            "votes": 1342,
+            "won": true
+          },
+          {
+            "name": "Steven Berbeco",
+            "votes": 1259,
+            "won": true
+          },
+          {
+            "name": "Bryn Oakleaf",
+            "votes": 1233,
+            "won": true
+          },
+          {
+            "name": "Stewart Ledbetter",
+            "votes": 1209,
+            "won": true
+          },
+          {
+            "name": "Bridget Ahrens",
+            "votes": 1168,
+            "won": true
+          },
+          {
+            "name": "Thea Wurzburg",
+            "votes": 1156,
+            "won": true
+          },
+          {
+            "name": "Diana Gonzalez",
+            "votes": 1129,
+            "won": true
+          },
+          {
+            "name": "Michael O'Brien",
+            "votes": 1116,
+            "won": true
+          },
+          {
+            "name": "Aurora Hurd",
+            "votes": 1065,
+            "won": true
+          },
+          {
+            "name": "Felipe Hoyos",
+            "votes": 1046,
+            "won": true
+          },
+          {
+            "name": "Katie Livermore",
+            "votes": 957,
+            "won": true
+          },
+          {
+            "name": "Arica Bronz",
+            "votes": 944,
+            "won": false
+          },
+          {
+            "name": "Robert Millar",
+            "votes": 816,
+            "won": false
+          },
+          {
+            "name": "David Wilcox",
+            "votes": 746,
+            "won": false
+          },
+          {
+            "name": "Parker Silver",
+            "votes": 664,
+            "won": false
+          },
+          {
+            "name": "Dillon Hamil",
+            "votes": 646,
+            "won": false
+          },
+          {
+            "name": "Kevin McGreal",
+            "votes": 569,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "U.S. Representative",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Becca Balint",
+            "votes": 2498,
+            "won": null
+          },
+          {
+            "name": "Gerald Malloy",
+            "votes": 361,
+            "won": null
+          },
+          {
+            "name": "Suzanne \"Suz\" Seymour",
+            "votes": 51,
+            "won": null
+          },
+          {
+            "name": "Phoenix K. Altair",
+            "votes": 30,
+            "won": null
+          },
+          {
+            "name": "Adam Ortiz",
+            "votes": 23,
+            "won": null
+          },
+          {
+            "name": "Ryan P. Walton",
+            "votes": 15,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Governor",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Amanda Janoo",
+            "votes": 2175,
+            "won": null
+          },
+          {
+            "name": "Phil Scott",
+            "votes": 798,
+            "won": null
+          },
+          {
+            "name": "June Goodband",
+            "votes": 16,
+            "won": null
+          },
+          {
+            "name": "Brian Judd",
+            "votes": 11,
+            "won": null
+          },
+          {
+            "name": "Dean Roy",
+            "votes": 7,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Lieutenant Governor",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Molly Gray",
+            "votes": 2428,
+            "won": null
+          },
+          {
+            "name": "John S. Rodgers",
+            "votes": 510,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "State Treasurer",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Mike Pieciak",
+            "votes": 2336,
+            "won": null
+          },
+          {
+            "name": "Lynn LaFleur",
+            "votes": 334,
+            "won": null
+          },
+          {
+            "name": "Zachary Hampl",
+            "votes": 237,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Secretary of State",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Sarah Copeland Hanzas",
+            "votes": 2027,
+            "won": null
+          },
+          {
+            "name": "Rachel Shaw",
+            "votes": 476,
+            "won": null
+          },
+          {
+            "name": "H. Brooke Paige",
+            "votes": 345,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Auditor of Accounts",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Tim Ashe",
+            "votes": 2560,
+            "won": null
+          },
+          {
+            "name": "Ivar Kronick",
+            "votes": 339,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Attorney General",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Charity R. Clark",
+            "votes": 2467,
+            "won": null
+          },
+          {
+            "name": "Edwin Howell Kemon",
+            "votes": 385,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "State's Attorney",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Sarah George",
+            "votes": 2187,
+            "won": null
+          },
+          {
+            "name": "Jace Laquerre",
+            "votes": 633,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "High Bailiff",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Amy Payne",
+            "votes": 2015,
+            "won": null
+          },
+          {
+            "name": "Paul McManus",
+            "votes": 449,
+            "won": null
+          },
+          {
+            "name": "Sean Miller",
+            "votes": 233,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Proposal 3: right to collectively bargain",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Yes",
+            "votes": 2532,
+            "won": null
+          },
+          {
+            "name": "No",
+            "votes": 328,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      },
+      {
+        "contest": "Proposal 4: equality of rights",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Yes",
+            "votes": 2597,
+            "won": null
+          },
+          {
+            "name": "No",
+            "votes": 273,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 3038,
+      "registered": 6087,
+      "sources": [
+        {
+          "title": "City of Winooski — Official Return of Votes, 2026 General Election (PDF)",
+          "url": "https://www.winooskivt.gov/DocumentCenter/View/12002/Winooski-Official-2026-General-Election-Results"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "State House, Chittenden-21 — Democratic primary (two nominations)",
+        "scope": "Whole district (Winooski is the entire district)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Matt Gile",
+            "votes": 845,
+            "won": true
+          },
+          {
+            "name": "Daisy Berbeco",
+            "votes": 711,
+            "won": true
+          },
+          {
+            "name": "Al Turkos",
+            "votes": 649,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          },
+          {
+            "title": "City of Winooski — Official Return of Votes, August 11, 2026 primary (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/11625/ORV-81126-a"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central — Democratic primary (three nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 6598,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 6256,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 5830,
+            "won": true
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 5157,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central — Democratic primary (three nominations)",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 895,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 776,
+            "won": null
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 706,
+            "won": null
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 562,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, August 11, 2026 primary (PDF)",
+            "url": "https://www.winooskivt.gov/DocumentCenter/View/11625/ORV-81126-a"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "Voting by ballot from 7 AM to 7 PM at the Winooski Senior Center. An informational meeting was held the evening before, March 2, at 6 PM at the school district's Performing Arts Center, where the school district also took up three articles in person.",
+    "turnout": {
+      "ballotsCast": 901,
+      "registered": 5933
+    },
+    "officers": [
+      {
+        "contest": "Mayor (one year left in a three-year term)",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Thomas Renner",
+            "votes": 780,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 16,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "City Council, two-year term (two seats)",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Elsie Goodrich",
+            "votes": 727,
+            "won": true
+          },
+          {
+            "name": "Eli Ogilvie",
+            "votes": 651,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 23,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "City Council, one year left in a two-year term",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Al Turkos",
+            "votes": 722,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 11,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "School Trustee, three-year term",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nicole Mace",
+            "votes": 741,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 8,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "School Trustee, two-year term",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Elom Essiba",
+            "votes": 716,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 14,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "School Trustee, one year left in a three-year term",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Katie Livermore",
+            "votes": 705,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 7,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      },
+      {
+        "contest": "School Treasurer, three-year term",
+        "scope": "Winooski only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Allyssa Ravelin",
+            "votes": 741,
+            "won": true
+          },
+          {
+            "name": "Write-ins",
+            "votes": 7,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "City budget (FY2027)",
+        "summary": "Approve a city budget of $11,908,042.54 for the year starting July 1, 2026, with $9,319,065.79 of it raised from property taxes.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 662,
+        "no": 221,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+          }
+        ]
+      },
+      {
+        "title": "Accepting money from other sources",
+        "summary": "Let the City Council apply for, accept and spend money from sources other than property taxes, on top of the approved budget. The ballot said approval would not affect property taxes.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 816,
+        "no": 74,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+          }
+        ]
+      },
+      {
+        "title": "Cascade Parking Garage elevator bond",
+        "summary": "Borrow up to $580,000 to repair, replace and upgrade the Cascade Parking Garage elevator. The city said it intends to repay part of it from parking fees.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 678,
+        "no": 213,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+          }
+        ]
+      },
+      {
+        "title": "East Spring Street sidewalk bond",
+        "summary": "Borrow up to $500,000 to design and build a sidewalk on a portion of East Spring Street. Any state or federal grants would reduce the amount borrowed.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 768,
+        "no": 125,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+          }
+        ]
+      },
+      {
+        "title": "City Hall and Police Department bond",
+        "summary": "Borrow up to $950,000 for repairs and upgrades to City Hall and the Police Department. Any state or federal grants would reduce the amount borrowed.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 654,
+        "no": 237,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+            "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+          }
+        ]
+      },
+      {
+        "title": "Buying 2 Normand Street for the schools",
+        "summary": "Let the School Board use up to $380,000 of the prior year's surplus to buy the property next to the school campus at 2 Normand Street. The district said the purchase would not affect property tax rates.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 655,
+        "no": 235,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Winooski School District — Warning for March 2 and 3, 2026 (PDF)",
+            "url": "https://www.wsdvt.org/wp-content/uploads/2026/01/FY27-Signed-Ballot-Warning.pdf"
+          },
+          {
+            "title": "Winooski School District — FY27 budget flyer (PDF)",
+            "url": "https://www.wsdvt.org/wp-content/uploads/2026/01/FY-27-Budget-Flyer-flat.pdf"
+          }
+        ]
+      },
+      {
+        "title": "School budget (FY2027)",
+        "summary": "Approve school spending of $34,818,909. The district estimated this would mean $14,899 in education spending per pupil, 2.4% lower than the year before.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 696,
+        "no": 198,
+        "sources": [
+          {
+            "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+            "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+          },
+          {
+            "title": "City of Winooski — 2026 Town Meeting Day results post",
+            "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+          },
+          {
+            "title": "Winooski School District — Warning for March 2 and 3, 2026 (PDF)",
+            "url": "https://www.wsdvt.org/wp-content/uploads/2026/01/FY27-Signed-Ballot-Warning.pdf"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+        "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+      },
+      {
+        "title": "City of Winooski — 2026 Town Meeting Day results post",
+        "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=1968"
+      },
+      {
+        "title": "Warning of the 103rd Annual Winooski City Meeting (published in Seven Days)",
+        "url": "https://www.sevendaysvt.com/legal-notices/publicmeetings/warning-of-the-103rd-annual-winooski-city-meeting-3/"
+      },
+      {
+        "title": "Winooski School District — Warning for March 2 and 3, 2026 (PDF)",
+        "url": "https://www.wsdvt.org/wp-content/uploads/2026/01/FY27-Signed-Ballot-Warning.pdf"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "City of Winooski General Fund",
+      "fiscalYear": "FY2027 (July 1, 2026 - June 30, 2027)",
+      "total": 11908042.54,
+      "summary": "Pays for police, fire, public works, community services, administration and capital projects, with $9,319,065.79 to be raised from property taxes. Before the vote, the city projected a 7.92% increase in the city tax rate, about $256 a year on a home assessed at $413,100. The city now lists the 2026-27 city rate as $0.8321, compared with $0.7836 the year before.",
+      "sources": [
+        {
+          "title": "City of Winooski — 103rd Annual Report (PDF)",
+          "url": "https://www.winooskivt.gov/DocumentCenter/View/10733/103rd-Annual-Report"
+        },
+        {
+          "title": "City of Winooski — FY27 budget presentation, January 2026 (PDF)",
+          "url": "https://www.winooskivt.gov/DocumentCenter/View/10666/FY27-Mayors-Presentation"
+        },
+        {
+          "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+          "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+        },
+        {
+          "title": "City of Winooski — Tax Rates",
+          "url": "https://winooskivt.gov/1585/Tax-Rates"
+        },
+        {
+          "title": "City of Winooski — Previous City and Education Tax Rates (PDF)",
+          "url": "https://winooskivt.gov/DocumentCenter/View/8981/Previous-City-and-Education-Tax-Rates"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Winooski School District",
+      "fiscalYear": "FY2027 (July 1, 2026 - June 30, 2027)",
+      "total": 34818909,
+      "summary": "A 4.6% increase over the prior year's $33,289,732. Before the vote, the district projected that homeowners' education property taxes would fall by about 1%, because the number of students it is credited with under the state formula rose. The city lists the 2026-27 education tax rates as $1.1990 for homesteads and $1.1563 for other property.",
+      "sources": [
+        {
+          "title": "Winooski School District — FY27 budget flyer (PDF)",
+          "url": "https://www.wsdvt.org/wp-content/uploads/2026/01/FY-27-Budget-Flyer-flat.pdf"
+        },
+        {
+          "title": "City of Winooski — Official Return of Votes, March 3, 2026 annual city and school election (PDF)",
+          "url": "https://winooskivt.gov/DocumentCenter/View/10778/ORV-3326-Final"
+        },
+        {
+          "title": "City of Winooski — Tax Rates",
+          "url": "https://winooskivt.gov/1585/Tax-Rates"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Winooski City Council",
+    "members": [
+      {
+        "name": "Thomas Renner",
+        "role": "Mayor",
+        "ward": null,
+        "termEnds": "2027-03-02"
+      },
+      {
+        "name": "Bryn Oakleaf",
+        "role": "Deputy Mayor",
+        "ward": null,
+        "termEnds": "2027-03-02"
+      },
+      {
+        "name": "Elsie Goodrich",
+        "role": "Councilor",
+        "ward": null,
+        "termEnds": "2028-03-07"
+      },
+      {
+        "name": "Eli Ogilvie",
+        "role": "Councilor",
+        "ward": null,
+        "termEnds": "2028-03-07"
+      },
+      {
+        "name": "Al Turkos",
+        "role": "Councilor",
+        "ward": null,
+        "termEnds": "2027-03-02"
+      }
+    ],
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "title": "City of Winooski — City Council",
+        "url": "https://www.winooskivt.gov/1473/City-Council"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Mayor",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "City Councilor",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "City Councilor",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "School Trustee",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "School Trustee",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "Champlain Water District Commissioner",
+        "ward": null,
+        "termYears": 3
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-04",
+        "event": "City budget meeting: community services (6 PM, City Hall)"
+      },
+      {
+        "date": "2027-01-11",
+        "event": "City budget meeting: public safety (6 PM, City Hall)"
+      },
+      {
+        "date": "2027-01-19",
+        "event": "City Council discusses the overall budget (6 PM, City Hall)"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate petitions and consent forms due by 5 PM at the City Clerk's Office"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "City Council public hearing and final vote on the budget going to voters (6 PM, City Hall)"
+      },
+      {
+        "date": "2027-02-17",
+        "event": "Community Winter Supper with city and school budget information (5 PM, Winooski School District)"
+      },
+      {
+        "date": "2027-03-01",
+        "event": "Town Meeting Day informational presentation (6 PM, school district Performing Arts Center)"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Town Meeting Day election (7 AM - 7 PM, Winooski Senior Center)"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "City budget (FY2028)",
+        "summary": "Voters will decide on a city budget for the year starting July 1, 2027. The city manager's proposal projects a 12.03% increase in the city tax rate, but the City Council has not yet adopted a final version."
+      },
+      {
+        "title": "School budget (FY2028)",
+        "summary": "Voters will decide on a school budget for the year starting July 1, 2027. The district had not posted a final amount when this guide was updated."
+      }
+    ],
+    "notes": "Candidates for local office need a petition with at least 30 signatures and a consent form. Any legal resident, regardless of citizenship status, can run for local office and vote on city and school items.",
+    "sources": [
+      {
+        "title": "City of Winooski — Running for Local Office, Town Meeting Day 2027",
+        "url": "https://www.winooskivt.gov/CivicAlerts.aspx?AID=2122"
+      },
+      {
+        "title": "City of Winooski — Fiscal Year 2028 Budget",
+        "url": "https://www.winooskivt.gov/1437/Fiscal-Year-2028-Budget"
+      },
+      {
+        "title": "City of Winooski — City Manager's Proposed FY28 Budget overview (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/12044/Overview"
+      },
+      {
+        "title": "City of Winooski — FY28 budget calendar (PDF)",
+        "url": "https://www.winooskivt.gov/DocumentCenter/View/12041/Get-Involved"
+      },
+      {
+        "title": "Winooski School District — Budget Information",
+        "url": "https://www.wsdvt.org/school-board/budget/"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "Winooski Budget and Ballot Items Presentation (March 2026 election)",
+      "host": "Town Meeting TV",
+      "date": "2026-01-29",
+      "url": "https://www.youtube.com/watch?v=TB6ZBFRNPCY"
+    },
+    {
+      "title": "Winooski Mayor Candidate Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-02-04",
+      "url": "https://www.youtube.com/watch?v=N6Qc0Zt0AHA"
+    },
+    {
+      "title": "Winooski City Council Candidate Forum (three seats, uncontested)",
+      "host": "Town Meeting TV",
+      "date": "2026-02-16",
+      "url": "https://www.youtube.com/watch?v=etbRs_eBY90"
+    },
+    {
+      "title": "Winooski School Board Candidate Forum (three seats, uncontested)",
+      "host": "Town Meeting TV",
+      "date": "2026-02-17",
+      "url": "https://www.youtube.com/watch?v=i4Aq18Dul2w"
+    },
+    {
+      "title": "Chittenden Central State Senate Democratic Primary Forum in Winooski",
+      "host": "Vermont Conservation Voters (recorded by Town Meeting TV)",
+      "date": "2026-06-25",
+      "url": "https://www.youtube.com/watch?v=3kcfby_eSc4"
+    },
+    {
+      "title": "State House Chittenden-21 (Winooski) Democratic Primary Forum",
+      "host": "Town Meeting TV",
+      "date": "2026-06-26",
+      "url": "https://www.youtube.com/watch?v=2ruwSs6v4CM"
+    },
+    {
+      "title": "Chittenden Central State Senate General Election Forum (three seats)",
+      "host": "Town Meeting TV",
+      "date": "2026-10-26",
+      "url": "https://www.youtube.com/watch?v=blDxgOnn5cM"
+    },
+    {
+      "title": "State House Chittenden-21 (Winooski) General Election Forum (two seats, uncontested)",
+      "host": "Town Meeting TV",
+      "date": null,
+      "url": "https://cctv.org/watch-tv/state-representative-chittenden-21-winooski-two-seats-uncontested-candidate-forum"
+    }
+  ],
+  "gaps": [
+    "We could not find what was decided on the three school district articles taken up in person on March 2, 2026: electing a moderator and clerk, accepting the annual report, and allowing groups to use school buildings.",
+    "We could not confirm the date of the general election forum for the Winooski State House seats, because the host's website blocks automated visits.",
+    "Winooski has not yet published the full ballot for March 2, 2027, or the date early voting for it begins."
+  ]
+}

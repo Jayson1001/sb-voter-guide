@@ -28,4 +28,12 @@ export const MY_VOTER_PAGE = {
 /** Towns with a researched, full local guide on this site. */
 export const TOWN_GUIDES: Record<string, { href: string; label: string }> = {
   "south-burlington": { href: "/south-burlington", label: "South Burlington's full voter guide" },
+  // These seven are built from data/guides/<slug>.json by app/[town].
+  "burlington": { href: "/burlington", label: "Burlington's full voter guide" },
+  "winooski": { href: "/winooski", label: "Winooski's full voter guide" },
+  "williston": { href: "/williston", label: "Williston's full voter guide" },
+  "colchester": { href: "/colchester", label: "Colchester's full voter guide" },
+  "shelburne": { href: "/shelburne", label: "Shelburne's full voter guide" },
+  "essex-town": { href: "/essex-town", label: "Essex Town's full voter guide" },
+  "essex-junction-city": { href: "/essex-junction-city", label: "Essex Junction City's full voter guide" },
 };

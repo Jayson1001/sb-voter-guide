@@ -21,10 +21,12 @@
     "blurb": "Vermont's one seat in the U.S. House — we're a small state, so we get exactly one. Votes on federal laws, taxes, and spending in Washington. Two-year term."
   },
   "Vermont State Senate": {
-    "blurb": "One of 30 members of Vermont's upper legislative chamber. Writes and votes on state laws and sets the state budget and taxes. South Burlington sits in the Chittenden-Southeast district, which elects three senators."
+    "blurb": "One of 30 members of Vermont's upper legislative chamber. Writes and votes on state laws and sets the state budget and taxes. South Burlington sits in the Chittenden-Southeast district, which elects three senators.",
+    "townBlurb": "One of 30 members of Vermont's upper legislative chamber. Writes and votes on state laws and sets the state budget and taxes."
   },
   "Vermont House of Representatives": {
     "blurb": "One of 150 members of the Vermont House. Same lawmaking job as a senator, just a smaller district — your rep represents only your slice of South Burlington.",
+    "townBlurb": "One of 150 members of the Vermont House. Same lawmaking job as a senator, just a smaller district.",
     "link": {
       "label": "Find your House district",
       "href": "https://mvp.vermont.gov/"
@@ -34,7 +36,8 @@
     "blurb": "The county's chief prosecutor. Decides which criminal cases to bring in Chittenden County and prosecutes them."
   },
   "Sheriff": {
-    "blurb": "Runs the county sheriff's department: serving civil paperwork, transporting prisoners, court security, and police coverage for towns that contract for it. (South Burlington has its own police department, so the sheriff isn't your everyday cops.)"
+    "blurb": "Runs the county sheriff's department: serving civil paperwork, transporting prisoners, court security, and police coverage for towns that contract for it. (South Burlington has its own police department, so the sheriff isn't your everyday cops.)",
+    "townBlurb": "Runs the county sheriff's department: serving civil paperwork, transporting prisoners, court security, and police coverage for towns that contract for it."
   },
   "High Bailiff": {
     "blurb": "The person whose main job is to arrest the sheriff, if it ever comes to that. Yes, really — Vermont keeps the position around mostly as a constitutional backstop."
@@ -47,6 +50,7 @@
   },
   "Justice of the Peace": {
     "blurb": "A local office elected town by town, every two years. Towns South Burlington's size can elect up to 15, and the new terms start February 1. The title sounds like a courtroom drama; the actual job description is laid out in the Secretary of State's Justice of the Peace guide, which is worth a skim before you fill in fifteen bubbles.",
+    "townBlurb": "A local office elected town by town, every two years, with new terms starting February 1. The Secretary of State's Justice of the Peace guide lays out what the job involves.",
     "link": {
       "label": "Vermont Secretary of State — Justice of the Peace Guide (PDF)",
       "href": "https://outside.vermont.gov/dept/sos/Elections_Division/town_clerks_local_elections/vermont_justice_peace_guide.pdf"

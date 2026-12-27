@@ -122,7 +122,18 @@ export function CandidateCard({ c }: { c: GeneralCandidate }) {
   );
 }
 
-export default function GeneralRaceCard({ race }: { race: GeneralRace }) {
+// `otherTown` is set by the guides for towns other than South Burlington: it
+// swaps in town-neutral office text and shows a race's sources even when it has
+// no note. `watch={false}` hides recordings when the page lists them itself.
+export default function GeneralRaceCard({
+  race,
+  otherTown = false,
+  watch = true,
+}: {
+  race: GeneralRace;
+  otherTown?: boolean;
+  watch?: boolean;
+}) {
   const voteFor = numberWords[race.voteFor] ?? String(race.voteFor);
   return (
     <div className={`bg-white rounded-2xl shadow-soft overflow-hidden border-2 ${race.openSeat ? "border-terracotta-200" : "border-transparent"}`}>
@@ -153,7 +164,7 @@ export default function GeneralRaceCard({ race }: { race: GeneralRace }) {
           <p className="text-warmgray-600 text-sm leading-relaxed mb-4 border-l-2 border-terracotta-200 pl-3">{race.description}</p>
         ) : (
           <div className="mb-4">
-            <OfficeExplainer office={race.office} />
+            <OfficeExplainer office={race.office} otherTown={otherTown} />
           </div>
         )}
 
@@ -168,9 +179,9 @@ export default function GeneralRaceCard({ race }: { race: GeneralRace }) {
           ))}
         </ul>
 
-        <WatchLinks id={race.id} />
+        {watch && <WatchLinks id={race.id} />}
 
-        {race.notes && (
+        {(race.notes || (otherTown && !!race.noteSources?.length)) && (
           <p className="text-xs text-warmgray-600 italic border-t border-warmgray-100 pt-3 mt-1">
             {race.notes}
             {race.noteSources && race.noteSources.length > 0 && (

@@ -46,11 +46,6 @@
         "id": "Chittenden-23",
         "members": 2,
         "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-23.pdf"
-      },
-      {
-        "id": "Chittenden-24",
-        "members": 1,
-        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-24.pdf"
       }
     ],
     "sources": [
@@ -68,17 +63,12 @@
     ]
   },
   "senate": {
-    "split": true,
+    "split": false,
     "districts": [
       {
         "id": "Chittenden-Central",
         "members": 3,
         "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-Central.pdf"
-      },
-      {
-        "id": "Chittenden-North",
-        "members": 1,
-        "mapUrl": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Chittenden-North.pdf"
       }
     ],
     "sources": [
@@ -95,6 +85,6 @@
       }
     ]
   },
-  "note": "The 2022 districts were drawn for the whole town of Essex, before Essex Junction became its own city on July 1, 2022. The districts listed here cover both Essex Junction and the Town of Essex.",
+  "note": "The 2022 districts were drawn before Essex Junction became its own city on July 1, 2022. The districts listed here are the ones with Essex Junction voters in the Secretary of State's November 2026 turnout report.",
   "corrections": []
 }

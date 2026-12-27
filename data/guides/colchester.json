@@ -1,0 +1,1429 @@
+{
+  "slug": "colchester",
+  "name": "Colchester",
+  "lastUpdated": "2026-12-26",
+  "overview": {
+    "text": "Colchester is governed by a five-member selectboard elected town-wide, with a town manager running day-to-day operations. Voters meet in person on the Monday evening before Town Meeting Day, then elect officers and decide budgets by ballot on Tuesday. The town is split between two state House districts and two state Senate districts.",
+    "sources": [
+      {
+        "title": "Vermont Statutes — Colchester town charter, § 202 (elective officers)",
+        "url": "https://legislature.vermont.gov/statutes/section/24APPENDIX/113/00202"
+      },
+      {
+        "title": "Colchester Selectboard — draft minutes, March 10, 2026",
+        "url": "https://clerkshq.com/Content/Colchester-vt/council/2026/mar10_26td.htm"
+      },
+      {
+        "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+        "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+      },
+      {
+        "title": "Vermont Secretary of State — 2026 August Primary voter turnout report (combined)",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-voter-turnout-report-combined.pdf"
+      }
+    ]
+  },
+  "links": {
+    "website": "https://colchestervt.gov",
+    "elections": "https://colchestervt.gov/325/Elections-and-Voter-Information",
+    "results": "https://electionresults.vermont.gov/"
+  },
+  "voting": {
+    "pollingPlaces": [
+      {
+        "name": "Colchester High School",
+        "address": "Laker Lane, Colchester, VT 05446",
+        "districts": [
+          "Chittenden-19",
+          "Chittenden-20"
+        ]
+      }
+    ],
+    "hours": "7:00 am to 7:00 pm (March 3, 2026 election)",
+    "dropBox": "The town has a drive-up ballot drop box. It stays open until 4:30 pm the day before an election.",
+    "earlyVoting": "Pick up a ballot at the Town Clerk's Office, 781 Blakely Road, open Monday to Friday, 8:00 am to 4:30 pm. You can also ask for one by mail at mvp.vermont.gov or by calling (802) 264-5520.",
+    "notes": "The Town Clerk's Office closes at noon the day before every election. After that, use the drop box until 4:30 pm or bring your ballot to the polls on election day.",
+    "sources": [
+      {
+        "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+        "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+      },
+      {
+        "title": "Vermont Secretary of State — Town Clerk contact information",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/voters/vermont_town_clerk_contact_information.xlsx"
+      }
+    ]
+  },
+  "general": {
+    "stateSenate": [
+      {
+        "id": "grand-isle-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Grand Isle",
+        "seats": 1,
+        "voteFor": 1,
+        "termYears": 2,
+        "openSeat": false,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Grand Isle district elects 1 senator. Senators pass state legislation, approve the state budget, and confirm the Governor's key appointments.",
+        "districtNote": "Covers most of Colchester, along with Grand Isle, Isle La Motte, North Hero and South Hero. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "notes": "Candidate background comes from the sources listed here, including candidates' own descriptions of themselves.",
+        "noteSources": [
+          {
+            "title": "Vermont Legislature — Senator Patrick Brennan",
+            "url": "https://legislature.vermont.gov/people/single/2026/40392"
+          },
+          {
+            "title": "Kim Gleason for Vermont Senate — About Kim",
+            "url": "https://kimgleasonforvt.org/about-kim"
+          }
+        ],
+        "candidates": [
+          {
+            "name": "Pat Brennan",
+            "town": "Colchester",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "State senator for the Grand Isle district since 2025. Served in the Vermont House from 2003 to 2024 and is a former chair of the House Transportation Committee."
+          },
+          {
+            "name": "Kim Gleason",
+            "town": "Grand Isle",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Describes herself as a governor-appointed member of the State Board of Education, a longtime local school board member and a member of the School District Redistricting Task Force.",
+            "website": "https://kimgleasonforvt.org"
+          }
+        ]
+      },
+      {
+        "id": "chittenden-central-senate",
+        "office": "Vermont State Senate",
+        "shortName": "State Senate",
+        "district": "Chittenden Central",
+        "seats": 3,
+        "voteFor": 3,
+        "termYears": 2,
+        "openSeat": true,
+        "description": "The Vermont State Senate has 30 members who serve 2-year terms. The Chittenden Central district elects 3 senators.",
+        "voteForNote": "This district elects three senators, so voters could choose up to three candidates.",
+        "candidates": [
+          {
+            "name": "Nikhil Goyal",
+            "town": "Burlington",
+            "ballotLabel": "Dem/Prog",
+            "parties": [
+              "Democrat",
+              "Progressive"
+            ],
+            "bio": "Nikhil Goyal told Vermont Public he is an adjunct assistant professor of sociology at the University of Vermont. He listed earlier work as senior policy advisor on education to U.S. Sen. Bernie Sanders.",
+            "website": "https://www.nikhilgoyal.com"
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "town": "Burlington",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Martine Larocque Gulick has been in the Vermont Senate since 2023. She taught high school for 30 years and spent eight years on the Burlington School Board.",
+            "website": "https://martinelarocquegulick.com"
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "town": "Burlington",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Louie Manno told Vermont Public he is a broadcaster, former business owner, voice actor, writer and producer."
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "town": "Essex Town",
+            "ballotLabel": "Prog/Dem",
+            "parties": [
+              "Progressive",
+              "Democrat"
+            ],
+            "bio": "Tanya Vyhovsky has been in the Vermont Senate since 2023 and was in the Vermont House from 2021 to 2023. She is a licensed clinical social worker with a counseling practice in Essex.",
+            "website": "https://tanyaforvt.com"
+          }
+        ],
+        "notes": "Sen. Philip Baruth, who held one of the three seats, did not seek reelection.",
+        "noteSources": [
+          {
+            "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+          },
+          {
+            "title": "Vermont Secretary of State — 2026 General Election winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf"
+          },
+          {
+            "title": "Vermont Public — 2026 General Election Candidate Guide",
+            "url": "https://app.vermontpublic.org/general-candidate-guide/accessible-general.html"
+          },
+          {
+            "title": "Vermont Legislature — Senator Martine Larocque Gulick",
+            "url": "https://legislature.vermont.gov/people/single/2026/37408"
+          },
+          {
+            "title": "Vermont Legislature — Senator Tanya Vyhovsky",
+            "url": "https://legislature.vermont.gov/people/single/2026/37410"
+          },
+          {
+            "title": "Seven Days — Burlington Is Poised to Elect Newbies to the Vermont House",
+            "url": "https://www.sevendaysvt.com/news/election-2026/burlington-is-poised-to-elect-newbies-to-the-vermont-house/"
+          }
+        ],
+        "districtNote": "Covers a small part of Colchester, inside the Chittenden-20 House district, along with voters in Winooski, Burlington, Essex Junction and Essex Town. Not sure which district you're in? Look it up at mvp.vermont.gov."
+      }
+    ],
+    "stateHouse": [
+      {
+        "id": "chittenden-19",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-19",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "districtNote": "Covers the part of Colchester west of I-89 and south of the Malletts Creek inlet. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "voteForNote": "This district elects two representatives, so you could vote for up to two candidates.",
+        "notes": "Candidate background comes from the sources listed here, including candidates' own descriptions of themselves.",
+        "noteSources": [
+          {
+            "title": "Vermont Legislature — Representative Sarah \"Sarita\" Austin",
+            "url": "https://legislature.vermont.gov/people/single/2026/30952"
+          },
+          {
+            "title": "Vermont Legislature — Representative Wendy Critchlow",
+            "url": "https://legislature.vermont.gov/people/single/2026/40410"
+          },
+          {
+            "title": "Colchester Sun — Q&A with CHI-19 candidates",
+            "url": "https://www.colchestersun.com/news/government/q-a-with-chi-19-candidates-austin-critchlow-sherman-and-thibault-vie-for-two-seats/article_733f57a6-6ae7-4a4f-acfa-d979074bd138.html"
+          }
+        ],
+        "candidates": [
+          {
+            "name": "Sarah \"Sarita\" Austin",
+            "town": "Colchester",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Member of the Vermont House since 2019 and clerk of the House Environment Committee. A retired middle school counselor and former teacher."
+          },
+          {
+            "name": "Wendy Critchlow",
+            "town": "Colchester",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Member of the Vermont House since 2025, serving on the Health Care Committee. A former nurse and elder care caseworker who works for the state as a Medicaid auditor."
+          },
+          {
+            "name": "Spencer Sherman",
+            "town": "Colchester",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "A chiropractor who has run for office three times before, according to the Colchester Sun. The Sun reported that he declined to answer its candidate questions."
+          },
+          {
+            "name": "Alex R. Thibault",
+            "town": "Colchester",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Describes himself as a lifelong Colchester resident who works with his father on the family's 107-year-old dairy farm."
+          }
+        ]
+      },
+      {
+        "id": "chittenden-20",
+        "office": "Vermont House of Representatives",
+        "shortName": "State House",
+        "district": "Chittenden-20",
+        "seats": 2,
+        "voteFor": 2,
+        "termYears": 2,
+        "openSeat": false,
+        "districtNote": "Covers the part of Colchester east of I-89, from Fort Ethan Allen through Colchester village to Exit 17. Not sure which district you're in? Look it up at mvp.vermont.gov.",
+        "voteForNote": "This district elects two representatives, so you could vote for up to two candidates.",
+        "notes": "Candidate background comes from the sources listed here, including candidates' own descriptions of themselves.",
+        "noteSources": [
+          {
+            "title": "Vermont Legislature — Representative Doug Bishop",
+            "url": "https://legislature.vermont.gov/people/single/2026/40411"
+          },
+          {
+            "title": "Vermont Legislature — Representative Gayle Pezzo",
+            "url": "https://legislature.vermont.gov/people/single/2026/40412"
+          },
+          {
+            "title": "Colchester Sun — Q&A with CHI-20 candidates",
+            "url": "https://www.colchestersun.com/news/government/q-a-with-chi-20-candidates-bishop-pezzo-wood-and-bezio-face-off-for-two/article_e4d57f93-9183-4b1f-baca-67f462abbb87.html"
+          }
+        ],
+        "candidates": [
+          {
+            "name": "Bill Bezio",
+            "town": "Colchester",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Told the Colchester Sun he was running because of concerns about taxes, state regulation, road and bridge repair, and crime."
+          },
+          {
+            "name": "Doug Bishop",
+            "town": "Colchester",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Member of the Vermont House since 2025, serving on the Human Services Committee. A former attorney who later worked for the American Red Cross and the Greater Burlington YMCA.",
+            "website": "https://www.bishopforvermont.com"
+          },
+          {
+            "name": "Gayle Pezzo",
+            "town": "Colchester",
+            "ballotLabel": "Democratic",
+            "parties": [
+              "Democrat"
+            ],
+            "bio": "Member of the Vermont House since 2025, serving on the General and Housing Committee. Worked for more than two decades as a mental health and substance abuse counselor and clinical director."
+          },
+          {
+            "name": "Doug Wood",
+            "town": "Colchester",
+            "ballotLabel": "Republican",
+            "parties": [
+              "Republican"
+            ],
+            "bio": "Describes himself as a lifelong Vermonter. Told the Colchester Sun his priorities included state spending, housing and the workforce."
+          }
+        ]
+      }
+    ],
+    "justicesOfThePeace": {
+      "seats": 15,
+      "candidates": [
+        {
+          "name": "Carol Anderson",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Sarah \"Sarita\" Austin",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Corey Berman",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Jeanette Berry",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Leora Black",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Ruth Blauwiekel",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Mary Brennan",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Pat Brennan",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Wendy Critchlow",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Maureen Dakin",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Kathleen Dwinell",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Leland Gazo",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Peg Gillard",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Dan Guerino",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Bob Henneberger",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Julie Hulburd",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Howard Kalter",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "M.F. \"Rick\" Knapp",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Gayle Pezzo",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Donald Sargent",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Inge Schaefer",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Spencer Sherman",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Susan Stokes",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Theodore Stokes",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Rachel Stringer",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Curt Taylor",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        },
+        {
+          "name": "Doug Wood",
+          "ballotLabel": "Republican",
+          "parties": [
+            "Republican"
+          ]
+        },
+        {
+          "name": "Tom Yasewicz",
+          "ballotLabel": "Democratic",
+          "parties": [
+            "Democrat"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — 2026 General Election qualified candidates",
+          "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/candidates/2026_general_election_qualified_candidates.xlsx"
+        }
+      ]
+    },
+    "localQuestions": [],
+    "sampleBallots": [],
+    "results": [
+      {
+        "contest": "State Senate, Grand Isle (1 seat)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Kim Gleason",
+            "votes": 5881,
+            "won": true
+          },
+          {
+            "name": "Pat Brennan",
+            "votes": 5089,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Grand Isle (1 seat)",
+        "scope": "Colchester only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Kim Gleason",
+            "votes": 3967,
+            "won": null
+          },
+          {
+            "name": "Pat Brennan",
+            "votes": 3644,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 18258,
+            "won": true
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 16850,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 14776,
+            "won": true
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 5725,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central (3 seats)",
+        "scope": "Colchester only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 248,
+            "won": null
+          },
+          {
+            "name": "Nikhil Goyal",
+            "votes": 236,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 203,
+            "won": null
+          },
+          {
+            "name": "Louis \"Louie\" Manno",
+            "votes": 55,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-19 (2 seats)",
+        "scope": "Whole district (all in Colchester)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Wendy Critchlow",
+            "votes": 2651,
+            "won": true
+          },
+          {
+            "name": "Sarah \"Sarita\" Austin",
+            "votes": 2321,
+            "won": true
+          },
+          {
+            "name": "Alex R. Thibault",
+            "votes": 1707,
+            "won": false
+          },
+          {
+            "name": "Spencer Sherman",
+            "votes": 1356,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "State House, Chittenden-20 (2 seats)",
+        "scope": "Whole district (all in Colchester)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Doug Bishop",
+            "votes": 2094,
+            "won": true
+          },
+          {
+            "name": "Gayle Pezzo",
+            "votes": 1843,
+            "won": true
+          },
+          {
+            "name": "Doug Wood",
+            "votes": 1250,
+            "won": false
+          },
+          {
+            "name": "Bill Bezio",
+            "votes": 972,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      },
+      {
+        "contest": "Justices of the peace (15 seats)",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Wendy Critchlow",
+            "votes": 4082,
+            "won": true
+          },
+          {
+            "name": "Maureen Dakin",
+            "votes": 3796,
+            "won": true
+          },
+          {
+            "name": "Sarah \"Sarita\" Austin",
+            "votes": 3671,
+            "won": true
+          },
+          {
+            "name": "Carol Anderson",
+            "votes": 3596,
+            "won": true
+          },
+          {
+            "name": "Peg Gillard",
+            "votes": 3512,
+            "won": true
+          },
+          {
+            "name": "Curt Taylor",
+            "votes": 3500,
+            "won": true
+          },
+          {
+            "name": "Julie Hulburd",
+            "votes": 3450,
+            "won": true
+          },
+          {
+            "name": "Gayle Pezzo",
+            "votes": 3342,
+            "won": true
+          },
+          {
+            "name": "Jeanette Berry",
+            "votes": 3315,
+            "won": true
+          },
+          {
+            "name": "Leora Black",
+            "votes": 3313,
+            "won": true
+          },
+          {
+            "name": "Pat Brennan",
+            "votes": 3208,
+            "won": true
+          },
+          {
+            "name": "Tom Yasewicz",
+            "votes": 3156,
+            "won": true
+          },
+          {
+            "name": "Corey Berman",
+            "votes": 3145,
+            "won": true
+          },
+          {
+            "name": "Ruth Blauwiekel",
+            "votes": 3137,
+            "won": true
+          },
+          {
+            "name": "Donald Sargent",
+            "votes": 3023,
+            "won": true
+          },
+          {
+            "name": "Mary Brennan",
+            "votes": 2907,
+            "won": false
+          },
+          {
+            "name": "Bob Henneberger",
+            "votes": 2895,
+            "won": false
+          },
+          {
+            "name": "Doug Wood",
+            "votes": 2496,
+            "won": false
+          },
+          {
+            "name": "Inge Schaefer",
+            "votes": 2446,
+            "won": false
+          },
+          {
+            "name": "Leland Gazo",
+            "votes": 2142,
+            "won": false
+          },
+          {
+            "name": "Susan Stokes",
+            "votes": 1986,
+            "won": false
+          },
+          {
+            "name": "Spencer Sherman",
+            "votes": 1969,
+            "won": false
+          },
+          {
+            "name": "Dan Guerino",
+            "votes": 1908,
+            "won": false
+          },
+          {
+            "name": "Kathleen Dwinell",
+            "votes": 1904,
+            "won": false
+          },
+          {
+            "name": "M.F. \"Rick\" Knapp",
+            "votes": 1883,
+            "won": false
+          },
+          {
+            "name": "Rachel Stringer",
+            "votes": 1873,
+            "won": false
+          },
+          {
+            "name": "Theodore Stokes",
+            "votes": 1799,
+            "won": false
+          },
+          {
+            "name": "Howard Kalter",
+            "votes": 1719,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      }
+    ],
+    "turnout": {
+      "ballotsCast": 8115,
+      "registered": 13319,
+      "sources": [
+        {
+          "title": "Vermont Secretary of State — Election results site, 2026 General Election (marked official, updated Nov 17, 2026)",
+          "url": "https://electionresults.vermont.gov/"
+        }
+      ]
+    }
+  },
+  "primary": {
+    "results": [
+      {
+        "contest": "State Senate, Chittenden Central, Democratic primary (3 nominations)",
+        "scope": "Whole district",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 6598,
+            "won": true
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 6256,
+            "won": true
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 5830,
+            "won": true
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 5157,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — 2026 August Primary winner listing (official)",
+            "url": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026-august-primary-winner-listing.xlsx"
+          }
+        ]
+      },
+      {
+        "contest": "State Senate, Chittenden Central, Democratic primary (3 nominations)",
+        "scope": "Colchester only",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Nikhil Goyal",
+            "votes": 69,
+            "won": null
+          },
+          {
+            "name": "Martine Larocque Gulick",
+            "votes": 42,
+            "won": null
+          },
+          {
+            "name": "Tanya Vyhovsky",
+            "votes": 52,
+            "won": null
+          },
+          {
+            "name": "Elaine Haney",
+            "votes": 48,
+            "won": null
+          }
+        ],
+        "sources": [
+          {
+            "title": "Vermont Secretary of State — Election results site, August 11, 2026 Primary (marked official)",
+            "url": "https://electionresults.vermont.gov/"
+          }
+        ]
+      }
+    ],
+    "localQuestions": []
+  },
+  "townMeeting2026": {
+    "date": "2026-03-03",
+    "format": "In-person town and school meeting at Colchester High School on Monday, March 2, at 7:00 pm, followed by ballot voting for officers, budgets and other questions on Tuesday, March 3.",
+    "turnout": {
+      "ballotsCast": 2305,
+      "registered": 13255
+    },
+    "officers": [
+      {
+        "contest": "Selectboard, 2-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Charlie Papillo",
+            "votes": 1829,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 56,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Selectboard, 3-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Maureen P. Dakin",
+            "votes": 1846,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 52,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "School board, 2-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Jennifer K. Fath",
+            "votes": 1811,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 26,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "School board, 3-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Lindsey A. Cox",
+            "votes": 1678,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 24,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Lister, 3-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Angela MacDonald",
+            "votes": 1825,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 24,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Moderator, 1-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Scott Barrett",
+            "votes": 1842,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 16,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      },
+      {
+        "contest": "Library trustee, 5-year term",
+        "scope": "Colchester (whole contest)",
+        "status": "official",
+        "rows": [
+          {
+            "name": "Toni Fortini Josey",
+            "votes": 1873,
+            "won": true
+          },
+          {
+            "name": "Other write-ins",
+            "votes": 16,
+            "won": false
+          }
+        ],
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "title": "Article 13: Town municipal services budget",
+        "summary": "Asked voters to approve $18,163,756 in general fund spending for July 1, 2026 through June 30, 2027. Of that, $15,271,566 comes from taxes and $2,892,190 from other revenue.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1433,
+        "no": 865,
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          },
+          {
+            "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+            "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+          }
+        ]
+      },
+      {
+        "title": "Article 14: Public safety capital plan",
+        "summary": "Asked voters to let the selectboard keep a reserve fund for public safety equipment, adding $30,750 a year for five years.",
+        "body": "municipal",
+        "outcome": "passed",
+        "yes": 1909,
+        "no": 386,
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          },
+          {
+            "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+            "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+          }
+        ]
+      },
+      {
+        "title": "School budget",
+        "summary": "Asked voters to approve $70,167,602 in school spending for the 2026-27 fiscal year. The district estimated education spending of $15,747 per pupil, 9.49% more than the year before.",
+        "body": "school",
+        "outcome": "passed",
+        "yes": 1216,
+        "no": 1083,
+        "sources": [
+          {
+            "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+          },
+          {
+            "title": "Colchester School District — School Board warning, 2026 annual meeting",
+            "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20warning.pdf"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+      },
+      {
+        "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+        "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+      },
+      {
+        "title": "Colchester School District — School Board warning, 2026 annual meeting",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20warning.pdf"
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "kind": "municipal",
+      "name": "Town of Colchester municipal services budget",
+      "fiscalYear": "FY2027 (July 1, 2026 to June 30, 2027)",
+      "total": 18163756,
+      "summary": "Covers the town's general fund and is 7.2% more than the year before. At the January 13, 2026 budget hearing, town staff estimated a 6.6% increase in the municipal tax rate, or about $134 more on a property assessed at $300,000.",
+      "sources": [
+        {
+          "title": "Colchester Selectboard — minutes, January 13, 2026",
+          "url": "https://clerkshq.com/Content/Colchester-vt/council/2026/jan13_26td.htm"
+        },
+        {
+          "title": "Seven Days legal notices — Warning, Colchester Annual Town Meeting, March 2–3, 2026",
+          "url": "https://www.sevendaysvt.com/legal-notices/generalnotices/warning-annual-town-meeting-monday-march-2-2026-700-pm-vote-by-australian-ballot-tuesday-march-3-2026-700-am-700-pm-colchester-vermont/"
+        }
+      ]
+    },
+    {
+      "kind": "school",
+      "name": "Colchester School District budget",
+      "fiscalYear": "FY2027 (2026-27 school year)",
+      "total": 70167602,
+      "summary": "Up 8.13% from the year before: 4.51 points for operations and 3.62 points for the voter-approved facilities bond. The district later reported a homestead education tax rate of $1.1302, above its $1.0275 forecast. It said the rate would have been $1.0612 without a change in state law on town reappraisals.",
+      "sources": [
+        {
+          "title": "Colchester School District — 2026 Annual Report",
+          "url": "https://www.csdvt.org/district/about/docs/2026community.pdf"
+        },
+        {
+          "title": "Colchester School District — FY27 budget executive summary",
+          "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/1GeneralInformation/Executive%20Summary%20FY'27%20Budget.pdf"
+        },
+        {
+          "title": "Colchester School District — FY28 budget presentation, December 15, 2026",
+          "url": "https://www.csdvt.org/district/schoolboard/budget/fy28/budgetbook/5budgetpresentations/FY28%20Budget%20Presentation%20121526.pdf"
+        }
+      ]
+    }
+  ],
+  "governingBody": {
+    "name": "Colchester Selectboard",
+    "members": [
+      {
+        "name": "Pam Loranger",
+        "role": "Chair",
+        "ward": null,
+        "termEnds": "March 2027"
+      },
+      {
+        "name": "Charlie Papillo",
+        "role": "Vice Chair",
+        "ward": null,
+        "termEnds": "March 2028"
+      },
+      {
+        "name": "Jacki Murphy",
+        "role": "Clerk",
+        "ward": null,
+        "termEnds": "March 2027"
+      },
+      {
+        "name": "Maureen P. Dakin",
+        "role": null,
+        "ward": null,
+        "termEnds": "March 2029"
+      },
+      {
+        "name": "Paul Pecor",
+        "role": null,
+        "ward": null,
+        "termEnds": "March 2028"
+      }
+    ],
+    "asOf": "2026-11-10",
+    "sources": [
+      {
+        "title": "Colchester Selectboard — minutes, November 10, 2026",
+        "url": "https://clerkshq.com/Content/Colchester-vt/council/2026/nov10_26tc.htm"
+      },
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 3, 2026 Town Meeting (posted by the Colchester School District)",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY27/BudgetBook/9BudgetVote/FY27%20Voting%20Results.pdf"
+      },
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 4, 2025 Town Meeting",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY26/BudgetBook/9BudgetVote/2025%20Official%20Voting%20Results.pdf"
+      },
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 5, 2024 Town Meeting",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY25/BudgetBook/9BudgetVote/Final%20Voting%20Results.pdf"
+      },
+      {
+        "title": "Vermont Statutes — Colchester town charter, § 202 (elective officers)",
+        "url": "https://legislature.vermont.gov/statutes/section/24APPENDIX/113/00202"
+      }
+    ]
+  },
+  "townMeeting2027": {
+    "seatsUp": [
+      {
+        "office": "Selectboard (seat held by Pam Loranger)",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Selectboard (seat held by Jacki Murphy)",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "School board (seat held by Laurie Kigonya)",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "School board (seat held by Ben Yousey-Hindes)",
+        "ward": null,
+        "termYears": 2
+      },
+      {
+        "office": "Moderator",
+        "ward": null,
+        "termYears": 1
+      },
+      {
+        "office": "Lister",
+        "ward": null,
+        "termYears": 3
+      },
+      {
+        "office": "Library trustee",
+        "ward": null,
+        "termYears": 5
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-01-12",
+        "event": "Selectboard public hearing on the proposed FY2028 town budget"
+      },
+      {
+        "date": "2027-01-14",
+        "event": "Last day for voters to file a petition to put a question on the ballot (signatures from at least 5% of registered voters)"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Candidate petitions and consent forms for town offices are due to the town clerk by 5:00 pm"
+      },
+      {
+        "date": "2027-02-10",
+        "event": "Ballots for local offices and questions must be available by this date"
+      },
+      {
+        "date": "2027-03-01",
+        "event": "Town Meeting"
+      },
+      {
+        "date": "2027-03-02",
+        "event": "Town Meeting Day: voting by ballot"
+      }
+    ],
+    "knownQuestions": [
+      {
+        "title": "FY2028 town budget (proposed)",
+        "summary": "The proposed budget is $19,361,558, a 6.6% increase. The Colchester Sun reports it would raise municipal taxes 5.36%, or about $1.54 a week on a homestead valued at $400,000. It could change before the vote."
+      },
+      {
+        "title": "FY2028 school budget (draft)",
+        "summary": "The school board plans to put its budget to voters on March 2, 2027. The December 15, 2026 starting draft was $74,744,057, up 6.52%, and the board was still weighing how much of a past surplus to apply."
+      }
+    ],
+    "notes": "Seats are based on published term lengths and the town charter. The town had not posted an official warning for the 2027 meeting that we could find.",
+    "sources": [
+      {
+        "title": "Vermont Secretary of State — 2027 Elections Calendar",
+        "url": "https://outside.vermont.gov/dept/sos/Elections_Division/town_clerks_local_elections/election_procedure/elections_calendar.pdf"
+      },
+      {
+        "title": "Colchester Sun — Colchester selectboard shares town budget for fiscal year 2028",
+        "url": "https://www.colchestersun.com/stories/colchester-selectboard-shares-town-budget-for-fiscal-year-2028-taxes-projected-to-rise-536,113677"
+      },
+      {
+        "title": "Colchester School District — FY28 budget presentation, December 15, 2026",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/fy28/budgetbook/5budgetpresentations/FY28%20Budget%20Presentation%20121526.pdf"
+      },
+      {
+        "title": "Vermont Statutes — Colchester town charter, § 202 (elective officers)",
+        "url": "https://legislature.vermont.gov/statutes/section/24APPENDIX/113/00202"
+      },
+      {
+        "title": "Colchester School District — School Board member directory",
+        "url": "https://www.csdvt.org/district/schoolboard/members.php"
+      },
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 5, 2024 Town Meeting",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY25/BudgetBook/9BudgetVote/Final%20Voting%20Results.pdf"
+      },
+      {
+        "title": "Colchester Town Clerk — Official Return of Votes, March 4, 2025 Town Meeting",
+        "url": "https://www.csdvt.org/district/schoolboard/budget/FY26/BudgetBook/9BudgetVote/2025%20Official%20Voting%20Results.pdf"
+      }
+    ]
+  },
+  "forums": [
+    {
+      "title": "Grand Isle Senate forum",
+      "host": "Lake Champlain Access Television (LCATV)",
+      "date": "2026-10-01",
+      "url": "https://lcatv.org/grand-isle-senate-forum-2026-10-01"
+    },
+    {
+      "title": "Chittenden Central Senate forum",
+      "host": "Lake Champlain Access Television (LCATV)",
+      "date": "2026-10-01",
+      "url": "https://lcatv.org/chittenden-central-senate-forum-2026-10-01"
+    },
+    {
+      "title": "Chittenden-19 House forum",
+      "host": "Lake Champlain Access Television (LCATV)",
+      "date": "2026-10-05",
+      "url": "https://lcatv.org/chittenden-19-house-forum-2026-10-05"
+    },
+    {
+      "title": "Chittenden-20 House forum",
+      "host": "Lake Champlain Access Television (LCATV)",
+      "date": "2026-10-05",
+      "url": "https://lcatv.org/chittenden-20-house-2026-10-05"
+    },
+    {
+      "title": "Colchester/Grand Isle Senate senior forum",
+      "host": "C.I.D.E.R. (recording by LCATV)",
+      "date": "2026-10-16",
+      "url": "https://lcatv.org/cider-forum-colchestergrand-isle-senate-2026-10-16"
+    }
+  ],
+  "gaps": [
+    "The town's own website blocked our research tools, so we could not check its election pages. Town information here comes from official documents posted elsewhere and from state records.",
+    "We confirmed Colchester High School and the 7:00 am to 7:00 pm hours for the March 2026 election, but could not confirm the November 2026 details. Check mvp.vermont.gov before you vote.",
+    "We could not confirm the exact location of the ballot drop box from a document we could open.",
+    "We could not find sample ballots for the November 3, 2026 election.",
+    "We could not find a record of what was decided on the floor of the March 2, 2026 in-person meeting.",
+    "Colchester also elects a Champlain Water District representative in some years. We could not confirm whether that seat is up in March 2027."
+  ]
+}

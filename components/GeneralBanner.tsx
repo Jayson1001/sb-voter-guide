@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { CITY_RESULTS, daysUntilGeneral, electionPhase, type ElectionPhase } from "@/components/GeneralCountdown";
+import { TOWN_GUIDES } from "@/lib/elections";
 
 // Slim, sitewide top bar that points visitors on any page toward /general,
 // with a live day counter. Successor to PrimaryBanner (retired after the
@@ -21,8 +22,10 @@ export default function GeneralBanner() {
     setPhase(electionPhase());
   }, []);
 
-  // South Burlington only, so keep it off the area home page and town pages.
-  if (pathname === "/" || pathname === "/south-burlington" || pathname?.startsWith("/towns")) return null;
+  // South Burlington only, so keep it off the area home page, town pages and
+  // the other towns' guides.
+  const slug = pathname?.split("/")[1] ?? "";
+  if (pathname === "/" || pathname === "/south-burlington" || pathname?.startsWith("/towns") || slug in TOWN_GUIDES) return null;
 
   if (phase === "closed") {
     return (
