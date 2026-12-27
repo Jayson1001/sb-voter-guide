@@ -8,6 +8,7 @@
 
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { inArea } from "@/lib/area";
 import townIndex from "@/data/towns/index.json";
 import houseDistricts from "@/data/districts/house.json";
 import senateDistricts from "@/data/districts/senate.json";
@@ -76,7 +77,7 @@ export interface District {
   towns: string[];
 }
 
-export const towns: TownSummary[] = townIndex;
+export const towns: TownSummary[] = townIndex.filter(inArea);
 export const districts = {
   house: houseDistricts as District[],
   senate: senateDistricts as District[],

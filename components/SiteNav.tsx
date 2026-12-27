@@ -9,8 +9,13 @@ import { useState } from "react";
 // one-line description — so the menu doubles as a map of what the site
 // offers, not just a way to get around. Active page is highlighted.
 
-const navItems: { href: string; label: string; desc: string }[] = [
-  { href: "/towns", label: "Towns", desc: "Every Vermont town: clerk, districts, Town Meeting Day" },
+const areaItems: { href: string; label: string; desc: string }[] = [
+  { href: "/towns", label: "Towns", desc: "Every town we cover: clerk, districts, Town Meeting Day" },
+  { href: "/south-burlington", label: "South Burlington", desc: "The full South Burlington guide" },
+];
+
+// Everything below covers South Burlington only, so it shows only inside that guide.
+const southBurlingtonItems: typeof areaItems = [
   { href: "/general", label: "General", desc: "What's on your November 3 ballot" },
   { href: "/ballot-measures", label: "Ballot Measures", desc: "Proposals 3 & 4, explained" },
   { href: "/how-to-vote", label: "How to Vote", desc: "Register, mail ballots, drop boxes" },
@@ -33,6 +38,8 @@ function isActive(pathname: string | null, href: string): boolean {
 
 export default function SiteNav() {
   const pathname = usePathname();
+  const onAreaPage = !pathname || pathname === "/" || pathname.startsWith("/towns");
+  const navItems = onAreaPage ? areaItems : [...areaItems, ...southBurlingtonItems];
   const [open, setOpen] = useState(false);
 
   return (
@@ -47,7 +54,7 @@ export default function SiteNav() {
           >
             <BallotIcon />
             <span className="font-display font-bold text-warmgray-800 leading-none">
-              <span className="hidden sm:inline">South Burlington </span>Voter Guide
+              <span className="hidden sm:inline">Greater Burlington </span>Voter Guide
             </span>
           </Link>
 

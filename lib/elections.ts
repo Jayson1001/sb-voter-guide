@@ -27,5 +27,5 @@ export const MY_VOTER_PAGE = {
 
 /** Towns with a researched, full local guide on this site. */
 export const TOWN_GUIDES: Record<string, { href: string; label: string }> = {
-  "south-burlington": { href: "/", label: "South Burlington's full voter guide" },
+  "south-burlington": { href: "/south-burlington", label: "South Burlington's full voter guide" },
 };

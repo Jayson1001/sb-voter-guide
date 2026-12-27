@@ -21,7 +21,8 @@ export default function GeneralBanner() {
     setPhase(electionPhase());
   }, []);
 
-  if (pathname === "/") return null;
+  // South Burlington only, so keep it off the area home page and town pages.
+  if (pathname === "/" || pathname === "/south-burlington" || pathname?.startsWith("/towns")) return null;
 
   if (phase === "closed") {
     return (

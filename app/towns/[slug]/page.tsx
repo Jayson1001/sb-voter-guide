@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import TownPicker from "@/components/TownPicker";
 import { Contours, Correction, FoundIn, Label, Note, SectionHeading } from "@/components/vt/Vt";
 import { districts, getDistrict, getTown, towns, type Address, type Source, type Town } from "@/lib/towns";
+import { SITE_NAME } from "@/lib/area";
 import { MY_VOTER_PAGE, SOS_TOWN_MEETING, TOWN_GUIDES, TOWN_MEETING_DAY } from "@/lib/elections";
 
 export const dynamicParams = false;
@@ -16,7 +17,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const t = getTown(params.slug);
   if (!t) return {};
   return {
-    title: `${t.name}, VT: Town Meeting Day, who represents you, who to call | Vermont Voter Guide`,
+    title: `${t.name}, VT: Town Meeting Day, who represents you, who to call | ${SITE_NAME}`,
     description: `${t.name} (${t.county} County): what happens on Town Meeting Day (${TOWN_MEETING_DAY.label}), who represents ${t.name} in Montpelier, and how to reach the ${clerkTitle(t)}.`,
   };
 }
@@ -140,7 +141,7 @@ export default function TownPage({ params }: { params: { slug: string } }) {
         <Contours />
         <div className="relative max-w-6xl mx-auto px-5 sm:px-7 pt-5 sm:pt-6 pb-8 sm:pb-12">
           <nav aria-label="Breadcrumb" className="font-mono text-xs text-vt-gold-light">
-            <Link href="/towns" className="underline hover:text-white">All Vermont towns</Link>
+            <Link href="/towns" className="underline hover:text-white">All towns</Link>
             <span aria-hidden="true"> / </span>
             <span>{t.county} County</span>
           </nav>
